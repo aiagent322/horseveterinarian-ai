@@ -74,7 +74,7 @@ PAGES = [
 <p>This page gives no hay or grain amounts, since needs vary with the horse and conditions. Ask your veterinarian or county extension office about amounts for your horse. Older or underweight horses may need extra attention; see <a href="/qa/senior-care/feeding-a-senior-horse/">feeding a senior horse</a>.</p>''',
   src=['umnwinter','psuwinter'], rel=['water-in-winter-and-impaction-colic-risk','do-horses-need-blankets-in-winter']),
 
- dict(slug='winter-shelter-hoof-care-and-exercise-for-horses', ids=[], urgent=False,
+ dict(slug='winter-shelter-hoof-care-and-exercise-for-horses', ids=['VET-QA-0544'], urgent=False,
   q='What shelter, hoof care and exercise do horses need in winter?',
   title='Winter Shelter, Hoof Care and Exercise for Horses',
   meta='Extension sources advise wind and wet protection, good ventilation, daily hoof picking, traction care and keeping horses moving. Ask your vet or farrier.',

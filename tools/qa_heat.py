@@ -73,7 +73,7 @@ PAGES = [
 <p>They do not describe veterinary treatment in detail. A horse cannot be diagnosed from this page.</p>''',
   src=['uconnheat','umnheat'], rel=['how-to-cool-an-overheated-horse','signs-of-heat-stress-in-horses','anhidrosis-in-horses-when-a-horse-stops-sweating']),
 
- dict(slug='anhidrosis-in-horses-when-a-horse-stops-sweating', ids=[], urgent=True,
+ dict(slug='anhidrosis-in-horses-when-a-horse-stops-sweating', ids=['VET-QA-0541'], urgent=True,
   q='What is anhidrosis in horses, and what should I do if my horse stops sweating?',
   title='Anhidrosis in Horses: When a Horse Stops Sweating',
   meta='Anhidrosis is an inability to sweat that leaves a horse unable to cool itself. No proven treatment exists, so call your vet for a horse that stops sweating.',

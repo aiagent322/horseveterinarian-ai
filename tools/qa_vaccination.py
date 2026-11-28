@@ -11,7 +11,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='which-vaccines-do-horses-need', ids=[], urgent=False,
+ dict(slug='which-vaccines-do-horses-need', ids=['VET-QA-0493'], urgent=False,
   q='Which vaccines does my horse need, and are they needed if it never leaves the farm?',
   title='Which Vaccines Do Horses Need? Core vs Risk-Based',
   meta='The AAEP lists four core vaccines for every horse: tetanus, rabies, West Nile and EEE/WEE. Risk-based vaccines depend on travel and exposure. Ask your vet.',
@@ -98,7 +98,7 @@ PAGES = [
 <p>The Merck page is a professional reference. It does not give a single age for some vaccines, such as influenza for foals of unvaccinated mares, and its EHV-1/4 foal timing is ambiguous. Penn State notes only that foal and broodmare schedules differ. A foal that did not nurse well or whose mare's vaccine history is unknown should be checked by a veterinarian. See <a href="/qa/vaccination/which-vaccines-do-horses-need/">core vs risk-based vaccines</a>.</p>''',
   src=['merckvacc','psuvacc'], rel=['which-vaccines-do-horses-need','how-often-do-horses-need-vaccines','vaccine-reactions-in-horses']),
 
- dict(slug='vaccine-reactions-in-horses', ids=[], urgent=True,
+ dict(slug='vaccine-reactions-in-horses', ids=['VET-QA-0600'], urgent=True,
   q='What reactions can horses have to vaccines, and when should I call the vet?',
   title='Horse Vaccine Reactions: What to Watch For',
   meta='Mild swelling, soreness, fever or dullness can follow a vaccine. Hives, colic, bleeding under the skin or collapse need a vet. Keep lot numbers.',

@@ -16,7 +16,7 @@ HELD = {
  'VET-QA-0089':'answer is about eye tearing, not diet — mismatched question',
 }
 PAGES = [
- dict(slug='uveitis-symptoms-and-causes', ids=['VET-QA-0080','VET-QA-0081'], urgent=True,
+ dict(slug='uveitis-symptoms-and-causes', ids=['VET-QA-0080','VET-QA-0081', 'VET-QA-0528'], urgent=True,
   q='What are the symptoms and causes of uveitis in horses?',
   title='Uveitis in Horses: Symptoms and Causes',
   meta='Uveitis shows as eye pain: squinting, tearing, light sensitivity and cloudiness. Causes include infection, trauma and an immune response. Call your vet.',

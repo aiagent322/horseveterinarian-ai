@@ -216,3 +216,35 @@ PAGES.extend([
 <p>The publication does not give a way to confirm a whole hay supply is free of beetles, or advice on sampling or disposing of suspect bales. See <a href="/qa/feeding/how-to-tell-if-hay-is-unsafe-to-feed/">how to tell if hay is unsafe</a> and <a href="/qa/feeding/grass-hay-or-alfalfa-for-horses/">grass hay or alfalfa</a>.</p>''',
   src=['azblister'], rel=['how-to-tell-if-hay-is-unsafe-to-feed','grass-hay-or-alfalfa-for-horses']),
 ])
+
+
+S.update({
+ 'aaeplam': ('AAEP — Laminitis: Prevention and Treatment (old.aaep.org)', 'https://old.aaep.org/horsehealth/laminitis-prevention-treatment'),
+})
+
+PAGES.extend([
+ dict(slug='what-to-do-if-a-horse-breaks-into-the-feed-room', ids=['VET-QA-0576'], urgent=True,
+  q='What should I do if my horse breaks into the feed room and eats a large amount of grain?',
+  title='Horse Broke Into the Feed Room: What to Do',
+  meta='AAEP: if a horse breaks into the feed room and binges on grain, call your veterinarian immediately, before symptoms appear. Laminitis can follow.',
+  short='The AAEP says to call your veterinarian immediately after a grain binge, before symptoms appear, so corrective action can start early. Do not wait for signs of laminitis, and do not keep feeding grain or pasture; the AAEP says to feed only grass hay until your veterinarian advises otherwise.',
+  body='''<h2>What the AAEP says to do</h2>
+<ul>
+<li>Call your veterinarian immediately, before symptoms appear, so corrective action can start early.</li>
+<li>Treat suspected laminitis as a medical emergency and contact your veterinarian right away.</li>
+<li>Stop all grain-based feeds and pasture during an episode, and feed only grass hay until your veterinarian advises otherwise.</li>
+<li>Store all grain securely out of the horse's reach.</li>
+</ul>
+<h2>Early signs of acute laminitis (AAEP)</h2>
+<ul>
+<li>Lameness, especially when turning in circles, or shifting lameness while standing.</li>
+<li>Heat in the feet and an increased digital pulse.</li>
+<li>Pain in the toe region when hoof testers are applied, and a reluctant gait.</li>
+<li>A "sawhorse stance," with the front feet stretched forward and the hind feet under the body.</li>
+</ul>
+<h2>What not to do</h2>
+<p>Do not wait for symptoms to develop before calling after a grain binge, and do not keep feeding grain-based feeds or pasture during an acute episode.</p>
+<h2>What the source does not cover</h2>
+<p>The AAEP page does not say how much grain is dangerous, how to treat colic from overeating, or what to do about feed intended for other species. Your veterinarian will ask what and how much was eaten and when. See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a> and <a href="/qa/lameness/preventing-laminitis-and-founder/">preventing laminitis</a>.</p>''',
+  src=['aaeplam'], rel=[]),
+])

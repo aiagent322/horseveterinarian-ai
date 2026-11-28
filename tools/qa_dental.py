@@ -207,3 +207,28 @@ PAGES = [
 <p>The sources reviewed give no timeframe such as "a day of not eating"; a horse that stops eating should be treated as urgent. See the <a href="/emergency/choke/">choke emergency guide</a>, the <a href="/emergency/not-eating/">not-eating guide</a> and <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a>.</p>''',
   src=['petmdteeth','tslndent','horsesenior','ufdent'], rel=['signs-of-dental-problems-in-horses','missing-teeth-causes-and-diet-changes','teeth-floating-risks-and-aftercare']),
 ]
+
+
+S.update({
+ 'msudental': ('Michigan State University College of Veterinary Medicine — Signs of Common Dental Problems', 'https://cvm.msu.edu/hospital/services/equine-services/for-owners/general-conditions-and-seeing-your-vet/dental-care/signs-of-common-dental-problems'),
+})
+
+PAGES.extend([
+ dict(slug='broken-or-loose-tooth-in-a-horse', ids=['VET-QA-0584'], urgent=False,
+  q='What should I do if I notice a broken or loose tooth in my horse?',
+  title='Broken or Loose Tooth in a Horse',
+  meta='Michigan State lists broken or lost teeth as a common horse dental problem. Call your veterinarian if you see quidding, odor, facial swelling or blood.',
+  short='Michigan State lists broken or lost teeth among common dental problems and says to contact your veterinarian if you notice signs such as dropping feed, foul mouth odor, facial swelling, nasal discharge, excessive drooling or blood in the mouth. The page gives no steps to take yourself.',
+  body='''<h2>Signs to call your veterinarian (Michigan State)</h2>
+<ul>
+<li>Dropping feed from the mouth (quidding) and undigested feed in the manure.</li>
+<li>Foul mouth odor, excessive drooling or blood in the mouth.</li>
+<li>Swelling or discharge from the nose, and facial swelling.</li>
+<li>Changes in body condition, poor performance, head tilting or resistance to the bridle.</li>
+</ul>
+<h2>Why a veterinary exam</h2>
+<p>Michigan State says horses with dental problems may show pain or no outward signs at all, which is why regular dental exams matter. It names broken or lost teeth, sharp enamel points that can cut the mouth, infected teeth and gums, over-worn teeth, periodontal disease, retained baby teeth and intrusive wolf teeth as common problems.</p>
+<h2>What the source does not cover</h2>
+<p>The page gives no specific steps for a broken or loose tooth, so do not try to remove or treat it yourself. See <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a> and <a href="/qa/dental/when-to-call-the-vet-for-eating-problems/">when to call the vet for eating problems</a>.</p>''',
+  src=['msudental'], rel=['signs-of-dental-problems-in-horses','when-to-call-the-vet-for-eating-problems']),
+])

@@ -225,3 +225,47 @@ PAGES.extend([
 <p>The AAEP list names no medications or doses; ask your veterinarian what to add. See <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">when to call the vet for a wound</a> and <a href="/qa/infectious/how-to-take-a-horses-temperature/">how to take a temperature</a>.</p>''',
   src=['aaepprep'], rel=['when-to-call-the-vet-for-a-horse-wound','shock-causes-signs-and-first-aid']),
 ])
+
+
+S.update({
+ 'ufevac': ('University of Florida IFAS Extension — Disaster preparedness for horses (VM252)', 'https://ask.ifas.ufl.edu/publication/VM252'),
+})
+
+PAGES.extend([
+ dict(slug='preparing-to-evacuate-horses-for-fire-or-flood', ids=['VET-QA-0553','VET-QA-0554'], urgent=False,
+  q='How should I prepare my horses for evacuation during a fire or flood?',
+  title='Preparing to Evacuate Horses for Fire or Flood',
+  meta='University of Florida IFAS: plan to evacuate for fire or flood. Prepare identification, records, a trailer, water and feed, and backup destinations ahead.',
+  short='The University of Florida IFAS says fire and flood call for an evacuation plan, not sheltering in place. Prepare permanent and temporary identification, copies of Coggins and vaccination records, a ready trailer with horses trained to load, 3 to 7 days of feed, water and medications, and one or two backup destinations.',
+  body='''<h2>Identification</h2>
+<ul>
+<li>Use permanent methods such as microchips, brands or lip tattoos, and keep microchip contact details current.</li>
+<li>Add temporary markings such as ID tags braided into the mane or tail, reflective collars or leg bands, or owner details written on the coat with livestock chalk. Attach anything to the head or neck with a breakaway halter, collar or Velcro closure.</li>
+</ul>
+<h2>Documents to have ready</h2>
+<ul>
+<li>Vaccination records, including Coggins and rabies, permanent ID and registration records, key medication prescriptions and health history, and a current health certificate.</li>
+<li>Identification photos, including some showing you with your horses.</li>
+<li>Paper copies in waterproof sleeves or laminated, plus digital backups.</li>
+</ul>
+<h2>Trailer and transport</h2>
+<ul>
+<li>Inspect the truck and trailer fully, including tires, wiring, floors and bearings, and keep the tow vehicle fueled.</li>
+<li>Train horses to load and unload before an emergency.</li>
+<li>Expect to stop at agricultural inspection stations and keep documents organized and easy to read.</li>
+</ul>
+<h2>Water, feed and supplies</h2>
+<ul>
+<li>Prepare a 3- to 7-day supply of feed, water and medications for each horse, and plan for 10 to 12 gallons of clean water per horse per day.</li>
+<li>Pack buckets, bedding, hay nets, halters and lead ropes, a first-aid kit with a thermometer, stethoscope, duct tape and wound and wrap materials, a flashlight, rain gear and basic tools.</li>
+</ul>
+<h2>Destination and afterward</h2>
+<ul>
+<li>Plan one or two backup destinations and contact shelters ahead to confirm policies and capacity. Arrange lodging for yourself, since many equine shelters do not house people.</li>
+<li>Assume feed, water and supplies will not be provided. Keep horses in individual stalls or with their home herd, and avoid sharing water, feed or equipment.</li>
+<li>Check each horse's temperature twice daily while sheltering and keep monitoring for 14 days after returning home.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The publication is not a veterinary emergency guide and does not say which records a vet needs for an emergency visit. See <a href="/qa/wounds/what-to-put-in-a-horse-first-aid-kit/">what to put in a first-aid kit</a>.</p>''',
+  src=['ufevac'], rel=['what-to-put-in-a-horse-first-aid-kit']),
+])

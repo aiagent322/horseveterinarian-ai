@@ -142,3 +142,38 @@ PAGES.extend([
 <p>The page does not explain why the wood causes laminitis. See <a href="/qa/toxic-plants/what-to-do-if-a-horse-eats-a-poisonous-plant/">what to do if a horse eats a poisonous plant</a> and <a href="/qa/toxic-plants/preventing-plant-poisoning-in-horses/">prevention</a>.</p>''',
   src=['umnwalnut'], rel=['what-to-do-if-a-horse-eats-a-poisonous-plant','preventing-plant-poisoning-in-horses']),
 ])
+
+
+S.update({
+ 'uconnbot': ('UConn Extension — Equine Botulism: Causes, Signs, and Prevention (J. Nadeau; EXT138, Aug 2025)', 'https://extension.uconn.edu/?p=17293'),
+})
+
+PAGES.extend([
+ dict(slug='botulism-in-horses-hay-and-feed-handling', ids=['VET-QA-0574'], urgent=True,
+  q='What is botulism and how does feed handling affect a horse\'s risk?',
+  title='Botulism in Horses: Hay and Feed Handling',
+  meta='UConn Extension: botulism in horses can follow feed or hay holding toxin, such as a dead animal in a bale. Signs include weakness and tremors. Call your vet.',
+  short='UConn Extension says botulism toxin blocks muscle contraction, including the diaphragm. Signs include tremors, weakness, drooling, trouble swallowing and inability to stand, and death can occur in one to two days. Inspect hay for dead animals, control rodents, and avoid wet or poor-quality round bales.',
+  body='''<h2>What it is</h2>
+<p>UConn Extension says botulism toxins from <em>Clostridium botulinum</em> block acetylcholine, so muscles cannot contract, including the diaphragm. Type B is the most common type in horses, and type C is linked to feed containing decomposed carcasses or animal bones. Horses can take in the bacteria from soil, which is most common in foals, or eat feed that already contains toxin, which is rare.</p>
+<h2>Signs and timing</h2>
+<ul>
+<li>Tremors, weakness, inability to stand and a stiff gait.</li>
+<li>Drooling, trouble swallowing and a hanging tongue.</li>
+<li>Loss of tail tone, dilated pupils, drooping eyelids and green or milky nasal discharge.</li>
+<li>Respiratory failure. Signs can appear within hours or up to 7 to 10 days after eating contaminated feed, and some horses are found dead.</li>
+</ul>
+<p>Call your veterinarian right away if you see these signs. UConn says antitoxin is the main treatment and works best at the first sign of illness; large toxin exposure often leads to death despite treatment.</p>
+<h2>Feed handling that lowers risk (UConn)</h2>
+<ul>
+<li>Inspect hay and feed for small dead animals, control rodents, and remove and bury dead animals promptly.</li>
+<li>Avoid poor-quality round bales, especially those baled too wet. Keep round bales covered, check them regularly, and feed only what horses can eat in about a week.</li>
+<li>UConn says hay should be baled below 22% moisture, or treated with acid preservatives.</li>
+<li>Vaccinate horses fed silage or haylage, because insufficient acidity can allow toxin production.</li>
+</ul>
+<h2>Vaccination</h2>
+<p>UConn says a USDA-approved vaccine protects only against type B. Unvaccinated horses, or those with unknown history, need a three-dose initial series and then annual revaccination. Ask your veterinarian for the right schedule.</p>
+<h2>What the source does not cover</h2>
+<p>It gives no way to confirm a bale is safe by sight alone. See <a href="/qa/toxic-plants/preventing-plant-poisoning-in-horses/">preventing plant poisoning</a> and <a href="/qa/feeding/how-to-tell-if-hay-is-unsafe-to-feed/">how to tell if hay is unsafe to feed</a>.</p>''',
+  src=['uconnbot'], rel=['preventing-plant-poisoning-in-horses','what-to-do-if-a-horse-eats-a-poisonous-plant']),
+])

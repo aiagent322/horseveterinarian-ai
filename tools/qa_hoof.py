@@ -228,3 +228,34 @@ PAGES.extend([
 <p>The article does not mention tetanus or how to stabilize the foot for transport. See <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a> and <a href="/qa/hoof/hoof-abscess-causes-and-prevention/">hoof abscess causes</a>.</p>''',
   src=['equusnails'], rel=['signs-of-hoof-problems-and-when-to-call','hoof-abscess-causes-and-prevention']),
 ])
+
+
+S.update({
+ 'equusshoe': ('EQUUS — What To Do When You Find a Lost Shoe (equusmagazine.com)', 'https://equusmagazine.com/horse-care/what-to-do-when-you-find-a-lost-shoe-8630'),
+})
+
+PAGES.extend([
+ dict(slug='what-to-do-if-a-horse-loses-a-shoe', ids=['VET-QA-0522'], urgent=False,
+  q='What should I do if my horse loses a shoe?',
+  title='What to Do If Your Horse Loses a Shoe',
+  meta='EQUUS: check a horse that lost a shoe for lameness, hoof damage, bleeding and wounds. Call a vet for lasting lameness, a sole wound or a shifting hoof wall.',
+  short='EQUUS says to check the horse for lameness, cracks or missing hoof wall around the nail holes, bleeding, and any wound on the sole or frog. Call the farrier or veterinarian if the hoof is bleeding, and call your veterinarian for significant lameness, a wound, or a hoof wall that shifts under weight.',
+  body='''<h2>What to check (EQUUS)</h2>
+<ul>
+<li><strong>Lameness:</strong> look for lameness in the leg. It may come from trauma higher up the leg or inside the foot, not just the hoof. Minor strains may improve with rest, but significant or lasting lameness needs a veterinarian.</li>
+<li><strong>Hoof damage:</strong> check around the nail holes for cracks or missing hoof wall.</li>
+<li><strong>Bleeding:</strong> look for blood at nail holes or other defects, which raises the risk of infection in deeper tissue.</li>
+<li><strong>Hoof wall stability:</strong> walk the horse on a smooth, hard surface. If any part of the wall shifts or spreads under weight, the crack is deeper than it looks.</li>
+<li><strong>Puncture wounds:</strong> check the sole and frog for any wound, however small, especially if the horse may have stepped on the shoe.</li>
+</ul>
+<h2>When to call</h2>
+<ul>
+<li>Call the farrier or your veterinarian if the hoof is bleeding.</li>
+<li>Call your veterinarian for significant or lasting lameness, any wound on the sole or frog, or a hoof wall that shifts.</li>
+</ul>
+<h2>Until help arrives</h2>
+<p>EQUUS advises restricting the horse's movement until the vet arrives, especially if the hoof wall is unstable. If a nail sticks out of the sole, leave it in place; see <a href="/qa/hoof/object-stuck-in-a-horses-hoof/">object stuck in a horse's hoof</a>. The article does not give turnout advice.</p>
+<h2>What the source does not cover</h2>
+<p>It does not describe how to protect or wrap the hoof, or how soon a farrier should reset the shoe. See <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a> and <a href="/qa/hoof/how-often-to-trim-or-shoe-a-horse/">how often to trim or shoe</a>.</p>''',
+  src=['equusshoe'], rel=['object-stuck-in-a-horses-hoof','signs-of-hoof-problems-and-when-to-call']),
+])

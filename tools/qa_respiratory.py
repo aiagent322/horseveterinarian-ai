@@ -197,7 +197,7 @@ PAGES = [
 </ul>''',
   src=['equuscough','ufasra','umnpneu'], rel=['causes-of-cough-in-horses','respiratory-treatment-options','pneumonia-complications-and-prevention']),
 
- dict(slug='common-respiratory-conditions-in-horses', ids=['VET-QA-0417','VET-QA-0418'], urgent=False,
+ dict(slug='common-respiratory-conditions-in-horses', ids=['VET-QA-0417','VET-QA-0418', 'VET-QA-0530'], urgent=False,
   q='What are common respiratory conditions and issues in horses?',
   title='Common Respiratory Conditions in Horses',
   meta='Common respiratory problems include viral infections, strangles, pneumonia and equine asthma (heaves), plus upper airway problems that affect performance.',
@@ -339,4 +339,28 @@ PAGES.extend([
 <h2>What the source does not cover</h2>
 <p>The page gives no specific transport or prevention steps, no timeline for signs after a trip, and no home care. See <a href="/qa/respiratory/signs-of-pneumonia-in-horses/">signs of pneumonia</a> and <a href="/qa/respiratory/pneumonia-treatment-and-recovery/">pneumonia treatment and recovery</a>.</p>''',
   src=['msdshipping'], rel=['signs-of-pneumonia-in-horses','pneumonia-treatment-and-recovery']),
+])
+
+
+S.update({
+ 'ucdsmoke': ('UC Davis Veterinary Medical Teaching Hospital — Smoke Inhalation Quick Reference Guide (G. Magdesian, J. Watson; no date shown)', 'https://www.vetmed.ucdavis.edu/sites/g/files/dgvnsk491/files/inline-files/smoke-inhalation-quick-reference-guide.pdf'),
+})
+
+PAGES.extend([
+ dict(slug='monitoring-a-horse-after-wildfire-smoke', ids=['VET-QA-0575'], urgent=False,
+  q='How should I monitor a horse after wildfire smoke exposure?',
+  title='Monitoring a Horse After Wildfire Smoke Exposure',
+  meta='UC Davis: normal resting breathing is 12 to 24 breaths a minute. Call a vet for over 30, nostril flaring, hard breathing, repeated coughing or nasal discharge.',
+  short='UC Davis says normal resting breathing is 12 to 24 breaths per minute. Have a veterinarian examine the horse if the resting rate stays above 30, the nostrils flare, breathing effort is obviously increased, coughing is repetitive or deep, or there is abnormal nasal discharge. Also watch for skin and tissue injury in the first few days.',
+  body='''<h2>What to watch (UC Davis)</h2>
+<p>Drs. Gary Magdesian and Joie Watson of the UC Davis Veterinary Medical Teaching Hospital say smoke exposure can cause respiratory injury ranging from mild irritation to severe airway or lung damage. Knowing what is normal helps you decide whether to call a veterinarian.</p>
+<ul>
+<li>Normal respiratory rate at rest: 12 to 24 breaths per minute.</li>
+<li>Have a veterinarian examine the horse if the resting rate is consistently above 30 breaths per minute.</li>
+<li>Also call for obvious nostril flaring, visibly increased effort in the abdomen and rib cage, repetitive or deep coughing, or abnormal nasal discharge.</li>
+<li>Watch for skin and tissue injury, especially in the first few days after exposure.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The guide gives no timeline for returning to work or advice on turnout, stall air or feeding, and its date is not shown. Ask your veterinarian before restarting exercise. See <a href="/qa/respiratory/normal-respiratory-rate-in-horses/">normal respiratory rate in horses</a> and <a href="/qa/respiratory/when-to-call-the-vet-for-nasal-discharge/">when to call the vet for nasal discharge</a>.</p>''',
+  src=['ucdsmoke'], rel=['normal-respiratory-rate-in-horses','causes-of-cough-in-horses']),
 ])

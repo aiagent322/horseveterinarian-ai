@@ -405,6 +405,9 @@
   "preventing-splints-in-horses": [
    "VET-QA-0306",
    "VET-QA-0309"
+  ],
+  "swollen-joint-or-wound-over-a-joint": [
+   "VET-QA-0526"
   ]
  },
  "infectious": {
@@ -625,7 +628,8 @@
   ],
   "common-respiratory-conditions-in-horses": [
    "VET-QA-0417",
-   "VET-QA-0418"
+   "VET-QA-0418",
+   "VET-QA-0530"
   ],
   "normal-respiratory-rate-in-horses": [
    "VET-QA-0419",
@@ -653,6 +657,9 @@
   ],
   "shipping-fever-signs-after-transport": [
    "VET-QA-0603"
+  ],
+  "monitoring-a-horse-after-wildfire-smoke": [
+   "VET-QA-0575"
   ]
  },
  "hoof": {
@@ -707,6 +714,9 @@
   ],
   "object-stuck-in-a-horses-hoof": [
    "VET-QA-0523"
+  ],
+  "what-to-do-if-a-horse-loses-a-shoe": [
+   "VET-QA-0522"
   ]
  },
  "dental": {
@@ -760,12 +770,16 @@
   ],
   "when-to-call-the-vet-for-eating-problems": [
    "VET-QA-0063"
+  ],
+  "broken-or-loose-tooth-in-a-horse": [
+   "VET-QA-0584"
   ]
  },
  "eye": {
   "uveitis-symptoms-and-causes": [
    "VET-QA-0080",
-   "VET-QA-0081"
+   "VET-QA-0081",
+   "VET-QA-0528"
   ],
   "uveitis-treatment-and-monitoring": [
    "VET-QA-0086",
@@ -851,6 +865,10 @@
   ],
   "what-to-put-in-a-horse-first-aid-kit": [
    "VET-QA-0497"
+  ],
+  "preparing-to-evacuate-horses-for-fire-or-flood": [
+   "VET-QA-0553",
+   "VET-QA-0554"
   ]
  },
  "neurologic": {
@@ -930,11 +948,15 @@
   ]
  },
  "vaccination": {
-  "which-vaccines-do-horses-need": [],
+  "which-vaccines-do-horses-need": [
+   "VET-QA-0493"
+  ],
   "how-often-do-horses-need-vaccines": [],
   "vaccines-for-show-and-traveling-horses": [],
   "vaccinating-foals-and-broodmares": [],
-  "vaccine-reactions-in-horses": []
+  "vaccine-reactions-in-horses": [
+   "VET-QA-0600"
+  ]
  },
  "toxic-plants": {
   "what-to-do-if-a-horse-eats-a-poisonous-plant": [
@@ -948,6 +970,9 @@
   "preventing-plant-poisoning-in-horses": [],
   "black-walnut-bedding-and-horses": [
    "VET-QA-0571"
+  ],
+  "botulism-in-horses-hay-and-feed-handling": [
+   "VET-QA-0574"
   ]
  },
  "foal-care": {
@@ -977,7 +1002,9 @@
   ],
   "how-to-cool-an-overheated-horse": [],
   "heat-exhaustion-heat-cramps-and-heatstroke-in-horses": [],
-  "anhidrosis-in-horses-when-a-horse-stops-sweating": [],
+  "anhidrosis-in-horses-when-a-horse-stops-sweating": [
+   "VET-QA-0541"
+  ],
   "keeping-horses-cool-in-hot-weather": [],
   "water-and-electrolytes-for-horses-in-hot-weather": []
  },
@@ -985,7 +1012,9 @@
   "do-horses-need-blankets-in-winter": [],
   "water-in-winter-and-impaction-colic-risk": [],
   "feeding-horses-in-cold-weather": [],
-  "winter-shelter-hoof-care-and-exercise-for-horses": [],
+  "winter-shelter-hoof-care-and-exercise-for-horses": [
+   "VET-QA-0544"
+  ],
   "signs-a-horse-is-too-cold": []
  },
  "mare-foaling": {
@@ -1009,6 +1038,9 @@
   "how-to-estimate-your-horses-weight-and-body-condition": [],
   "blister-beetles-in-alfalfa-hay": [
    "VET-QA-0572"
+  ],
+  "what-to-do-if-a-horse-breaks-into-the-feed-room": [
+   "VET-QA-0576"
   ]
  }
 }

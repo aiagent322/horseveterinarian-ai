@@ -583,3 +583,36 @@ PAGES = [
 <p>Neither source gives a conditioning schedule, hoof-balance guidance or advice for young horses. The HorseDVM page names no individual author or review date. Ask your veterinarian or farrier about your horse. A splint that causes lameness or swells quickly should be examined; see <a href="/qa/lameness/splints-in-horses/">splints in horses</a>.</p>''',
   src=['horsedvmsplint','umnsplint'], rel=['splints-in-horses','preventing-hoof-problems','preventing-tendon-injuries']),
 ]
+
+
+S.update({
+ 'umnjoint': ('University of Minnesota Extension — Joint infections in horses', 'https://extension.umn.edu/horse-health/joint-infections-horses'),
+})
+
+PAGES.extend([
+ dict(slug='swollen-joint-or-wound-over-a-joint', ids=['VET-QA-0526'], urgent=True,
+  q='What should I do if my horse has a swollen joint?',
+  title='Swollen Joint or Wound Over a Joint in a Horse',
+  meta='University of Minnesota Extension: treat any sign of an infected or contaminated joint as an emergency, check wounds over joints, and call your vet right away.',
+  short='The University of Minnesota says to treat any sign of an infected or contaminated joint as an emergency, check wounds over joints right away to see whether the joint is involved, and call your veterinarian. Poor or delayed treatment can harm soundness, athletic career and survival.',
+  body='''<h2>Signs of joint infection listed</h2>
+<ul>
+<li>Lameness that begins 8 to 24 hours after infection.</li>
+<li>Joint swelling, which you may or may not notice.</li>
+<li>Fever in mature horses once infection is established. Foals often run a fever before lameness or swelling appears.</li>
+<li>If joint fluid drains through an open wound, the horse is rarely lame and may not have swelling.</li>
+</ul>
+<h2>Why a wound over a joint matters</h2>
+<p>The source says wounds over the joint are the most common cause in mature horses. Joint diagnosis or surgery and some medications that weaken normal joint defenses are other risks. In foals, bacteria usually spread through the bloodstream from the navel, gut or lungs.</p>
+<h2>What to do</h2>
+<ul>
+<li>Treat any sign of an infected or contaminated joint as an emergency.</li>
+<li>Check wounds over joints right away to see whether the joint is involved.</li>
+<li>Call your veterinarian. The source says treatment can start on the farm, but an equine hospital is often the best option.</li>
+</ul>
+<h2>Why not to wait</h2>
+<p>The University of Minnesota says poor or delayed treatment can harm soundness, athletic career and survival. It reports that foals treated within two days of signs had a 71% survival rate against 4% for those treated later, and that early, aggressive treatment in racehorses led to 85% survival. Treatment involves joint fluid sampling, intravenous antibiotics, joint flushing, anti-inflammatory drugs and sometimes surgical cleaning.</p>
+<h2>What the source does not cover</h2>
+<p>The page is about joint infection. It does not list other causes of a swollen joint, such as arthritis or injury, and does not give home care. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a> and the <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">wound guide</a>.</p>''',
+  src=['umnjoint'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
+])
