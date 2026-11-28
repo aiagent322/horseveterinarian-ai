@@ -496,6 +496,9 @@
   ],
   "rabies-exposure-in-horses": [
    "VET-QA-0588"
+  ],
+  "what-is-a-coggins-test": [
+   "VET-QA-0549"
   ]
  },
  "skin": {
@@ -980,10 +983,20 @@
    "VET-QA-0493"
   ],
   "how-often-do-horses-need-vaccines": [],
-  "vaccines-for-show-and-traveling-horses": [],
-  "vaccinating-foals-and-broodmares": [],
+  "vaccines-for-show-and-traveling-horses": [
+   "VET-QA-0494"
+  ],
+  "vaccinating-foals-and-broodmares": [
+   "VET-QA-0567"
+  ],
   "vaccine-reactions-in-horses": [
    "VET-QA-0600"
+  ],
+  "vaccinating-a-horse-with-no-vaccination-records": [
+   "VET-QA-0495"
+  ],
+  "health-papers-for-horse-travel-cvi-and-coggins": [
+   "VET-QA-0548"
   ]
  },
  "toxic-plants": {
@@ -1022,7 +1035,16 @@
   "feeding-a-senior-horse": [],
   "why-is-my-older-horse-losing-weight": [],
   "common-health-problems-in-older-horses": [],
-  "exercise-and-saddle-fit-for-older-horses": []
+  "exercise-and-saddle-fit-for-older-horses": [],
+  "what-a-senior-horse-health-review-should-include": [
+   "VET-QA-0538"
+  ],
+  "how-to-monitor-an-older-horses-quality-of-life": [
+   "VET-QA-0537"
+  ],
+  "talking-with-your-vet-about-euthanasia-and-end-of-life-planning": [
+   "VET-QA-0602"
+  ]
  },
  "hot-weather": {
   "signs-of-heat-stress-in-horses": [

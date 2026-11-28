@@ -372,3 +372,36 @@ PAGES.extend([
 <p>See <a href="/qa/infectious/signs-of-west-nile-virus/">signs of West Nile virus</a> for another disease that can affect the nervous system.</p>''',
   src=['aaeprabies'], rel=['signs-of-west-nile-virus']),
 ])
+
+
+S.update({
+ 'psucoggins': ('Penn State Extension — What Is a Coggins Test? (B. Kirkland; updated Aug 2, 2022)', 'https://extension.psu.edu/what-is-a-coggins-test'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-is-a-coggins-test', ids=['VET-QA-0549'], urgent=False,
+  q='What is a Coggins test and when might it be requested?',
+  title='What Is a Coggins Test and When Is It Required?',
+  meta='A Coggins test is a blood test for equine infectious anemia antibodies. Penn State Extension: results expire after a year and are needed to cross state lines.',
+  short='Penn State Extension says a Coggins test is a blood test for antibodies to equine infectious anemia (EIA). A veterinarian draws the blood and an accredited lab runs it. Results expire one year after testing, and the test is required for interstate travel and by many shows, facilities and sales.',
+  body='''<h2>What it is (Penn State Extension, updated August 2, 2022)</h2>
+<ul>
+<li>A blood test that checks for antibodies to equine infectious anemia, a viral disease with no current treatment.</li>
+<li>A licensed veterinarian draws the blood and sends it to an accredited lab. The lab reports to the veterinarian, who shares the result with the owner.</li>
+<li>Results ("Coggins papers") come as a paper or electronic certificate. Keep them with the horse's health records.</li>
+</ul>
+<h2>When it is requested</h2>
+<ul>
+<li>Required for interstate travel. The article says all states required it for horses crossing state lines as of 2022.</li>
+<li>Many horse shows and equine facilities require it, as do sales and purchases.</li>
+<li>Results expire one year from the testing date. Pennsylvania exempts foals under six months whose dam tested negative, and other states set their own rules.</li>
+</ul>
+<h2>What a negative result means</h2>
+<p>It shows the antibody was absent at the time of testing only. The article still recommends biosecurity, such as fly control, sterile needles, and quarantining new horses for at least 14 days.</p>
+<h2>If a test is positive</h2>
+<p>The article says positive horses are lifelong carriers and must be permanently quarantined at least 200 yards from other horses, or euthanized. It does not say who reports positives to authorities, so ask your veterinarian about your state's rules.</p>
+<h2>What the source does not cover</h2>
+<p>It does not describe other test methods or give costs. See <a href="/qa/vaccination/health-papers-for-horse-travel-cvi-and-coggins/">health papers for horse travel</a>.</p>''',
+  src=['psucoggins'], rel=['fever-causes-and-signs','ehv-1-prevention-and-isolation']),
+])
