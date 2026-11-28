@@ -1309,6 +1309,28 @@
    "VET-QA-0741",
    "VET-QA-0742",
    "VET-QA-0743"
+  ],
+  "acupuncture-for-horses-what-studies-show": [
+   "VET-QA-0608",
+   "VET-QA-0609",
+   "VET-QA-0610",
+   "VET-QA-0611",
+   "VET-QA-0612",
+   "VET-QA-0613",
+   "VET-QA-0614",
+   "VET-QA-0615",
+   "VET-QA-0616"
+  ],
+  "acupuncture-safety-and-qualifications": [
+   "VET-QA-0617",
+   "VET-QA-0622"
+  ],
+  "acupressure-and-dry-needling-for-horses-what-studies-show": [
+   "VET-QA-0605",
+   "VET-QA-0606",
+   "VET-QA-0607",
+   "VET-QA-0799",
+   "VET-QA-0800"
   ]
  }
 }

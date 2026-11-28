@@ -359,3 +359,68 @@ PAGES.extend([
 ])
 _held=['VET-QA-0648','VET-QA-0650','VET-QA-0651','VET-QA-0655','VET-QA-0656','VET-QA-0657','VET-QA-0658','VET-QA-0659','VET-QA-0660','VET-QA-0661','VET-QA-0840','VET-QA-0733','VET-QA-0735','VET-QA-0736','VET-QA-0737','VET-QA-0738','VET-QA-0739','VET-QA-0740','VET-QA-0744','VET-QA-0745','VET-QA-0746','VET-QA-0843','VET-QA-0844']
 for k in _held: HELD[k]='chiro/massage: study, credential, law or price source not located/fetched'
+
+S.update({
+ 'acumerck': ('Merck Veterinary Manual — Acupuncture in Veterinary Patients (N. Robinson; reviewed Sept 2022)', 'https://www.merckvetmanual.com/management-and-nutrition/integrative-complementary-and-alternative-veterinary-medicine/acupuncture-in-veterinary-patients'),
+ 'acuucd': ('UC Davis Center for Equine Health — Acupuncture in Horses', 'https://ceh.vetmed.ucdavis.edu/node/2936'),
+ 'acuscoping': ('Animal Health Research Reviews 2017;18(2):177-185 — A scoping review of the evidence for efficacy of acupuncture in companion animals (W. Rose et al.)', 'https://pubmed.ncbi.nlm.nih.gov/29224586/'),
+ 'acunavic': ('Canadian Journal of Veterinary Research 1989;53(2):239-243 — Electroacupuncture in the treatment of chronic lameness in horses and ponies: a controlled clinical trial', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC1255553'),
+ 'acuheaves': ('Equine Veterinary Journal 2004;36(6):489-494 — The effects of a single acupuncture treatment in horses with severe recurrent airway obstruction (D. Wilson et al.)', 'https://madbarn.com/research/the-effects-of-a-single-acupuncture-treatment-in-horses-with-severe-recurrent-airway-obstruction'),
+ 'acuback': ('JAVMA 2005;227(2):281-286 — Evaluation of electroacupuncture treatment of horses with signs of chronic thoracolumbar pain (H. Xie, P. Colahan, E. Ott)', 'https://pubmed.ncbi.nlm.nih.gov/16047667'),
+ 'acugait': ('Veterinary Anaesthesia and Analgesia 2017;44(1):154-162 — A pilot study of the effects of acupuncture treatment on objective and subjective gait parameters in horses (B. Dunkel et al.)', 'https://www.pubmed.gov/26946316/'),
+ 'acupress': ('Effect of a Single Acupressure Treatment on the Mechanical Nociceptive Thresholds of the Equine Epaxial Back Musculature (randomized crossover, ten horses)', 'https://core.ac.uk/outputs/684310322'),
+ 'acudn': ('Animals 2025;15(15):2207 — Clinical Effectiveness of Dry Needling on Myofascial Trigger Points in Horses: A Prospective Algometric Controlled Study (Calatayud-Bonilla, Carmona, Prades)', 'https://mdpi.com/2076-2615/15/15/2207'),
+ 'acuivas': ('International Veterinary Acupuncture Society (IVAS) — What is Veterinary Acupuncture?', 'https://www.ivas.org/?p=89'),
+})
+PAGES.extend([
+ dict(slug='acupuncture-for-horses-what-studies-show', ids=['VET-QA-0608','VET-QA-0609','VET-QA-0610','VET-QA-0611','VET-QA-0612','VET-QA-0613','VET-QA-0614','VET-QA-0615','VET-QA-0616'], urgent=False,
+  q='What is acupuncture for horses and what do studies show for back pain, lameness, navicular and heaves?',
+  title='Acupuncture for Horses: What Studies Show',
+  meta='Equine acupuncture studies are small and mixed: electroacupuncture eased back pain in 15 horses, but navicular and heaves trials found no benefit over controls.',
+  short='Acupuncture usually means fine needles placed through the skin at selected points. A scoping review found a need for more high-quality trials. Small studies were mixed: electroacupuncture lowered back pain scores in 15 horses and changed gait in 8, while trials in navicular disease and heaves did not beat control groups.',
+  body='''<h2>What it is</h2>
+<p>UC Davis describes acupuncture as the insertion of fine needles through the skin at particular points to cause therapeutic effects. The Merck Veterinary Manual lists variations: electroacupuncture adds electrical stimulation, laser acupuncture uses light, and acupressure uses pressing techniques. Aquapuncture injects fluids such as vitamins, saline or herbs, and pharmacopuncture injects medications, so an injection called acupuncture is not necessarily drug-free.</p>
+<h2>Overall evidence</h2>
+<p>A 2017 scoping review of dogs, cats and horses (Rose and colleagues) identified 843 citations, including 179 experimental studies and 175 case reports or series, and called for more high-quality randomized trials. Results depend on the condition and method, and a result from one does not carry over to another.</p>
+<h2>Back pain (15 horses)</h2>
+<p>A University of Florida study (Xie, Colahan and Ott, 2005) randomly allocated 15 horses with chronic thoracolumbar pain to electroacupuncture (five treatments, every three days), phenylbutazone or saline. Pain scores in the electroacupuncture horses were significantly lower than baseline and than the other groups from the third treatment to 14 days after the last one. The study was small and some horses were reallocated after a washout, so it supports a possible benefit rather than proving one.</p>
+<h2>Gait (8 horses)</h2>
+<p>A randomized crossover pilot at the Royal Veterinary College (Dunkel and colleagues, 2017) gave eight horses three acupuncture treatments in 8 days. Treatment decreased hip hike difference under all test conditions and decreased subjective lameness scores, but the global score did not change significantly. A measured gait change does not show a condition has healed.</p>
+<h2>Navicular disease</h2>
+<p>A 1989 controlled trial of electroacupuncture, three times weekly for four weeks, included ten horses with navicular disease. Six improved, but there were no significant differences between treatment and control groups, so improvement over time cannot be credited to the treatment.</p>
+<h2>Heaves</h2>
+<p>In ten heaves-affected horses (Wilson and colleagues, 2004), a single acupuncture treatment during an attack caused no more improvement in lung function than handling the horse. The authors concluded acupuncture should not replace conventional treatment for heaves.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not give how many sessions a horse needs, session length or costs. See <a href="/qa/therapies/acupuncture-safety-and-qualifications/">acupuncture safety and qualifications</a> and <a href="/qa/therapies/acupressure-and-dry-needling-for-horses-what-studies-show/">acupressure and dry needling</a>.</p>''',
+  src=['acuucd','acumerck','acuscoping','acuback','acugait','acunavic','acuheaves'], rel=['acupuncture-safety-and-qualifications','acupressure-and-dry-needling-for-horses-what-studies-show']),
+
+ dict(slug='acupuncture-safety-and-qualifications', ids=['VET-QA-0617','VET-QA-0622'], urgent=False,
+  q='Who should perform acupuncture on a horse, and should it come before a veterinary diagnosis?',
+  title='Horse Acupuncture: Who Should Perform It and When',
+  meta='IVAS says acupuncture should never be given without a veterinary diagnosis and ongoing assessment, and should come from a licensed vet with formal training.',
+  short='The International Veterinary Acupuncture Society says acupuncture should never be administered without a proper veterinary medical diagnosis and ongoing assessment by a licensed veterinarian. It says a veterinary acupuncturist must be a licensed veterinarian and should have formal training. The Merck manual says it is generally regarded as safe if performed correctly.',
+  body='''<h2>Diagnosis first</h2>
+<p>IVAS states that acupuncture should never be administered without a proper veterinary medical diagnosis and an ongoing assessment of the patient's condition by a licensed veterinarian. A horse with signs of colic needs a veterinarian to find the cause first. Acupuncture is not a way to decide whether colic is surgical.</p>
+<h2>Who should do it</h2>
+<p>IVAS lists two criteria for a veterinary acupuncturist: a licensed veterinarian, and formal training in veterinary acupuncture. Ask which license and which training the person holds, and confirm both with the licensing board and the training provider.</p>
+<h2>Safety</h2>
+<p>The Merck Veterinary Manual says that, if performed correctly, acupuncture is generally regarded as safe, but caution should be exercised and appropriate training is always indicated.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not list complications, pain during needling or specific contraindications. See <a href="/qa/therapies/acupuncture-for-horses-what-studies-show/">what studies show</a>.</p>''',
+  src=['acuivas','acumerck'], rel=['acupuncture-for-horses-what-studies-show','acupressure-and-dry-needling-for-horses-what-studies-show']),
+
+ dict(slug='acupressure-and-dry-needling-for-horses-what-studies-show', ids=['VET-QA-0605','VET-QA-0606','VET-QA-0607','VET-QA-0799','VET-QA-0800'], urgent=False,
+  q='What do studies show for acupressure and trigger-point dry needling in horses?',
+  title='Acupressure and Dry Needling for Horses: Studies',
+  meta='A ten-horse crossover found acupressure raised pressure tolerance over sham, mostly in the thoracolumbar area. A 98-horse dry needling study had no sham group.',
+  short='Acupressure presses on points without needles. A ten-horse randomized crossover study found an immediate increase in pressure tolerance after acupressure compared with sham, mostly in the thoracolumbar region. In a 98-horse dry needling study, treated horses improved while untreated controls did not, but the controls received no sham needling.',
+  body='''<h2>Acupressure</h2>
+<p>The Merck Veterinary Manual lists pressing techniques (acupressure) as a method separate from needling. A randomized single-crossover trial of ten horses compared one acupressure treatment with sham treatment, measuring pressure thresholds before, right after and one day after. The results suggest an immediate increase in thresholds along the back muscles, most significantly in the thoracolumbar region. The comparison was against sham, not against needle acupuncture, so the study does not show acupressure works as well as needles.</p>
+<h2>Dry needling</h2>
+<p>Dry needling inserts a thin needle into a trigger point, a hypersensitive spot in a taut band of muscle. Merck notes that acupuncture needling is also called dry needling, so ask which approach a provider means. A 2025 prospective controlled study (Calatayud-Bonilla and colleagues) enrolled 98 horses with trigger points in the brachiocephalic neck muscle: 66 received weekly dry needling for three weeks and 32 received no intervention. The treated group showed reduced pain sensitivity and improved muscle function, while untreated horses showed no change. Because controls had no sham needling, part of the effect could come from handling or expectation, and the authors call for further robust studies on long-term effects.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not say whether a muscle twitch shows treatment worked, or how common post-needling soreness is. See <a href="/qa/therapies/acupuncture-for-horses-what-studies-show/">acupuncture studies</a>.</p>''',
+  src=['acumerck','acupress','acudn'], rel=['acupuncture-for-horses-what-studies-show','massage-for-horses-what-studies-show']),
+])
+for k in ['VET-QA-0618','VET-QA-0619','VET-QA-0620','VET-QA-0621','VET-QA-0623','VET-QA-0801','VET-QA-0802','VET-QA-0841','VET-QA-0842']:
+    HELD[k]='acupuncture: IVAS/Merck/UC Davis specifics, study, duration or price source not located/fetched'
