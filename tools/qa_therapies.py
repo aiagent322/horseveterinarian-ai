@@ -222,3 +222,53 @@ HELD.update({
  'VET-QA-0720': 'provider qualifications: no source fetched',
  'VET-QA-0837': 'provider price quotes: not publishing prices',
 })
+
+S.update({
+ 'bemerback': ('Journal of Equine Veterinary Science 2022;111:103867 — Effects of a Bio-Electromagnetic Energy Regulation Blanket on Thoracolumbar Epaxial Muscle Pain in Horses (Colorado State University)', 'https://pubmed.ncbi.nlm.nih.gov/35081474/'),
+ 'bemerbackaf': ('American Farriers Journal — Does the Bioenergy Blanket Help Back Pain in Horses?', 'https://www.americanfarriers.com/articles/13552-does-the-bioenergy-blanket-help-back-pain-in-horses'),
+ 'bemeranes': ('Animals 2024;14(24):3654 — Effect of BEMER Horse Therapy on Cardiopulmonary Function and Recovery Quality After Isoflurane Anesthesia in 100 Horses (Brandenberger et al.)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11672451/'),
+ 'bemervessel': ('Animals 2024;14(11):1538 — Infrared thermography and BEMER therapy in racing Thoroughbreds: a preliminary study (16 horses)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11171224/'),
+ 'bemertemp': ('Medycyna Weterynaryjna 2025;81(5):231-236 — Effect of BEMER physical vascular therapy on body surface temperature changes in racehorses: a pilot study', 'https://www.medycynawet.edu.pl/archives/summary/972-summary-2025/981-summary-052025/7000-summary-med-weter-81-5-231-236-2025'),
+ 'bemerex': ('Research in Veterinary Science 2022;144:108-114 — Effects of BEMER physical vascular therapy in horses under training (F. Dai et al.)', 'https://pubmed.ncbi.nlm.nih.gov/35114491/'),
+ 'pemfhock': ('The Horse — Pulsed Electromagnetic Field Therapy\\'s Effect on Equine Osteoarthritis (Colorado State University, six Thoroughbred mares)', 'https://thehorse.com/?p=136808'),
+ 'pemfhockyh': ('Your Horse — electromagnetic therapy and lame horses research', 'https://www.yourhorse.co.uk/?p=43463'),
+ 'pemfhoof': ('Equine Chronicle, Sept/Oct 2024 — PEMF therapy and thin soles (Matz et al., Journal of Equine Rehabilitation 2024)', 'https://equinechronicle.com/?p=284259'),
+})
+PAGES.extend([
+ dict(slug='bemer-for-horses-what-the-studies-show', ids=['VET-QA-0624','VET-QA-0625','VET-QA-0626','VET-QA-0627','VET-QA-0630','VET-QA-0632','VET-QA-0633'], urgent=False,
+  q='What do published studies show about BEMER therapy in horses?',
+  title='BEMER for Horses: What the Published Studies Show',
+  meta='BEMER studies in horses are small. Back pain, vessel width and recovery results are limited, and one 100-horse trial found worse anesthesia recovery scores.',
+  short='Published BEMER studies in horses are few and small. Eight horses with back pain improved on some measures without a control group. A 12-horse crossover trial did not confirm better exercise recovery. A 100-horse trial under anesthesia found worse recovery scores in the BEMER group.',
+  body='''<h2>Studies found</h2>
+<p>This page covers five equine BEMER studies: an eight-horse back pain cohort, a 12-horse exercise crossover trial, a 16-horse limb study, a 100-horse anesthesia trial and a 14-horse surface-temperature pilot.</p>
+<h2>Back pain (eight horses)</h2>
+<p>Colorado State University researchers treated eight working horses with back pain with a BEMER blanket for three consecutive days. The paper reports improved pressure-pain thresholds, postural stability and spinal flexibility; other measures showed no treatment effect. An American Farriers Journal summary says the authors acknowledged the lack of a control group and incomplete blinding, so the improvement cannot confidently be credited to BEMER alone.</p>
+<h2>Circulation (16 horses)</h2>
+<p>In a sham-controlled study of 16 Thoroughbreds wearing BEMER leg cuffs, ultrasound showed a significant increase in artery and vein diameter just after active therapy, while thermal imaging found no change in skin temperature in most areas. A 14-horse pilot (seven active, seven sham) found surface temperature was higher 15 minutes after active therapy than after sham. Vessel width and skin temperature do not by themselves show better healing or performance.</p>
+<h2>Exercise recovery and relaxation (12 horses)</h2>
+<p>A randomized, double-blinded, placebo-controlled crossover study of 12 warmblood horses (Dai and colleagues, 2022) found no significant effect on recovery of blood and behavior measures within one hour of moderate exercise. Horses had a lower LF/HF heart-rate-variability ratio while wearing the BEMER blanket and afterward, but the difference was not statistically significant. The authors state that substantial improvement in recovery was not confirmed.</p>
+<h2>Under anesthesia (100 horses)</h2>
+<p>In a randomized, investigator-blinded, placebo-controlled trial, 100 horses undergoing eye surgery under isoflurane received 15 minutes of BEMER or placebo blankets. The BEMER group had significantly higher recovery scores, which indicate worse recovery, while hemodynamic data did not differ. This applies to that anesthetic setting, not to ordinary use on a standing horse.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not test arthritis, tendon or ligament healing, or competition performance. They also do not establish a regulatory status for BEMER in horses. See <a href="/qa/therapies/magnawave-and-pemf-for-horses-what-studies-show/">MagnaWave and PEMF studies</a>.</p>''',
+  src=['bemerback','bemerbackaf','bemervessel','bemertemp','bemerex','bemeranes'], rel=['magnawave-and-pemf-for-horses-what-studies-show','laser-and-light-therapy-for-horses-what-studies-show']),
+
+ dict(slug='magnawave-and-pemf-for-horses-what-studies-show', ids=['VET-QA-0723','VET-QA-0722'], urgent=False,
+  q='What do studies show for MagnaWave and other PEMF therapy on horse arthritis and thin soles?',
+  title='MagnaWave and PEMF for Horses: What Studies Show',
+  meta='Small PEMF studies show brief or no objective benefit: six mares with hock arthritis improved at one hour only by vet score, and a hoof pilot showed no clear gain.',
+  short='Two small PEMF studies are on record. In six mares with arthritis a vet reported less lameness an hour after one MagnaWave treatment, but sensor asymmetry scores did not improve. In a 10-horse hoof pilot, sole depth did not differ significantly from controls at the measured site.',
+  body='''<h2>Arthritis (six mares)</h2>
+<p>Colorado State University researchers gave six middle-aged Thoroughbred mares with osteoarthritis a single PEMF treatment of 30 minutes at power level two on a MagnaWave machine. A veterinarian who did not know their history gave flexion tests at one hour, one day and one week. Your Horse reports that the veterinarian saw improvement an hour after treatment, but none of the mares showed improvement in sensor-measured asymmetry scores. The authors' conclusion, as reported, is that PEMF can temporarily reduce lameness but does not appear to give long-term improvement. Six horses without a control group cannot show a lasting benefit.</p>
+<h2>Thin soles (10 horses)</h2>
+<p>A pilot study in <em>Journal of Equine Rehabilitation</em> (Matz and colleagues, 2024) used ten adult horses. The PEMF group was treated at 22 Hz for ten minutes three times a week for 30 days; the control group had no intervention. Equine Chronicle reports no significant differences between groups in sole depth under the apex of the proximal phalanx. A pilot of this size does not show that PEMF thickens soles.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not evaluate MagnaWave for back pain, tendon healing or performance, nor settings, pricing, pregnancy or colic guidance. See <a href="/qa/therapies/bemer-for-horses-what-the-studies-show/">BEMER studies</a>.</p>''',
+  src=['pemfhock','pemfhockyh','pemfhoof'], rel=['bemer-for-horses-what-the-studies-show','laser-and-light-therapy-for-horses-what-studies-show']),
+])
+for k in ['VET-QA-0628','VET-QA-0629','VET-QA-0631','VET-QA-0634','VET-QA-0820','VET-QA-0821','VET-QA-0822','VET-QA-0823','VET-QA-0824','VET-QA-0825']:
+    HELD[k]='BEMER: company/FDA/price or absence-of-evidence claim; no source fetched'
+for k in ['VET-QA-0721','VET-QA-0724','VET-QA-0725','VET-QA-0726','VET-QA-0727','VET-QA-0728','VET-QA-0826','VET-QA-0827','VET-QA-0828','VET-QA-0829','VET-QA-0830','VET-QA-0831','VET-QA-0832','VET-QA-0833','VET-QA-0834']:
+    HELD[k]='MagnaWave: manufacturer guidance/FDA/absence-of-evidence claim; no source fetched'
+for k in ['VET-QA-0835','VET-QA-0836']: HELD[k]='MagnaWave prices/packages: not publishing'
