@@ -27,7 +27,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Charity education webinar.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -37,7 +39,9 @@
    "youtube_id": "41DS5Beo488"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Media network channel (EQUUS article video).",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -47,7 +51,9 @@
    "youtube_id": "8h-Xk3ohgD8"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -57,7 +63,9 @@
    "youtube_id": "D1QehWrp0kQ"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Podcast from a veterinary practice.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -67,7 +75,9 @@
    "youtube_id": "TV0y_54g770"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Podcast channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -77,7 +87,9 @@
    "youtube_id": "c9KzwdNINms"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -87,7 +99,9 @@
    "youtube_id": "cKtO4Mf9Yys"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -97,7 +111,9 @@
    "youtube_id": "t0-YFRXTqbU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Podcast channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

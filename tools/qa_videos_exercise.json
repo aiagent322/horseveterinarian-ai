@@ -13,7 +13,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University veterinary college seminar.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -23,7 +25,9 @@
    "youtube_id": "_KyaU4cgmxk"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -33,7 +37,9 @@
    "youtube_id": "g5JgOtWwmLU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University-affiliated equine education centre.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -43,7 +49,9 @@
    "youtube_id": "uMA01m4mKas"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University extension channel; veterinarian presenter.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

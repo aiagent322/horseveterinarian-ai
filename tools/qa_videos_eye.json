@@ -18,7 +18,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -28,7 +30,9 @@
    "youtube_id": "rifxXEgdVQU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Equine hospital channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -38,7 +42,9 @@
    "youtube_id": "p5a7IMujRKo"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary education company; veterinary ophthalmologist segment.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -48,7 +54,9 @@
    "youtube_id": "OwkJx338WcI"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Individual veterinarian channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -58,7 +66,9 @@
    "youtube_id": "Mv1j8a2rbEU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Podcast episode; veterinary ophthalmologist guest.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

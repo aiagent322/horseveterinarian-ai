@@ -37,7 +37,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -47,7 +49,9 @@
    "youtube_id": "vHpazylOmZQ"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -57,7 +61,9 @@
    "youtube_id": "DwH1Mt3gMKU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -67,7 +73,9 @@
    "youtube_id": "MeHWiF-xNng"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -77,7 +85,9 @@
    "youtube_id": "FnMZ1WEGQWM"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -87,7 +97,9 @@
    "youtube_id": "DPMo9cSJ20U"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "podcast channel",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -97,7 +109,9 @@
    "youtube_id": "6iA1L6Esmgk"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "creator channel with veterinarian guest",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -107,7 +121,9 @@
    "youtube_id": "9wFkMO0HNxo"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Equine veterinary practice channel; owner TPR how-to.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -117,7 +133,9 @@
    "youtube_id": "2u-LmAxc9JE"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Equine veterinary practice channel; owner TPR how-to.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

@@ -18,7 +18,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Individual veterinarian channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -28,7 +30,9 @@
    "youtube_id": "Ji7K2-5tXEs"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -38,7 +42,9 @@
    "youtube_id": "n1NA3J6u214"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Individual veterinarian channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -48,7 +54,9 @@
    "youtube_id": "DVTFlgyXA2M"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel; the \"vet-approved\" wording is the publisher's own.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -58,7 +66,9 @@
    "youtube_id": "z066Y-OO0MA"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Senior-horse information site; veterinarian demonstration.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

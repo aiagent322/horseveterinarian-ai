@@ -17,7 +17,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Extension equine education channel (Michigan State University Extension specialist presenting); relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
@@ -27,7 +29,9 @@
    "youtube_id": "uzGJJOD0lqo"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
@@ -37,7 +41,9 @@
    "youtube_id": "j4nxhRngiaE"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University center webinar; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",

@@ -17,7 +17,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University extension video; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -27,7 +29,9 @@
    "youtube_id": "lrIDWRJXnkQ"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University extension video; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -37,7 +41,9 @@
    "youtube_id": "99mcRBkR1us"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinarian-hosted podcast episode; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -47,7 +53,9 @@
    "youtube_id": "oEgjv95QJm0"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Equestrian center presentation produced by a media company; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

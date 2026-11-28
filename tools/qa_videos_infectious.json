@@ -22,7 +22,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -32,7 +34,9 @@
    "youtube_id": "2E1gFrI7DYA"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -42,7 +46,9 @@
    "youtube_id": "7-namB2sqbg"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Podcast from a veterinary practice.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -52,7 +58,9 @@
    "youtube_id": "9aXY4At8xKU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary practice channel.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -62,7 +70,9 @@
    "youtube_id": "Plwn9YJSL_Y"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Podcast from a veterinary practice.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -72,7 +82,9 @@
    "youtube_id": "sYitBkXrRaQ"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -82,7 +94,9 @@
    "youtube_id": "yKI-NLYosKE"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

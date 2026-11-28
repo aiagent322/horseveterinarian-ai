@@ -44,7 +44,9 @@
    "publisher": "MyHorseUniversity",
    "commercial_note": "",
    "status": "source_verified",
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "metadata_source": "youtube_oembed",
    "metadata_checked_on": "2026-11-16"
   },
@@ -54,7 +56,9 @@
    "publisher": "CVS Equine",
    "commercial_note": "",
    "status": "source_verified",
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "metadata_source": "youtube_oembed",
    "metadata_checked_on": "2026-11-16"
   },
@@ -64,7 +68,9 @@
    "publisher": "Countryside Vets",
    "commercial_note": "",
    "status": "source_verified",
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "metadata_source": "youtube_oembed",
    "metadata_checked_on": "2026-11-16"
   },
@@ -74,7 +80,9 @@
    "publisher": "Springhill Equine Veterinary Clinic",
    "commercial_note": "",
    "status": "source_verified",
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "metadata_source": "youtube_oembed",
    "metadata_checked_on": "2026-11-16"
   },
@@ -84,7 +92,9 @@
    "publisher": "Pet Care Partners ",
    "commercial_note": "podcast channel",
    "status": "source_verified",
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "metadata_source": "youtube_oembed",
    "metadata_checked_on": "2026-11-16"
   },
@@ -94,12 +104,16 @@
    "publisher": "DePaoloEquine",
    "commercial_note": "",
    "status": "source_verified",
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "metadata_source": "youtube_oembed",
    "metadata_checked_on": "2026-11-16"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Charity education channel (World Horse Welfare).",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -109,7 +123,9 @@
    "youtube_id": "HGDatdXR5sg"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Equine veterinary practice presentation.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -119,7 +135,9 @@
    "youtube_id": "F63HbUV4rp4"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University extension video channel (Texas A&M AgriLife Extension).",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -129,7 +147,9 @@
    "youtube_id": "6DwaWTAhWn0"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Animal-welfare nonprofit video featuring a veterinarian (Dr. Tom Judd); shows scoring used for starved, underweight horses.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

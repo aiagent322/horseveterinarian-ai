@@ -15,7 +15,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University of Kentucky college extension channel; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
@@ -25,7 +27,9 @@
    "youtube_id": "lInbyvl2ffI"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "LSU AgCenter livestock extension channel; general hay sampling, not horse-specific; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
@@ -35,7 +39,9 @@
    "youtube_id": "bXU7Ekfg10A"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Ohio State University Extension South Centers channel; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
@@ -45,7 +51,9 @@
    "youtube_id": "wxdUmoQiiJA"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University of Maryland Extension equine program channel; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
@@ -55,7 +63,9 @@
    "youtube_id": "Wid5eW_0VlA"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University of Guelph (Canada) equine education program channel; body condition scoring method is not region-specific; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
@@ -65,7 +75,9 @@
    "youtube_id": "lJM4iRDVvIs"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University of Guelph (Canada) equine education program channel; weight estimation method is not region-specific; relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",

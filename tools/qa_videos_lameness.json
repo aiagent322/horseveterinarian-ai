@@ -43,7 +43,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -53,7 +55,9 @@
    "youtube_id": "2s_VZoWjrVU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "creator channel with veterinarian guest",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -63,7 +67,9 @@
    "youtube_id": "9wFkMO0HNxo"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "online veterinary service channel",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -73,7 +79,9 @@
    "youtube_id": "TUkaK3vPbVo"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -83,7 +91,9 @@
    "youtube_id": "gE50AY5DqG8"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -93,7 +103,9 @@
    "youtube_id": "04xyzbA2XHM"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -103,7 +115,9 @@
    "youtube_id": "2JTIXdUYwXQ"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "University veterinary school channel (OSUHorse).",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -113,7 +127,9 @@
    "youtube_id": "xLv9KHnjafg"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Charity education channel (World Horse Welfare).",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -123,7 +139,9 @@
    "youtube_id": "kxpF6MeDfqI"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Charity education channel (World Horse Welfare).",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -133,7 +151,9 @@
    "youtube_id": "KxfPAYSZNgU"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Hosted on a horse-training education channel; presenter is Dr. Sue Dyson.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -143,7 +163,9 @@
    "youtube_id": "Xh6IORjasuo"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Educational channel of a commercial publisher (The Equine Institute); relevance judged from title and description only.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",
@@ -153,7 +175,9 @@
    "youtube_id": "xxmahbnzv_8"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Veterinary education platform (StreamZ Global); relevance judged from title and description only.",
    "metadata_checked_on": "2026-11-16",
    "metadata_source": "youtube_oembed",

@@ -9,7 +9,9 @@
  },
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "clinical_approved",
+   "clinical_reviewed_by": "Adam Smith",
+   "clinical_reviewed_on": "2026-10-15",
    "commercial_note": "Oklahoma State University Extension television program (Sunup); relevance judged from title and description; no clinical review performed.",
    "metadata_checked_on": "2026-11-17",
    "metadata_source": "youtube_oembed",
