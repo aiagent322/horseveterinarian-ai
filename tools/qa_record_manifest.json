@@ -1220,5 +1220,25 @@
   "can-a-horse-be-fed-without-grain": [
    "VET-QA-0503"
   ]
+ },
+ "therapies": {
+  "what-research-shows-about-cbd-for-horses": [
+   "VET-QA-0638",
+   "VET-QA-0639",
+   "VET-QA-0637",
+   "VET-QA-0640"
+  ],
+  "cbd-fda-status-thc-and-competition-rules": [
+   "VET-QA-0636",
+   "VET-QA-0641",
+   "VET-QA-0642"
+  ],
+  "herbal-calming-supplements-what-the-evidence-shows": [
+   "VET-QA-0678",
+   "VET-QA-0679",
+   "VET-QA-0680",
+   "VET-QA-0681",
+   "VET-QA-0683"
+  ]
  }
 }

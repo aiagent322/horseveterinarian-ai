@@ -2,7 +2,7 @@
 """Build /qa/ pages from tools/qa_<topic>.py. Run from repo root: python3 -I tools/build_qa.py"""
 import re, sys, json, os, html
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
-import qa_colic, qa_gi, qa_metabolic, qa_lameness, qa_infectious, qa_skin, qa_respiratory, qa_hoof, qa_dental, qa_eye, qa_wounds, qa_neuro, qa_exercise, qa_parasites, qa_equipment, qa_vaccination, qa_plants, qa_foal, qa_senior, qa_heat, qa_winter, qa_mare, qa_feed
+import qa_colic, qa_gi, qa_metabolic, qa_lameness, qa_infectious, qa_skin, qa_respiratory, qa_hoof, qa_dental, qa_eye, qa_wounds, qa_neuro, qa_exercise, qa_parasites, qa_equipment, qa_vaccination, qa_plants, qa_foal, qa_senior, qa_heat, qa_winter, qa_mare, qa_feed, qa_therapies
 T = qa_colic
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://horseveterinarian.ai'
@@ -100,6 +100,10 @@ TOPICS = [
       hub_title='Horse Hay, Water and Feeding Questions and Answers', hub_meta='Source-checked answers on feeding horses: how much hay, grass or alfalfa, reading a hay analysis, unsafe hay, ration balancers, water, salt and weight.',
       call='If a horse stops eating or drinking, shows colic signs, or has trouble breathing after a feed change, call your veterinarian. This page is educational and cannot assess your horse.',
       desc='%d questions: how much hay, grass or alfalfa, hay analysis, unsafe hay, ration balancers, water and salt, weight.', overview=('/conditions/colic/','Colic Overview'), emerg=('/emergency/not-eating/','Not Eating Emergency Guide')),
+ dict(key='therapies', name='Complementary Therapies', url='/qa/therapies/', mod=qa_therapies, h1='Complementary Therapies for Horses Questions &amp; Answers',
+      hub_title='Horse Complementary Therapies Questions and Answers', hub_meta='Source-checked answers on complementary therapies for horses: what studies show for CBD, herbal supplements, shockwave, laser and more. Ask your vet.',
+      call='If a horse is lame, colicky, off feed or in pain, call your veterinarian before trying any therapy. This page is educational and cannot assess your horse.',
+      desc='%d questions: what studies show for CBD, herbal supplements, shockwave, laser, magnetic devices and other therapies.', overview=('/conditions/colic/','Colic Overview'), emerg=('/emergency/not-eating/','Not Eating Emergency Guide')),
 ]
 TOPIC = TOPICS[0]
 tpl = open(os.path.join(ROOT, 'conditions/colic/index.html'), encoding='utf-8').read()
