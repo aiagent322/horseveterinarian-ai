@@ -235,7 +235,7 @@ S.update({
  'pemfhoof': ('Equine Chronicle, Sept/Oct 2024 — PEMF therapy and thin soles (Matz et al., Journal of Equine Rehabilitation 2024)', 'https://equinechronicle.com/?p=284259'),
 })
 PAGES.extend([
- dict(slug='bemer-for-horses-what-the-studies-show', ids=['VET-QA-0624','VET-QA-0625','VET-QA-0626','VET-QA-0627','VET-QA-0630','VET-QA-0632','VET-QA-0633'], urgent=False,
+ dict(slug='bemer-for-horses-what-the-studies-show', ids=['VET-QA-0624','VET-QA-0625','VET-QA-0626','VET-QA-0627','VET-QA-0630','VET-QA-0632','VET-QA-0633','VET-QA-0628','VET-QA-0629','VET-QA-0631'], urgent=False,
   q='What do published studies show about BEMER therapy in horses?',
   title='BEMER for Horses: What the Published Studies Show',
   meta='BEMER studies in horses are small. Back pain, vessel width and recovery results are limited, and one 100-horse trial found worse anesthesia recovery scores.',
@@ -251,10 +251,10 @@ PAGES.extend([
 <h2>Under anesthesia (100 horses)</h2>
 <p>In a randomized, investigator-blinded, placebo-controlled trial, 100 horses undergoing eye surgery under isoflurane received 15 minutes of BEMER or placebo blankets. The BEMER group had significantly higher recovery scores, which indicate worse recovery, while hemodynamic data did not differ. This applies to that anesthetic setting, not to ordinary use on a standing horse.</p>
 <h2>What the sources do not cover</h2>
-<p>They do not test arthritis, tendon or ligament healing, or competition performance. They also do not establish a regulatory status for BEMER in horses. See <a href="/qa/therapies/magnawave-and-pemf-for-horses-what-studies-show/">MagnaWave and PEMF studies</a>.</p>''',
+<p>None of these studies tests arthritis, tendon or ligament healing, or competition performance, and I did not find a BEMER study that does, so those benefits are not established here. Measurements such as vessel width, skin temperature, back flexibility or blood variables do not show faster race times, better scores or repair of an injured tendon. For regulatory status see <a href="/qa/therapies/pemf-devices-for-horses-fda-status-claims-and-practitioners/">PEMF devices: FDA status, claims and practitioners</a>. See <a href="/qa/therapies/magnawave-and-pemf-for-horses-what-studies-show/">MagnaWave and PEMF studies</a>.</p>''',
   src=['bemerback','bemerbackaf','bemervessel','bemertemp','bemerex','bemeranes'], rel=['magnawave-and-pemf-for-horses-what-studies-show','laser-and-light-therapy-for-horses-what-studies-show']),
 
- dict(slug='magnawave-and-pemf-for-horses-what-studies-show', ids=['VET-QA-0723','VET-QA-0722'], urgent=False,
+ dict(slug='magnawave-and-pemf-for-horses-what-studies-show', ids=['VET-QA-0723','VET-QA-0722','VET-QA-0721','VET-QA-0724','VET-QA-0725','VET-QA-0726'], urgent=False,
   q='What do studies show for MagnaWave and other PEMF therapy on horse arthritis and thin soles?',
   title='MagnaWave and PEMF for Horses: What Studies Show',
   meta='Small PEMF studies show brief or no objective benefit: six arthritic mares improved at one hour by vet score only, and a hoof pilot showed no clear gain.',
@@ -264,7 +264,7 @@ PAGES.extend([
 <h2>Thin soles (10 horses)</h2>
 <p>A pilot study in <em>Journal of Equine Rehabilitation</em> (Matz and colleagues, 2024) used ten adult horses. The PEMF group was treated at 22 Hz for ten minutes three times a week for 30 days; the control group had no intervention. Equine Chronicle reports no significant differences between groups in sole depth under the apex of the proximal phalanx. A pilot of this size does not show that PEMF thickens soles.</p>
 <h2>What the sources do not cover</h2>
-<p>They do not evaluate MagnaWave for back pain, tendon healing or performance, nor settings, pricing, pregnancy or colic guidance. See <a href="/qa/therapies/bemer-for-horses-what-the-studies-show/">BEMER studies</a>.</p>''',
+<p>Neither study compared device settings, so neither can show a stronger setting works better. Neither tested tendon or ligament injuries, back pain, competition performance or recovery after exercise, and I did not find a MagnaWave study that did, so none of those benefits is established here. The six-mare arthritis study showed no lasting change in sensor measurements, and the hoof pilot did not measure soundness or return to work. This page makes no claims on pricing, pregnancy or colic guidance; see <a href="/qa/therapies/pemf-devices-for-horses-fda-status-claims-and-practitioners/">PEMF devices: FDA status, claims and practitioners</a>. See <a href="/qa/therapies/bemer-for-horses-what-the-studies-show/">BEMER studies</a>.</p>''',
   src=['pemfhock','pemfhockyh','pemfhoof'], rel=['bemer-for-horses-what-the-studies-show','laser-and-light-therapy-for-horses-what-studies-show']),
 ])
 for k in ['VET-QA-0628','VET-QA-0629','VET-QA-0631','VET-QA-0634','VET-QA-0820','VET-QA-0821','VET-QA-0822','VET-QA-0823','VET-QA-0824','VET-QA-0825']:
