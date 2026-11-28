@@ -821,3 +821,59 @@ HELD.update({
  'VET-QA-0751':'osteopathy: 29-horse randomized sacroiliac trial not located; thesis abstract gives no horse count or randomization',
  'VET-QA-0675':'electrical stimulation: skin irritation from electrode pads not sourced',
 })
+
+S.update({
+ 'pdfda': ('FDA — How FDA Regulates Animal Devices', 'https://www.fda.gov/animal-veterinary/animal-health-literacy/how-fda-regulates-animal-devices'),
+ 'pdfda2': ('FDA — How FDA Regulates Veterinary Devices (pre-market approval not required)', 'https://www.fda.gov/animal-veterinary/animal-health-literacy/how-fda-regulates-veterinary-devices'),
+ 'pdmwsafe': ('MagnaWave support center — Is PEMF safe for everyone to use?', 'https://magnawavepemf.zendesk.com/hc/en-us/articles/360054660291-Is-PEMF-safe-for-everyone-to-use'),
+ 'pdmwimpl': ('MagnaWave support center — Can you use PEMF on animals with stents or metal implants?', 'https://magnawavepemf.zendesk.com/hc/en-us/articles/7849512162701-Can-you-use-PEMF-on-animals-with-stents-or-metal-implants'),
+ 'pdmwsens': ('MagnaWave support center — How does PEMF show which areas are sensitive?', 'https://magnawavepemf.zendesk.com/hc/en-us/articles/7843854043021-How-does-PEMF-show-which-areas-are-sensitive'),
+ 'pdmwblank': ('MagnaWave support center — Is MagnaWave PEMF the same as other magnetic therapy blankets and boots?', 'https://magnawavepemf.zendesk.com/hc/en-us/articles/7853216117133-Is-MagnaWave-PEMF-the-same-as-other-magnetic-therapy-blankets-and-boots'),
+ 'pdmwcert': ('MagnaWave support center — How do I get certified?', 'https://magnawavepemf.zendesk.com/hc/en-us/articles/7840758147597-How-do-I-get-certified'),
+ 'pdmwhands': ('MagnaWave support center — Does MagnaWave offer hands-on training?', 'https://magnawavepemf.zendesk.com/hc/en-us/articles/7841626230925-Does-MagnaWave-offer-hands-on-training'),
+ 'pdeqpoise': ('Equi-Poise Therapeutic Works blog (a MagnaWave practitioner) — muscle movement during sessions', 'https://equipoisetherapeuticworks.squarespace.com/blog'),
+ 'pdbemerpr': ('BEMER press release on Phelps Media Group — BEMER Horse-Set (device disclaimer)', 'https://phelpsmediagroup.com/?p=23009'),
+ 'pdreddot': ('Red Dot Award — BEMER Horse-Set product description', 'https://red-dot.org/project/bemer-horse-set-45960'),
+ 'pdreddotvet': ('Red Dot Award — BEMER VET Horse Set product description', 'https://red-dot.org/project/bemer-vet-11495-11492'),
+ 'pdbemerflyer': ('BEMER Equine Research News flyer (company material; PDF)', 'https://files.constantcontact.com/96ebb4ad401/8598cd9e-f7f0-4996-9c0a-621dcd0463a5.pdf?rdr=true'),
+ 'pdbemerttouch': ('BEMER equine page hosted by TTouch (company marketing)', 'https://ttouch.com/wp-content/uploads/bemer/equine/index.html'),
+ 'pdhorse98': ('The Horse — BEMER Ambassadors (sponsored feature on the Horse-Set)', 'https://thehorse.com/?p=98117'),
+ 'pdvca': ('VCA Animal Hospitals — What is Pulsed Electromagnetic Field therapy?', 'https://vcahospitals.com/know-your-pet/pulsed-electromagnetic-field-therapy'),
+ 'pdsmartpemf': ('SmartPak — Magnetic Therapy and PEMF for Horses (A. Kaneps, DVM, PhD, updated March 2024)', 'https://smartpakequine.com/learn-products/magnetic-therapy-and-pemf-for-horses'),
+ 'pdequimgmt': ('EquiManagement — Legislation Update: PEMF Use Restricted to Veterinarians in 3 States', 'https://equimanagement.com/news/legislation-update-pemf-use-restricted-to-veterinarians-in-3-states/'),
+ 'pdaaep': ('AAEP — Position on Roles of Healthcare Providers in Veterinary Medicine', 'https://aaep.org/resource/position-on-roles-of-healthcare-providers-in-veterinary-medicine/'),
+ 'pdaaepsup': ('AAEP — Position on Levels of Supervision', 'https://aaep.org/resource/position-on-levels-of-supervision/'),
+})
+PAGES.extend([
+ dict(slug='pemf-devices-for-horses-fda-status-claims-and-practitioners', ids=['VET-QA-0728','VET-QA-0634','VET-QA-0826','VET-QA-0820','VET-QA-0821','VET-QA-0822','VET-QA-0823','VET-QA-0825','VET-QA-0827','VET-QA-0828','VET-QA-0829','VET-QA-0833','VET-QA-0834'], urgent=False,
+  q='What should horse owners know about PEMF devices such as BEMER and MagnaWave: FDA status, company claims and practitioners?',
+  title='PEMF Devices for Horses: FDA Status, Claims, Practitioners',
+  meta='FDA does not require premarket approval for animal devices, so clearance claims do not show a PEMF device works. A company certificate is not a vet license.',
+  short='FDA does not require 510(k) or premarket approval for animal devices, so a clearance or registration claim does not show a PEMF device works. BEMER and MagnaWave say their devices are not medical treatment. A company certificate is not a veterinary license, and muscle twitching is not a diagnosis.',
+  body='''<h2>FDA status does not show effectiveness</h2>
+<p>FDA states that it does not require a 510(k), a premarket approval application or any other pre-market approval for devices intended for animals. It also says manufacturers that make or distribute only animal devices are not required to register their establishments or list their devices, and are exempt from post-marketing reporting. FDA adds that because it does not approve animal devices, labeling may be less developed than for approved animal drugs. Because FDA says it does not approve animal devices, an approval or clearance claim for an animal-only PEMF device is not the same as one for a human device, and neither that claim nor an electrical-safety label shows that a model heals an injury or improves performance. A BEMER flyer describes the Horse-Set as an FDA registered animal medical device; that is the company’s statement, and registration would not show the device works.</p>
+<h2>What the companies say these devices are</h2>
+<p>BEMER’s own press release says its devices are wellness and fitness systems not intended to diagnose, treat, cure or prevent any disease. MagnaWave’s support center says its machines are not medical machines and do not treat, cure or heal diseases or their symptoms, and that you should ask your veterinarian before using any PEMF machine. Product descriptions and advertised benefits are separate from evidence; see the studies on <a href="/qa/therapies/bemer-for-horses-what-the-studies-show/">BEMER</a> and <a href="/qa/therapies/magnawave-and-pemf-for-horses-what-studies-show/">MagnaWave and PEMF</a>.</p>
+<p>Red Dot, a design award, describes the BEMER Horse-Set as a blanket and cuffs with integrated signal controllers, and a BEMER-hosted page describes magnetic coils in the blanket, leg wraps and neck applicator. A BEMER flyer describes a proprietary signal configuration, and the company’s marketing says it is meant to improve small-vessel circulation; a sponsored feature in The Horse says the set grew out of the human product and was adapted for horses. Human-product research or authorization therefore does not automatically show a benefit in horses.</p>
+<h2>BEMER is not every PEMF device</h2>
+<p>VCA Animal Hospitals notes that PEMF output varies by manufacturer, with different signals and intensities, and advises finding out what signal a device produces and what evidence supports the claims. It also says solid clinical evidence of clear benefit is lacking, with some studies positive and others no different from placebo. A SmartPak article by veterinary surgeon Andris Kaneps takes a more favorable view, saying PEMF has considerable research identifying positive benefits while static magnetic therapy is not yet proven in equine medicine. Those two assessments disagree. I did not find a head-to-head equine trial comparing BEMER with MagnaWave, so no source I read shows one is better.</p>
+<h2>PEMF, static magnets and TENS</h2>
+<p>Static magnet blankets, pads and wraps carry sewn-in magnets, while PEMF devices pulse a field and <a href="/qa/therapies/tens-and-nmes-for-horses-what-they-are-and-the-evidence/">TENS</a> sends current through skin electrodes. MagnaWave’s FAQ claims its machines do in 10 minutes what blankets do in two to three weeks. I read no study supporting that comparison, and that different technology does not show better results.</p>
+<h2>Twitching is not a diagnosis</h2>
+<p>MagnaWave’s FAQ explains that muscles twitch in sensitive areas because the pulse bounces off inflammation, lactic acid build-up or scar tissue. A MagnaWave practitioner’s blog says muscle movement is common, is not required for benefit, and is not a reason to raise the power; it says to watch the animal’s comfort. I found no study validating twitching as a way to find injuries, so it does not show where a horse is injured or that tissue is damaged or healthy. An undiagnosed lameness needs a veterinary exam.</p>
+<h2>Implants</h2>
+<p>MagnaWave says its machines should not be used by anyone with a battery-powered implanted device such as a pacemaker, because magnetic fields can interfere with them. For stents and other metal implants it answers that PEMF can be used on animals, because the field goes around the metal to the tissue around it. These are different situations, and I did not read guidance on use soon after surgery.</p>
+<h2>What a practitioner certificate means</h2>
+<p>MagnaWave certification is an online, self-paced course with quizzes, plus an optional one-day hands-on session. EquiManagement reports that no state sets education or qualification requirements for PEMF practitioners, and that Missouri, Nebraska and Oklahoma classify PEMF as veterinary medicine, so only licensed veterinarians may provide it (the article gives no year); it says most other states define veterinary medicine broadly enough that PEMF could fall within it. The AAEP position is that an attending veterinarian supervises the healthcare team and decides whether a provider is competent before delegating tasks. A company certificate is therefore not a veterinary license.</p>
+<h2>What the sources do not cover</h2>
+<p>I could not read manufacturer guidance on use during pregnancy or colic, on soreness after sessions, or on session and machine prices, so this page makes no claims on them. Ask your veterinarian about those before a session.</p>''',
+  src=['pdfda','pdfda2','pdmwsafe','pdmwimpl','pdmwsens','pdmwblank','pdmwcert','pdmwhands','pdeqpoise','pdbemerpr','pdreddot','pdreddotvet','pdbemerflyer','pdbemerttouch','pdhorse98','pdvca','pdsmartpemf','pdequimgmt','pdaaep','pdaaepsup'], rel=['magnawave-and-pemf-for-horses-what-studies-show']),
+])
+for k in ['VET-QA-0628','VET-QA-0629','VET-QA-0631','VET-QA-0634','VET-QA-0820','VET-QA-0821','VET-QA-0822','VET-QA-0823','VET-QA-0825','VET-QA-0721','VET-QA-0724','VET-QA-0725','VET-QA-0726','VET-QA-0728','VET-QA-0826','VET-QA-0827','VET-QA-0828','VET-QA-0829','VET-QA-0833','VET-QA-0834']:
+    HELD.pop(k,None)
+HELD.update({
+ 'VET-QA-0727':'MagnaWave: yawning/lowered head as proof of effect: no source found',
+ 'VET-QA-0830':'MagnaWave: soreness/fatigue manufacturer statement not readable',
+ 'VET-QA-0831':'MagnaWave: pregnancy guidance not found on manufacturer pages (practitioner pages only)',
+ 'VET-QA-0832':'MagnaWave: colic guidance not found on manufacturer pages; a practitioner page conflicts',
+})
