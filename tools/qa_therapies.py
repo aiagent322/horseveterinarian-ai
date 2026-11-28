@@ -533,3 +533,90 @@ HELD.update({
  'VET-QA-0797':'ultrasound: sedation caution not seen in source text',
  'VET-QA-0798':'ultrasound: dog bone-healing evidence not located',
 })
+
+S.update({
+ 'hjdc': ('Pharmacokinetics of harpagoside in horses after intragastric administration of a Devil’s claw (Harpagophytum procumbens) extract (Axmann et al., 2019)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7379497'),
+ 'hjcurc': ('Equine Veterinary Education 2022;34(12):e591-e602 — Effect of an oral supplement containing curcumin extract (Longvida) on lameness due to osteoarthritis and gastric ulcer scores (Andrews et al.; abstract record)', 'https://www.infona.pl/resource/bwmeta1.element.wiley-eve-v-34-i-12-eve13616'),
+ 'hjcurcabs': ('Absorbine — LSU curcumin horse study results (manufacturer-hosted conference-version abstract, six Thoroughbreds)', 'https://absorbine.com/blogs/articles/new-optimized-curcumin-supplement-study-results'),
+ 'hjulcer': ('Louisiana State University repository — Effects of supplements containing turmeric and devil’s claw on equine gastric ulcer scores and gastric juice pH (St. Blanc et al., Equine Veterinary Education 2020)', 'https://repository.lsu.edu/vetmed_pubs/650'),
+ 'hjulcerker': ('Kentucky Equine Research — Gastric health of horses: effect of devil’s claw and turmeric', 'https://ker.com/?p=27139'),
+ 'hjulcerhorse': ('The Horse — summary of the turmeric and devil’s claw gastric ulcer study (label caution under NASC rules)', 'https://thehorse.com/?p=96496'),
+ 'hjcart': ('F1000Research 2013 — Curcumin reduces prostaglandin E2, matrix metalloproteinase-3 and proteoglycan release in the secretome of interleukin 1β-treated articular cartilage (PMID 24555068)', 'https://pubmed.ncbi.nlm.nih.gov/24555068/'),
+ 'hjcart2': ('F1000Research 2013, version 2 — equine cartilage explant and chondrocyte curcumin study, methods and cytotoxicity', 'https://f1000research.com/articles/2-147/v2'),
+ 'hjtama': ('Veterinary Medicine and Science 2022;8(5):1936-1945 — TamaFlex: a novel nutraceutical blend improves lameness and joint functions in working horses (Jain et al.)', 'https://doaj.org/article/fb2e9b09d6934aa0ab60a851171c1cad'),
+ 'botbos': ('Life 2023;13(3):750 — Dietary supplementation with Boswellia serrata, Verbascum thapsus and Curcuma longa in show jumping horses (Beghelli et al.)', 'https://pubmed.ncbi.nlm.nih.gov/36983904/'),
+ 'botbosprod': ('University of Bologna repository — Beghelli et al. 2023 record with product composition', 'https://cris.unibo.it/handle/11585/923333'),
+ 'resvhock': ('American Farriers Journal — Resveratrol benefits horses with hock lameness, researchers say (JAVMA randomized, blinded, placebo-controlled trial, 45 horses)', 'https://www.americanfarriers.com/articles/8848-resveratrol-benefits-horses-with-hock-lameness-researchers-say'),
+ 'resvhockhorse': ('The Horse — resveratrol after intra-articular triamcinolone in the lower hock joints (A. Watts and colleagues)', 'https://thehorse.com/?p=8914'),
+ 'resvcyto': ('International Journal of Molecular Sciences 2020 — Effects of orally administered resveratrol on TNF, IL-1β, leukocyte phagocytic activity and oxidative burst function in horses (PMC7073105)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7073105'),
+ 'rosehip': ('Comparative Exercise Physiology 2012;8(3/4):195-201 — The absorption of natural vitamin C in horses and anti-oxidative capacity: a randomised, controlled study on trotters during a three-month intervention period (Winther et al.; University of Copenhagen record)', 'https://test01.ku.dk/:obvius/pureproxy/3974268/en/publications/the-absorption-of-natural-vitamin-c-in-horses-and-anti-oxidative-'),
+ 'magedner': ('Equine Veterinary Journal 47(3):302-307 — Does a magnetic blanket induce changes in muscular blood flow, skin temperature and muscular tension in horses? (Edner et al.; AGRIS record)', 'https://agris.fao.org/search/fr/records/65df4394b766d82b1800ff1d'),
+ 'magedner2': ('Stable Management / University of Minnesota Extension — summary of the magnetic blanket study in ten healthy horses', 'https://stablemanagement.com/?p=6324'),
+ 'magedner3': ('The Horse — Magnetic blankets’ impacts on horses studied', 'https://thehorse.com/149687/magnetic-blankets-impacts-on-horses-studied/'),
+ 'magsteyn': ('Effect of a static magnetic field on blood flow to the metacarpus in horses (Steyn, Ramey, Kirschvink, Uhrig)', 'https://web.gps.caltech.edu/~jkirschvink/pdfs/HorseMagnet.pdf'),
+})
+PAGES.extend([
+ dict(slug='herbal-joint-supplements-for-horses-what-studies-show', ids=['VET-QA-0684','VET-QA-0685','VET-QA-0686','VET-QA-0687','VET-QA-0688','VET-QA-0689'], urgent=False,
+  q='What do studies show for turmeric, curcumin, devils claw and tamarind joint supplements in horses?',
+  title='Herbal Joint Supplements for Horses: What Studies Show',
+  meta='Herbal joint supplement studies test specific products: devils claw absorption in six horses, curcumin weight bearing in ten, ulcer scores in twelve.',
+  short='Each study tested one product, not the herb in general. Devils claw research measured absorption in six horses, not pain relief. A curcumin product improved weight bearing in some of ten osteoarthritic horses, and a tamarind-turmeric blend reduced lameness in 22 horses. Turmeric and devils claw did not worsen ulcer scores in twelve horses.',
+  body='''<h2>Read results as product results</h2>
+<p>The trials below tested named products with set ingredients, so a result does not carry over to kitchen turmeric, a different extract or a different brand.</p>
+<h2>Devils claw: absorption, not pain relief</h2>
+<p>An Austrian study gave six horses a single dose of a devils claw extract (FB 8858) by nasogastric tube at two dose levels, 7 days apart, and measured harpagoside in blood plasma. Harpagoside could be detected for up to 9 hours, and the horses had no clinically detectable side effects. The study reports absorption data, so it does not show devils claw relieves arthritis pain or lameness.</p>
+<h2>A curcumin product and weight bearing</h2>
+<p>Andrews and colleagues at Louisiana State University studied a herbal supplement containing curcumin extract (Longvida) with other ingredients. Ten Thoroughbreds with naturally occurring chronic osteoarthritis were randomized in a two-period crossover to the supplement or no supplement for 30 days. Peak vertical force on the force platform was significantly higher in the lame limb of supplemented horses at day 15 and day 30, and the authors concluded the product improved weight bearing in some treated horses. The comparison was with no supplement, not with an anti-inflammatory drug, so the study does not show it works as well as one. An earlier conference version on the manufacturer site (six horses) reported no treatment effect on the veterinary lameness examination, and the supplement manufacturer hosts that page.</p>
+<h2>Kitchen turmeric</h2>
+<p>The product above contained a formulated curcumin extract plus other ingredients. Ordinary turmeric powder was not tested, so the result cannot be assumed to apply to it.</p>
+<h2>Stomach ulcers (12 horses)</h2>
+<p>Louisiana State University researchers gave a turmeric and devils claw supplement to Thoroughbreds that already had gastric ulcers on gastroscopy; 12 horses were assigned to supplement or control. Ulcer scores were significantly lower in both groups by the final scope, so the supplement did not worsen ulcers in this small group. The Horse notes that under North American Supplement Council rules, joint supplements with turmeric and devils claw must carry a label caution that they can be gastrointestinal irritants.</p>
+<h2>Curcumin in laboratory cartilage</h2>
+<p>A UK study used cartilage explants and cells from the fetlock joints of horses from abattoirs and veterinary practices. Non-toxic curcumin concentrations reduced release of inflammatory and cartilage-breakdown markers after IL-1 beta stimulation: proteoglycan and PGE2 at 3 micromolar and above, MMP-3 at 12 micromolar and above. No toxicity appeared in explants up to 25 micromolar over five days, and the study also tested concentrations that were toxic to cells. These are tissue-culture findings, not proof that feeding turmeric rebuilds cartilage.</p>
+<h2>Tamarind and turmeric blend (22 horses)</h2>
+<p>A 12-week single-center, randomized, blinded, placebo-controlled trial gave 22 lame horses (AAEP grade 2 to 4) 2.5 g a day of the blend NXT15906F6 (sold as TamaFlex) or placebo for 84 days. The abstract reports reduced lameness over time compared with placebo and lower inflammatory markers. It is evidence about that blend only, and I did not find the funding disclosures.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find horse evidence on yucca or on interactions between herbal joint supplements and bute or other drugs. Ask a veterinarian to review every ingredient against your horse medications. See <a href="/qa/therapies/resveratrol-boswellia-and-rosehip-for-horses-studies/">resveratrol, Boswellia and rosehip</a>.</p>''',
+  src=['hjdc','hjcurc','hjcurcabs','hjulcer','hjulcerker','hjulcerhorse','hjcart','hjcart2','hjtama'], rel=['resveratrol-boswellia-and-rosehip-for-horses-studies','herbal-calming-supplements-what-the-evidence-shows']),
+
+ dict(slug='resveratrol-boswellia-and-rosehip-for-horses-studies', ids=['VET-QA-0753','VET-QA-0755','VET-QA-0756','VET-QA-0757','VET-QA-0758'], urgent=False,
+  q='What do horse studies show for resveratrol, Boswellia and rosehip supplements?',
+  title='Resveratrol, Boswellia and Rosehip for Horses: Studies',
+  meta='Resveratrol was studied with hock injections and in healthy horses; Boswellia and rosehip studies measured blood markers, not arthritis pain.',
+  short='Horse research exists but is limited. Resveratrol was tested alongside hock corticosteroid injections and, separately, in healthy horses with no change in measured immune responses. A Boswellia blend and a rosehip powder were studied for blood markers, not arthritis pain.',
+  body='''<h2>Resveratrol after hock injections (45 horses)</h2>
+<p>A randomized, blinded, placebo-controlled trial followed 45 client-owned horses with lameness localized to the lower hock joints. All horses first received triamcinolone injections into the hock joints. They then took a resveratrol product (Equithrive Joint) or placebo twice daily for 4 months. The percentage of riders reporting better performance was significantly higher in the resveratrol group, and The Horse reports the resveratrol horses were significantly less lame at the recheck, both objectively and subjectively. Because every horse had the injections, the trial tests resveratrol as an add-on, not a replacement for veterinary joint treatment.</p>
+<h2>Resveratrol in healthy horses (12 horses)</h2>
+<p>A randomized, double-blinded, placebo-controlled study gave 12 healthy adult horses the manufacturer-recommended resveratrol dose or placebo for 3 weeks. It found no significant differences in phagocytosis, oxidative burst, or stimulated TNF and IL-1 beta production. This limits claims about anti-inflammatory effects of that product in healthy horses, and it does not rule out effects in horses with joint disease.</p>
+<h2>Boswellia in a blend (show jumpers)</h2>
+<p>A placebo-controlled blind study in show jumping horses tested a commercial supplement containing Verbascum thapsus leaf powder, Curcuma longa and Boswellia serrata extracts for 10 days. It measured serum proteins, antioxidant status and gene expression, and reported lower expression of several inflammatory genes (including IL-1 alpha and IL-6) in supplemented horses. Boswellia was one of three ingredients, and the study did not measure arthritis pain, so it does not show Boswellia alone relieves it.</p>
+<h2>Rosehip and vitamin C (16 horses)</h2>
+<p>A University of Copenhagen study randomly allocated 16 trotters to 25 g or 50 g of rosehip powder daily (about 125 mg and 250 mg vitamin C) for three months. At 250 mg, serum vitamin C rose significantly after 14 days; at 125 mg there was a trend that was not statistically significant after 84 days. The authors concluded the rosehip vitamin C is absorbed enough to raise serum levels at under 500 mg a day. The study measured blood vitamin C and oxidative activity, not arthritis pain or joint repair. The copy I found was hosted by a rosehip product seller, so funding is unclear.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find the aged-gelding Boswellia joint trial, so this page makes no claim about it. See <a href="/qa/therapies/herbal-joint-supplements-for-horses-what-studies-show/">herbal joint supplements</a>.</p>''',
+  src=['resvhock','resvhockhorse','resvcyto','botbos','botbosprod','rosehip'], rel=['herbal-joint-supplements-for-horses-what-studies-show']),
+
+ dict(slug='magnetic-blankets-and-wraps-for-horses-what-studies-show', ids=['VET-QA-0777','VET-QA-0778','VET-QA-0779','VET-QA-0781'], urgent=False,
+  q='Do static magnetic blankets and wraps change blood flow, warmth or back pain sensitivity in horses?',
+  title='Magnetic Blankets and Wraps for Horses: Studies',
+  meta='A ten-horse trial found magnetic blankets no different from nonmagnetic ones for back blood flow, skin warmth, pressure sensitivity or behavior.',
+  short='In a blinded crossover trial of ten healthy horses, magnetic blankets had no additional effect on back muscle blood flow, skin temperature, pressure sensitivity or behavior compared with nonmagnetic blankets. A separate study found magnetic wraps worn for 48 hours did not increase blood flow to the metacarpus.',
+  body='''<h2>Blankets: the claims</h2>
+<p>Magnetic horse blankets have rows of magnets sewn into the filling, and some manufacturers claim they increase blood flow, reduce muscle tension and help prevent and treat musculoskeletal injuries.</p>
+<h2>Blanket trial (10 horses)</h2>
+<p>Swedish researchers (Edner and colleagues) ran a prospective, randomized, blinded, placebo-controlled crossover study in 10 healthy horses. They measured back muscle blood flow by photoplethysmography, skin temperature, pressure sensitivity by algometry, and behavior. Active magnetic blankets did not produce additional significant effects compared with nonmagnetic blankets. Skin temperature rose similarly under both, so warmth under a magnetic blanket does not show the magnets are doing anything. Dr. Edner said an ordinary blanket probably increases blood flow as much as a magnetic one. The horses were healthy, so the study cannot show whether magnets help a horse with back disease.</p>
+<h2>Leg wraps and blood flow</h2>
+<p>Steyn and colleagues tested commercially available magnetic wraps in horses and concluded that the static magnetic field from wearing them for 48 hours did not increase blood flow to the portion of the metacarpus examined.</p>
+<h2>Magnetic boots and tendon healing</h2>
+<p>That wrap study measured blood flow to the metacarpus. It did not measure tendon repair, so it cannot support the claim that magnetic boots heal a bowed tendon, and I found no study that tested that claim.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find a comparison of magnet strengths (gauss ratings), or a source separating static magnets from pulsed electromagnetic field devices. For pulsed devices see <a href="/qa/therapies/magnawave-and-pemf-for-horses-what-studies-show/">MagnaWave and PEMF studies</a>.</p>''',
+  src=['magedner','magedner2','magedner3','magsteyn'], rel=['magnawave-and-pemf-for-horses-what-studies-show','bemer-for-horses-what-the-studies-show']),
+])
+HELD.update({
+ 'VET-QA-0754':'botanicals: aged-gelding Boswellia-containing supplement trial not located (only a senior-horse supplement study of unknown ingredients seen)',
+ 'VET-QA-0690':'herbal: no source found on yucca in horses',
+ 'VET-QA-0691':'herbal: no source found on herb-drug interactions with bute',
+ 'VET-QA-0776':'magnets: no source found distinguishing static magnets from PEMF',
+ 'VET-QA-0780':'magnets: magnet-strength comparison/gauss claim not verified',
+})
