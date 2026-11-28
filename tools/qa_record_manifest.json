@@ -579,7 +579,8 @@
    "VET-QA-0448"
   ],
   "preventing-ringworm-and-fungal-infections": [
-   "VET-QA-0454"
+   "VET-QA-0454",
+   "VET-QA-0595"
   ],
   "common-causes-of-skin-conditions-in-horses": [
    "VET-QA-0468"
@@ -589,6 +590,18 @@
   ],
   "when-to-call-the-vet-for-skin-problems": [
    "VET-QA-0478"
+  ],
+  "new-or-changing-lump-on-a-gray-horse": [
+   "VET-QA-0594"
+  ],
+  "when-a-skin-lump-needs-a-vet-exam": [
+   "VET-QA-0534"
+  ],
+  "how-to-check-your-horse-for-ticks": [
+   "VET-QA-0533"
+  ],
+  "persistent-tail-rubbing-in-horses": [
+   "VET-QA-0532"
   ]
  },
  "respiratory": {
@@ -798,6 +811,12 @@
   ],
   "broken-or-loose-tooth-in-a-horse": [
    "VET-QA-0584"
+  ],
+  "eotrh-in-horses-front-tooth-resorption": [
+   "VET-QA-0582"
+  ],
+  "foul-smelling-nasal-discharge-and-tooth-problems": [
+   "VET-QA-0583"
   ]
  },
  "eye": {
