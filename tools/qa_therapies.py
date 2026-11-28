@@ -698,3 +698,42 @@ HELD.update({
  'VET-QA-0790':'swimming: Equine Hydrotherapy swimming guide text on sedation not seen',
  'VET-QA-0693':'hydrotherapy: swimming guide text on water microbes/skin not seen',
 })
+
+S.update({
+ 'cticeboot': ('Journal record on AJOL — Effects of a commercially available gel ice boot on equine limb surface temperature measured by thermography (six sport horses)', 'https://ajol.info/index.php/ovj/article/view/165483/154942'),
+ 'ctcont48': ('Prolonged, continuous distal limb cryotherapy in the horse (four Standardbreds, 48 hours; abstract record)', 'https://madbarn.com/research/prolonged-continuous-distal-limb-cryotherapy-in-the-horse'),
+ 'ctkaneps': ('The Horse — Hot and cold therapy (A. Kaneps, AAEP presentation on tissue temperature changes)', 'https://thehorse.com/?p=5356'),
+ 'ctcontrast': ('Equine Veterinary Journal 2020 — Contrast therapy: tissue heating and cooling properties within the equine distal limb (Haussler et al.; abstract record)', 'https://madbarn.com/research/contrast-therapy-tissue-heating-and-cooling-properties-within-the-equine-distal-limb'),
+ 'ctcontrasteq': ('EquiManagement — Contrast therapy for musculoskeletal injuries of the equine distal limb (summary of the Haussler study)', 'https://equimanagement.com/articles/contrast-therapy-for-musculoskeletal-injuries-of-the-equine-distal-limb'),
+ 'ctncsu': ('NC State University news — EQ Press pneumatic compression pilot study in healthy horses (lymphoscintigraphy)', 'https://news.ncsu.edu/?p=543584'),
+ 'ctbandage': ('Equine Veterinary Journal 2017;49(3):329-333 — Measurement of distal limb sub-bandage pressure over 96 hours in horses (Canada et al.; abstract record)', 'https://searchworks.jioinstitute.edu.in/articles/cmedm__27289022'),
+ 'ctbandagemrcvs': ('MRCVSonline — Study recommends changing compression bandages every four days', 'https://mrcvs.co.uk/en/news-story.php?id=14960'),
+})
+PAGES.extend([
+ dict(slug='ice-boots-contrast-and-compression-for-horses-studies', ids=['VET-QA-0665','VET-QA-0666','VET-QA-0673'], urgent=False,
+  q='What do studies show for ice boots, contrast hot-cold therapy and pneumatic compression in horses?',
+  title='Ice Boots, Contrast and Compression for Horses: Studies',
+  meta='An ice boot cooled the skin about 6 C in six horses, but tendon temperature was not measured. Contrast and pneumatic compression studies used healthy horses.',
+  short='In a six-horse study an ice boot cooled the leg surface about 6.3 C for roughly 15 minutes, measured by thermography, not in the tendon. A contrast therapy device changed tissue temperatures but was not tested on injuries. A pneumatic compression pilot sped lymph movement in six healthy horses.',
+  body='''<h2>Ice boots and surface temperature (6 horses)</h2>
+<p>A study of six healthy sport horses (aged 4 to 19) applied a commercial gel ice boot to one foreleg for 20 minutes after a standardized lunge routine, using the other leg as an untreated control. Thermal images of the cannon bone region showed the treated leg was on average 6.3 C cooler than the control right after the boot came off, and the difference returned to zero in about 15 minutes on average, not 20. Infrared imaging measures the surface only, so the study shows skin cooling, not tendon temperature, and it did not assess swelling, inflammation or injury. Do not read a colder-looking leg as a cold tendon.</p>
+<p>Other cooling studies report different pictures. Four Standardbreds had an ice and water slurry applied to a forelimb continuously for 48 hours, and the authors concluded it was a safe and effective way to cool the distal limb. A presentation by Andris Kaneps reported ice water immersion produced the greatest tissue temperature changes compared with warm water hosing and commercial packs, which caused smaller changes.</p>
+<h2>Contrast (hot and cold) therapy</h2>
+<p>Haussler and colleagues (Equine Veterinary Journal, 2020) tested a contrast therapy device that alternates cold and heat through three thermal cycles, recording temperatures in the distal limb. The device cooled and heated tissues at the measured depths, but according to an EquiManagement summary it did not reach target temperatures within the deep digital flexor tendon consistently, and the probes were placed in tissue around the tendons, not in them. The authors described the usefulness of contrast therapy in equine rehabilitation as largely unknown, so this is a temperature study, not proof that alternating heat and cold heals tendon injuries faster.</p>
+<h2>Pneumatic compression (6 horses)</h2>
+<p>NC State researchers gave six healthy Thoroughbreds a lymphatic tracer injection twice, once with EQ Press pneumatic compression on the front limbs and once without, in randomized order. The tracer reached the upper-limb lymph node within 60 minutes in all treated horses and in only one control. The study was a pilot in healthy horses, and the researchers want to test horses with lymphedema, so it does not show a cure for lymphatic swelling.</p>
+<h2>Bandage pressure</h2>
+<p>A Kansas State study measured pressure under bandages in healthy horses: a compression bandage kept high pressure for 96 hours and a polo wrap kept it for 24 hours. The researchers recommended changing a compression bandage about every four days if there is no other reason to change it, and wounds or swelling may need more frequent changes.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not read the results of the 2025 studies comparing cold-compression systems, ice boots and standing bandages, the study of icing and lameness, continuous cooling for laminitis, or heat therapy contraindications, so this page makes no claims about them. See <a href="/qa/therapies/shockwave-safety-contraindications-and-masking-pain/">shockwave safety and masking pain</a>.</p>''',
+  src=['cticeboot','ctcont48','ctkaneps','ctcontrast','ctcontrasteq','ctncsu','ctbandage','ctbandagemrcvs'], rel=['water-treadmill-for-horses-what-studies-show']),
+])
+HELD.update({
+ 'VET-QA-0662':'cold/compression: 2025 six-horse tendon-cooling results not readable (PubMed fetch failed)',
+ 'VET-QA-0663':'cold/compression: standing-bandage tendon temperature results not readable',
+ 'VET-QA-0664':'compression: pneumatic vs ice boot distinction not directly sourced',
+ 'VET-QA-0670':'cryotherapy: 2025 eight-horse lamellae cooling study not located',
+ 'VET-QA-0671':'cryotherapy: 2020 evidence summary on digital hypothermia not located',
+ 'VET-QA-0672':'cryotherapy: ten-horse analgesia results not readable (PMC bot check)',
+ 'VET-QA-0677':'heat: clinical review on heat contraindications not located',
+})
