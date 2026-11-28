@@ -230,7 +230,7 @@ S.update({
  'bemervessel': ('Animals 2024;14(11):1538 — Infrared thermography and BEMER therapy in racing Thoroughbreds: a preliminary study (16 horses)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11171224/'),
  'bemertemp': ('Medycyna Weterynaryjna 2025;81(5):231-236 — Effect of BEMER physical vascular therapy on body surface temperature changes in racehorses: a pilot study', 'https://www.medycynawet.edu.pl/archives/summary/972-summary-2025/981-summary-052025/7000-summary-med-weter-81-5-231-236-2025'),
  'bemerex': ('Research in Veterinary Science 2022;144:108-114 — Effects of BEMER physical vascular therapy in horses under training (F. Dai et al.)', 'https://pubmed.ncbi.nlm.nih.gov/35114491/'),
- 'pemfhock': ('The Horse — Pulsed Electromagnetic Field Therapy\\'s Effect on Equine Osteoarthritis (Colorado State University, six Thoroughbred mares)', 'https://thehorse.com/?p=136808'),
+ 'pemfhock': ('The Horse — Pulsed Electromagnetic Field Therapy’s Effect on Equine Osteoarthritis (Colorado State University, six Thoroughbred mares)', 'https://thehorse.com/?p=136808'),
  'pemfhockyh': ('Your Horse — electromagnetic therapy and lame horses research', 'https://www.yourhorse.co.uk/?p=43463'),
  'pemfhoof': ('Equine Chronicle, Sept/Oct 2024 — PEMF therapy and thin soles (Matz et al., Journal of Equine Rehabilitation 2024)', 'https://equinechronicle.com/?p=284259'),
 })
