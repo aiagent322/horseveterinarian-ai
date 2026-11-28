@@ -1473,6 +1473,7 @@
   "acupuncture-and-dry-needling-for-horses-sessions-and-soreness": [
    "VET-QA-0618",
    "VET-QA-0619",
+   "VET-QA-0620",
    "VET-QA-0621",
    "VET-QA-0623",
    "VET-QA-0841",
@@ -1497,7 +1498,11 @@
   ],
   "cold-compression-and-heat-for-horse-legs-what-studies-and-vets-say": [
    "VET-QA-0662",
+   "VET-QA-0663",
    "VET-QA-0664",
+   "VET-QA-0670",
+   "VET-QA-0671",
+   "VET-QA-0672",
    "VET-QA-0677"
   ],
   "kinesiology-tape-for-horses-poles-tension-and-core-claims": [
@@ -1510,6 +1515,38 @@
   ],
   "passive-stretches-vs-carrot-stretches-for-horses": [
    "VET-QA-0782"
+  ],
+  "hemp-seed-oil-vs-cbd-oil-for-horses-are-they-the-same": [
+   "VET-QA-0635"
+  ],
+  "yucca-and-herbal-joint-supplements-evidence-and-bute-questions": [
+   "VET-QA-0690",
+   "VET-QA-0691"
+  ],
+  "water-treadmill-for-horses-staffing-water-quality-and-skin-checks": [
+   "VET-QA-0806",
+   "VET-QA-0693"
+  ],
+  "electrical-stimulation-for-horses-skin-irritation-and-back-muscle-size": [
+   "VET-QA-0675",
+   "VET-QA-0747"
+  ],
+  "myofascial-release-for-horses-scar-tissue-and-adhesion-claims": [
+   "VET-QA-0737"
+  ],
+  "osteopathy-for-horses-sacroiliac-dysfunction-one-controlled-study": [
+   "VET-QA-0751"
+  ],
+  "vibration-plates-for-horses-warm-up-and-back-pain-claims": [
+   "VET-QA-0810",
+   "VET-QA-0812"
+  ],
+  "magnawave-and-pemf-for-horses-soreness-and-colic-questions": [
+   "VET-QA-0830",
+   "VET-QA-0832"
+  ],
+  "chiropractic-for-horses-aftercare-turnout-riding-and-soreness": [
+   "VET-QA-0660"
   ]
  }
 }
