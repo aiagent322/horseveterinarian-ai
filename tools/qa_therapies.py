@@ -257,7 +257,7 @@ PAGES.extend([
  dict(slug='magnawave-and-pemf-for-horses-what-studies-show', ids=['VET-QA-0723','VET-QA-0722'], urgent=False,
   q='What do studies show for MagnaWave and other PEMF therapy on horse arthritis and thin soles?',
   title='MagnaWave and PEMF for Horses: What Studies Show',
-  meta='Small PEMF studies show brief or no objective benefit: six mares with hock arthritis improved at one hour only by vet score, and a hoof pilot showed no clear gain.',
+  meta='Small PEMF studies show brief or no objective benefit: six arthritic mares improved at one hour by vet score only, and a hoof pilot showed no clear gain.',
   short='Two small PEMF studies are on record. In six mares with arthritis a vet reported less lameness an hour after one MagnaWave treatment, but sensor asymmetry scores did not improve. In a 10-horse hoof pilot, sole depth did not differ significantly from controls at the measured site.',
   body='''<h2>Arthritis (six mares)</h2>
 <p>Colorado State University researchers gave six middle-aged Thoroughbred mares with osteoarthritis a single PEMF treatment of 30 minutes at power level two on a MagnaWave machine. A veterinarian who did not know their history gave flexion tests at one hour, one day and one week. Your Horse reports that the veterinarian saw improvement an hour after treatment, but none of the mares showed improvement in sensor-measured asymmetry scores. The authors' conclusion, as reported, is that PEMF can temporarily reduce lameness but does not appear to give long-term improvement. Six horses without a control group cannot show a lasting benefit.</p>
