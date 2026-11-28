@@ -23,7 +23,8 @@
   ],
   "what-to-monitor-after-a-colic-episode": [
    "VET-QA-0026",
-   "VET-QA-0027"
+   "VET-QA-0027",
+   "VET-QA-0517"
   ],
   "how-to-prevent-colic": [
    "VET-QA-0002",
@@ -289,7 +290,8 @@
    "VET-QA-0358",
    "VET-QA-0359",
    "VET-QA-0360",
-   "VET-QA-0361"
+   "VET-QA-0361",
+   "VET-QA-0336"
   ],
   "laminitis-treatment-options": [
    "VET-QA-0366",
@@ -999,7 +1001,8 @@
  "parasites": {
   "fecal-egg-counts-and-signs-of-worms": [
    "VET-QA-0397",
-   "VET-QA-0401"
+   "VET-QA-0401",
+   "VET-QA-0819"
   ],
   "deworming-frequency-and-schedule": [
    "VET-QA-0398",
@@ -1074,7 +1077,9 @@
    "VET-QA-0559"
   ],
   "signs-of-a-sick-foal": [],
-  "foal-diarrhea-and-foal-heat": [],
+  "foal-diarrhea-and-foal-heat": [
+   "VET-QA-0561"
+  ],
   "newborn-foal-umbilical-cord-care": [
    "VET-QA-0560"
   ]
@@ -1104,37 +1109,69 @@
   "anhidrosis-in-horses-when-a-horse-stops-sweating": [
    "VET-QA-0541"
   ],
-  "keeping-horses-cool-in-hot-weather": [],
+  "keeping-horses-cool-in-hot-weather": [
+   "VET-QA-0540"
+  ],
   "water-and-electrolytes-for-horses-in-hot-weather": []
  },
  "winter-care": {
-  "do-horses-need-blankets-in-winter": [],
+  "do-horses-need-blankets-in-winter": [
+   "VET-QA-0543"
+  ],
   "water-in-winter-and-impaction-colic-risk": [],
-  "feeding-horses-in-cold-weather": [],
+  "feeding-horses-in-cold-weather": [
+   "VET-QA-0545"
+  ],
   "winter-shelter-hoof-care-and-exercise-for-horses": [
    "VET-QA-0544"
   ],
   "signs-a-horse-is-too-cold": []
  },
  "mare-foaling": {
-  "how-to-prepare-for-your-mare-to-foal": [],
+  "how-to-prepare-for-your-mare-to-foal": [
+   "VET-QA-0562"
+  ],
   "signs-a-mare-is-about-to-foal": [],
   "when-foaling-goes-wrong-red-bag-and-slow-labor": [
    "VET-QA-0563"
   ],
-  "retained-placenta-in-mares": [],
-  "pregnancy-checks-after-breeding-a-mare": [],
-  "feeding-a-mare-in-late-pregnancy-and-lactation": [],
-  "weaning-a-foal": []
+  "retained-placenta-in-mares": [
+   "VET-QA-0564"
+  ],
+  "pregnancy-checks-after-breeding-a-mare": [
+   "VET-QA-0565"
+  ],
+  "feeding-a-mare-in-late-pregnancy-and-lactation": [
+   "VET-QA-0566"
+  ],
+  "weaning-a-foal": [
+   "VET-QA-0568"
+  ]
  },
  "feeding": {
-  "how-much-hay-should-a-horse-eat-each-day": [],
-  "grass-hay-or-alfalfa-for-horses": [],
-  "how-to-read-a-hay-analysis": [],
-  "how-to-tell-if-hay-is-unsafe-to-feed": [],
-  "ration-balancers-and-supplements-for-horses": [],
-  "how-much-water-and-salt-does-a-horse-need": [],
-  "how-to-estimate-your-horses-weight-and-body-condition": [],
+  "how-much-hay-should-a-horse-eat-each-day": [
+   "VET-QA-0501"
+  ],
+  "grass-hay-or-alfalfa-for-horses": [
+   "VET-QA-0502"
+  ],
+  "how-to-read-a-hay-analysis": [
+   "VET-QA-0504"
+  ],
+  "how-to-tell-if-hay-is-unsafe-to-feed": [
+   "VET-QA-0505"
+  ],
+  "ration-balancers-and-supplements-for-horses": [
+   "VET-QA-0506",
+   "VET-QA-0514"
+  ],
+  "how-much-water-and-salt-does-a-horse-need": [
+   "VET-QA-0512",
+   "VET-QA-0513"
+  ],
+  "how-to-estimate-your-horses-weight-and-body-condition": [
+   "VET-QA-0510"
+  ],
   "blister-beetles-in-alfalfa-hay": [
    "VET-QA-0572"
   ],

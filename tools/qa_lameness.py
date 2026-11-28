@@ -60,7 +60,7 @@ PAGES = [
 <p>See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a>, <a href="/qa/lameness/laminitis-treatment-options/">treatment</a> and <a href="/qa/lameness/preventing-laminitis-and-founder/">prevention</a>.</p>''',
   src=['ucdlam','aaeplam','merlam'], rel=['signs-of-laminitis-and-founder','laminitis-treatment-options','preventing-laminitis-and-founder']),
 
- dict(slug='signs-of-laminitis-and-founder', ids=['VET-QA-0334','VET-QA-0356','VET-QA-0358','VET-QA-0359','VET-QA-0360','VET-QA-0361'], urgent=True,
+ dict(slug='signs-of-laminitis-and-founder', ids=['VET-QA-0334','VET-QA-0356','VET-QA-0358','VET-QA-0359','VET-QA-0360','VET-QA-0361', 'VET-QA-0336'], urgent=True,
   q='What are the signs of laminitis, and what should I watch for as it develops or recovers?',
   title='Signs of Laminitis and Founder in Horses',
   meta='Watch for lameness, reluctance to move, shifting weight, a sawhorse stance, warm hooves and a stronger pulse. Laminitis is an emergency, so call your vet.',

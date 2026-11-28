@@ -157,7 +157,7 @@ PAGES = [
 <p>If a horse is thrashing, skip the vital signs and keep yourself safe. If anything looks wrong, <a href="/qa/colic/when-to-call-the-vet-for-colic/">call your vet</a> — do not wait for numbers.</p>''',
   src=['aaep','penn','ucd'], rel=['signs-of-colic','when-to-call-the-vet-for-colic','what-to-monitor-after-a-colic-episode']),
 
- dict(slug='what-to-monitor-after-a-colic-episode', ids=['VET-QA-0026','VET-QA-0027'], urgent=False,
+ dict(slug='what-to-monitor-after-a-colic-episode', ids=['VET-QA-0026','VET-QA-0027', 'VET-QA-0517'], urgent=False,
   q='What should I monitor after treatment for colic?',
   title='What to Monitor After a Colic Episode',
   meta='After colic treatment, watch appetite, manure, comfort and gut function and follow your vet’s re-feeding plan. Learn which changes mean calling your vet.',

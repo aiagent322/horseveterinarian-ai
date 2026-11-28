@@ -17,7 +17,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='how-much-hay-should-a-horse-eat-each-day', ids=[], urgent=False,
+ dict(slug='how-much-hay-should-a-horse-eat-each-day', ids=['VET-QA-0501'], urgent=False,
   q='How much hay should my horse eat each day?',
   title='How Much Hay Should a Horse Eat Each Day?',
   meta='Extension sources say most horses need about 2 percent of body weight in hay daily and at least 1 percent in forage. Needs vary; ask your vet.',
@@ -37,7 +37,7 @@ PAGES = [
 <p>This page gives no grain amounts. The sources point to the National Research Council <em>Nutrient Requirements of Horses</em> for detailed calculations.</p>''',
   src=['umnhay','aceshay'], rel=['grass-hay-or-alfalfa-for-horses','how-to-estimate-your-horses-weight-and-body-condition','how-to-tell-if-hay-is-unsafe-to-feed']),
 
- dict(slug='grass-hay-or-alfalfa-for-horses', ids=[], urgent=False,
+ dict(slug='grass-hay-or-alfalfa-for-horses', ids=['VET-QA-0502'], urgent=False,
   q='Should I feed grass hay or alfalfa?',
   title='Grass Hay or Alfalfa for Horses?',
   meta='Alfalfa is higher in energy, protein and calcium than grass hay. Extension sources favor grass or grass-alfalfa mixes for idle or lightly worked horses.',
@@ -59,7 +59,7 @@ PAGES = [
 <p>They do not name a best hay for every horse. Local availability matters, and your county extension office can help you find and compare hay.</p>''',
   src=['umnhay','usuforage','ukhay'], rel=['how-to-read-a-hay-analysis','how-to-tell-if-hay-is-unsafe-to-feed','how-much-hay-should-a-horse-eat-each-day']),
 
- dict(slug='how-to-read-a-hay-analysis', ids=[], urgent=False,
+ dict(slug='how-to-read-a-hay-analysis', ids=['VET-QA-0504'], urgent=False,
   q='What should I look for in a hay analysis?',
   title='How to Read a Hay Analysis for Horses',
   meta='A hay analysis shows moisture, protein, fiber, energy, minerals and sugars. Learn what each value means and when to ask a nutritionist for help.',
@@ -85,7 +85,7 @@ PAGES = [
 <p>It does not describe how to take the sample itself.</p>''',
   src=['umnanalysis','umnhay'], rel=['ration-balancers-and-supplements-for-horses','grass-hay-or-alfalfa-for-horses','how-to-tell-if-hay-is-unsafe-to-feed']),
 
- dict(slug='how-to-tell-if-hay-is-unsafe-to-feed', ids=[], urgent=True,
+ dict(slug='how-to-tell-if-hay-is-unsafe-to-feed', ids=['VET-QA-0505'], urgent=True,
   q='How can I tell whether hay is unsafe to feed?',
   title='How to Tell if Hay Is Unsafe to Feed a Horse',
   meta='Moldy, dusty or contaminated hay can harm horses. Extension sources say hay should be bright, clean and fresh. Call your vet for colic or breathing signs.',
@@ -109,7 +109,7 @@ PAGES = [
 <p>This page does not list other hay hazards such as blister beetles or botulism; ask your veterinarian or extension office about risks in your area.</p>''',
   src=['usuforage','ugamold','ugamold2','umnanalysis'], rel=['how-to-read-a-hay-analysis','grass-hay-or-alfalfa-for-horses','how-much-hay-should-a-horse-eat-each-day']),
 
- dict(slug='ration-balancers-and-supplements-for-horses', ids=[], urgent=False,
+ dict(slug='ration-balancers-and-supplements-for-horses', ids=['VET-QA-0506', 'VET-QA-0514'], urgent=False,
   q='Does my horse need a ration balancer or a supplement?',
   title='Ration Balancers and Supplements for Horses',
   meta='A ration balancer supplies vitamins and trace minerals without adding energy. Extension sources say a hay analysis is the best way to find real gaps.',
@@ -129,7 +129,7 @@ PAGES = [
 <p>This page names no brands and gives no feeding amounts. It does not cover supplements for specific conditions.</p>''',
   src=['umnbalancer','umnhay'], rel=['how-to-read-a-hay-analysis','how-much-hay-should-a-horse-eat-each-day']),
 
- dict(slug='how-much-water-and-salt-does-a-horse-need', ids=[], urgent=False,
+ dict(slug='how-much-water-and-salt-does-a-horse-need', ids=['VET-QA-0512', 'VET-QA-0513'], urgent=False,
   q='How much water does my horse need each day, and does it need extra salt?',
   title='How Much Water and Salt Does a Horse Need?',
   meta='A 1,000-pound horse drinks about 10 gallons a day, more in heat or work. Extension sources advise free access to water and salt. Call your vet if it stops.',
@@ -153,7 +153,7 @@ PAGES = [
 <p>Oklahoma State lists no specific signs of too little water. This page gives no electrolyte products or amounts.</p>''',
   src=['okwater','ugahydr'], rel=['how-much-hay-should-a-horse-eat-each-day','ration-balancers-and-supplements-for-horses']),
 
- dict(slug='how-to-estimate-your-horses-weight-and-body-condition', ids=[], urgent=False,
+ dict(slug='how-to-estimate-your-horses-weight-and-body-condition', ids=['VET-QA-0510'], urgent=False,
   q='How can I estimate my horse weight without a scale?',
   title='How to Estimate Your Horse Weight and Body Condition',
   meta='A livestock scale is most accurate; a weight tape or girth formula gives an estimate. Pair it with body condition scoring and track trends over time.',

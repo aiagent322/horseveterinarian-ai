@@ -9,7 +9,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='do-horses-need-blankets-in-winter', ids=[], urgent=False,
+ dict(slug='do-horses-need-blankets-in-winter', ids=['VET-QA-0543'], urgent=False,
   q='Does my horse need a blanket in winter?',
   title='Do Horses Need Blankets in Winter?',
   meta='Many horses with thick winter coats and shelter do not need blankets, but clipped, thin, old, young or wet horses may. Never blanket a wet horse.',
@@ -55,7 +55,7 @@ PAGES = [
 <p>This page gives no electrolyte amounts. See <a href="/qa/winter-care/feeding-horses-in-cold-weather/">feeding in cold weather</a>.</p>''',
   src=['umnwinter','psuwinter'], rel=['feeding-horses-in-cold-weather','winter-shelter-hoof-care-and-exercise-for-horses']),
 
- dict(slug='feeding-horses-in-cold-weather', ids=[], urgent=False,
+ dict(slug='feeding-horses-in-cold-weather', ids=['VET-QA-0545'], urgent=False,
   q='How should I change my horse feeding in cold weather?',
   title='Feeding Horses in Cold Weather',
   meta='Extension sources say forage is the best source of extra winter energy because digestion makes heat. Check body condition by touch under thick coats.',

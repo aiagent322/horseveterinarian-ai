@@ -96,7 +96,7 @@ PAGES = [
 <p>This page names no supplements or medications; the source gives none with proven benefit.</p>''',
   src=['ufanhid','umnheat','ufheat'], rel=['how-to-cool-an-overheated-horse','signs-of-heat-stress-in-horses','keeping-horses-cool-in-hot-weather']),
 
- dict(slug='keeping-horses-cool-in-hot-weather', ids=[], urgent=False,
+ dict(slug='keeping-horses-cool-in-hot-weather', ids=['VET-QA-0540'], urgent=False,
   q='How do I keep my horse cool and prevent heat stress in hot weather?',
   title='Keeping Horses Cool in Hot Weather',
   meta='Shade, airflow, clean water, riding at cooler hours, a heat index check and gradual acclimation help prevent heat stress. Ask your vet about at-risk horses.',

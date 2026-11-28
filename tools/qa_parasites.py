@@ -9,7 +9,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='fecal-egg-counts-and-signs-of-worms', ids=['VET-QA-0397','VET-QA-0401'], urgent=False,
+ dict(slug='fecal-egg-counts-and-signs-of-worms', ids=['VET-QA-0397','VET-QA-0401', 'VET-QA-0819'], urgent=False,
   q='How can I tell if a horse has worms, and what are the signs?',
   title='Signs of Worms in Horses and Fecal Egg Counts',
   meta='Many horses with heavy worm burdens look normal. A fecal egg count through your vet finds most parasites; weight loss, dull coat or colic need a vet visit.',

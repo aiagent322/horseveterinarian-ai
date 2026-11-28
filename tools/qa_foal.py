@@ -75,7 +75,7 @@ PAGES = [
 <p>These sources give no home treatment and no normal temperature or heart rate ranges, so this page gives none. A foal cannot be assessed from a web page. See <a href="/qa/foal-care/foal-diarrhea-and-foal-heat/">foal diarrhea</a> and <a href="/qa/foal-care/what-to-expect-after-a-foal-is-born/">the 1-2-3 rule</a>.</p>''',
   src=['psufoal','aaepneo','aaepscour','extfoal'], rel=['foal-diarrhea-and-foal-heat','what-to-expect-after-a-foal-is-born','why-colostrum-matters-for-newborn-foals']),
 
- dict(slug='foal-diarrhea-and-foal-heat', ids=[], urgent=True,
+ dict(slug='foal-diarrhea-and-foal-heat', ids=['VET-QA-0561'], urgent=True,
   q='Is diarrhea normal in a foal, and what is foal heat diarrhea?',
   title='Foal Diarrhea and Foal Heat: When to Call the Vet',
   meta='Foal heat diarrhea is mild and appears in the first weeks, but foals under 30 days old with diarrhea need prompt vet care because they dehydrate fast.',

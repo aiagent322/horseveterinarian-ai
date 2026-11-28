@@ -11,7 +11,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='how-to-prepare-for-your-mare-to-foal', ids=[], urgent=True,
+ dict(slug='how-to-prepare-for-your-mare-to-foal', ids=['VET-QA-0562'], urgent=True,
   q='How should I prepare for my mare to foal?',
   title='How to Prepare for Your Mare to Foal',
   meta='Extension sources advise a clean, well-bedded foaling area, moving the mare early, washing and wrapping her tail, and having your vet number ready.',
@@ -82,7 +82,7 @@ PAGES = [
 <p>They do not give hands-on steps for correcting a foal position. Leave that to your veterinarian. Do not pull early; Minnesota says early pulling can injure the birth canal. Foal care afterward is on <a href="/qa/foal-care/signs-of-a-sick-foal/">signs of a sick foal</a>.</p>''',
   src=['umnmare','okfoal'], rel=['how-to-prepare-for-your-mare-to-foal','retained-placenta-in-mares','signs-a-mare-is-about-to-foal']),
 
- dict(slug='retained-placenta-in-mares', ids=[], urgent=True,
+ dict(slug='retained-placenta-in-mares', ids=['VET-QA-0564'], urgent=True,
   q='What should I do if the mare has not passed her placenta after foaling?',
   title='Retained Placenta in Mares',
   meta='A placenta not passed within about 3 hours of foaling can lead to infection and laminitis. Save it for inspection and call your veterinarian.',
@@ -101,7 +101,7 @@ PAGES = [
 <p>They do not describe veterinary treatment, and this page gives none. Laminitis can follow; see <a href="/conditions/laminitis/">laminitis</a>.</p>''',
   src=['umnmare','okfoal'], rel=['when-foaling-goes-wrong-red-bag-and-slow-labor','how-to-prepare-for-your-mare-to-foal']),
 
- dict(slug='pregnancy-checks-after-breeding-a-mare', ids=[], urgent=False,
+ dict(slug='pregnancy-checks-after-breeding-a-mare', ids=['VET-QA-0565'], urgent=False,
   q='What pregnancy checks should I discuss with my vet after breeding a mare?',
   title='Pregnancy Checks After Breeding a Mare',
   meta='Veterinarians usually confirm pregnancy by ultrasound around 14 to 16 days after breeding, then recheck later. Ask your vet about timing for your mare.',
@@ -121,7 +121,7 @@ PAGES = [
 <p>This page does not set a schedule for your mare. Ask your veterinarian which exams to book and when. See <a href="/qa/mare-foaling/signs-a-mare-is-about-to-foal/">signs a mare is about to foal</a> for late pregnancy.</p>''',
   src=['umnmare','ugagest'], rel=['signs-a-mare-is-about-to-foal','feeding-a-mare-in-late-pregnancy-and-lactation']),
 
- dict(slug='feeding-a-mare-in-late-pregnancy-and-lactation', ids=[], urgent=False,
+ dict(slug='feeding-a-mare-in-late-pregnancy-and-lactation', ids=['VET-QA-0566'], urgent=False,
   q='How should feeding be reviewed during late pregnancy and lactation?',
   title='Feeding a Mare in Late Pregnancy and Lactation',
   meta='Extension sources say mares should be in good condition before foaling because lactation sharply raises energy, protein and mineral needs.',
@@ -144,7 +144,7 @@ PAGES = [
 <p>This page gives no feed amounts, because they depend on the mare, her feed and her body condition. Overfeeding some vitamins can harm mare and fetus (Oklahoma State), so check supplements with your veterinarian. Weaning is on <a href="/qa/mare-foaling/weaning-a-foal/">weaning a foal</a>.</p>''',
   src=['okbrood','umnmare'], rel=['weaning-a-foal','pregnancy-checks-after-breeding-a-mare']),
 
- dict(slug='weaning-a-foal', ids=[], urgent=False,
+ dict(slug='weaning-a-foal', ids=['VET-QA-0568'], urgent=False,
   q='How can I plan weaning around a foal health and feeding needs?',
   title='Weaning a Foal: Timing, Methods and Care',
   meta='Most farms wean foals at 4 to 6 months. Foals eating grain well cope better, and gradual separation is less stressful than abrupt weaning.',
