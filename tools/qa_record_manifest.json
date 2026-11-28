@@ -1220,5 +1220,201 @@
   "can-a-horse-be-fed-without-grain": [
    "VET-QA-0503"
   ]
+ },
+ "therapies": {
+  "what-research-shows-about-cbd-for-horses": [
+   "VET-QA-0638",
+   "VET-QA-0639",
+   "VET-QA-0637",
+   "VET-QA-0640"
+  ],
+  "cbd-fda-status-thc-and-competition-rules": [
+   "VET-QA-0636",
+   "VET-QA-0641",
+   "VET-QA-0642"
+  ],
+  "herbal-calming-supplements-what-the-evidence-shows": [
+   "VET-QA-0678",
+   "VET-QA-0679",
+   "VET-QA-0680",
+   "VET-QA-0681",
+   "VET-QA-0683"
+  ],
+  "how-shockwave-therapy-works-and-what-evidence-shows": [
+   "VET-QA-0759",
+   "VET-QA-0760",
+   "VET-QA-0762",
+   "VET-QA-0772",
+   "VET-QA-0774"
+  ],
+  "shockwave-results-for-specific-conditions-in-horses": [
+   "VET-QA-0765",
+   "VET-QA-0763",
+   "VET-QA-0766",
+   "VET-QA-0767",
+   "VET-QA-0768"
+  ],
+  "shockwave-safety-contraindications-and-masking-pain": [
+   "VET-QA-0764",
+   "VET-QA-0769",
+   "VET-QA-0839"
+  ],
+  "laser-and-light-therapy-for-horses-what-studies-show": [
+   "VET-QA-0709",
+   "VET-QA-0710",
+   "VET-QA-0711",
+   "VET-QA-0708",
+   "VET-QA-0712"
+  ],
+  "laser-light-therapy-safety-heat-and-device-classes": [
+   "VET-QA-0718",
+   "VET-QA-0706",
+   "VET-QA-0713",
+   "VET-QA-0714"
+  ],
+  "bemer-for-horses-what-the-studies-show": [
+   "VET-QA-0624",
+   "VET-QA-0625",
+   "VET-QA-0626",
+   "VET-QA-0627",
+   "VET-QA-0630",
+   "VET-QA-0632",
+   "VET-QA-0633"
+  ],
+  "magnawave-and-pemf-for-horses-what-studies-show": [
+   "VET-QA-0723",
+   "VET-QA-0722"
+  ],
+  "chiropractic-for-horses-what-studies-show": [
+   "VET-QA-0643",
+   "VET-QA-0645",
+   "VET-QA-0646",
+   "VET-QA-0647",
+   "VET-QA-0649"
+  ],
+  "chiropractic-for-horses-safety-and-limits": [
+   "VET-QA-0644",
+   "VET-QA-0652",
+   "VET-QA-0653",
+   "VET-QA-0654"
+  ],
+  "massage-for-horses-what-studies-show": [
+   "VET-QA-0729",
+   "VET-QA-0730",
+   "VET-QA-0731",
+   "VET-QA-0732",
+   "VET-QA-0734"
+  ],
+  "when-not-to-massage-a-horse": [
+   "VET-QA-0741",
+   "VET-QA-0742",
+   "VET-QA-0743"
+  ],
+  "acupuncture-for-horses-what-studies-show": [
+   "VET-QA-0608",
+   "VET-QA-0609",
+   "VET-QA-0610",
+   "VET-QA-0611",
+   "VET-QA-0612",
+   "VET-QA-0613",
+   "VET-QA-0614",
+   "VET-QA-0615",
+   "VET-QA-0616"
+  ],
+  "acupuncture-safety-and-qualifications": [
+   "VET-QA-0617",
+   "VET-QA-0622"
+  ],
+  "acupressure-and-dry-needling-for-horses-what-studies-show": [
+   "VET-QA-0605",
+   "VET-QA-0606",
+   "VET-QA-0607",
+   "VET-QA-0799",
+   "VET-QA-0800"
+  ],
+  "whole-body-vibration-for-horses-what-studies-show": [
+   "VET-QA-0808",
+   "VET-QA-0809",
+   "VET-QA-0813",
+   "VET-QA-0817"
+  ],
+  "vibration-plates-hoof-growth-and-bone-opening-studies": [
+   "VET-QA-0811",
+   "VET-QA-0816"
+  ],
+  "kinesiology-tape-for-horses-what-studies-show": [
+   "VET-QA-0694",
+   "VET-QA-0695",
+   "VET-QA-0696",
+   "VET-QA-0697",
+   "VET-QA-0698",
+   "VET-QA-0701"
+  ],
+  "therapeutic-ultrasound-for-horses-what-studies-show": [
+   "VET-QA-0792",
+   "VET-QA-0794",
+   "VET-QA-0796"
+  ],
+  "herbal-joint-supplements-for-horses-what-studies-show": [
+   "VET-QA-0684",
+   "VET-QA-0685",
+   "VET-QA-0686",
+   "VET-QA-0687",
+   "VET-QA-0688",
+   "VET-QA-0689"
+  ],
+  "resveratrol-boswellia-and-rosehip-for-horses-studies": [
+   "VET-QA-0753",
+   "VET-QA-0755",
+   "VET-QA-0756",
+   "VET-QA-0757",
+   "VET-QA-0758"
+  ],
+  "magnetic-blankets-and-wraps-for-horses-what-studies-show": [
+   "VET-QA-0777",
+   "VET-QA-0778",
+   "VET-QA-0779",
+   "VET-QA-0781"
+  ],
+  "stretching-and-dynamic-mobilization-for-horses-studies": [
+   "VET-QA-0783",
+   "VET-QA-0784",
+   "VET-QA-0785"
+  ],
+  "water-treadmill-for-horses-what-studies-show": [
+   "VET-QA-0692",
+   "VET-QA-0803",
+   "VET-QA-0804",
+   "VET-QA-0805",
+   "VET-QA-0807"
+  ],
+  "swimming-for-horses-what-studies-show": [
+   "VET-QA-0787",
+   "VET-QA-0788",
+   "VET-QA-0789"
+  ],
+  "ice-boots-contrast-and-compression-for-horses-studies": [
+   "VET-QA-0665",
+   "VET-QA-0666",
+   "VET-QA-0673"
+  ],
+  "tens-and-nmes-for-horses-what-they-are-and-the-evidence": [
+   "VET-QA-0674",
+   "VET-QA-0676",
+   "VET-QA-0791"
+  ],
+  "nmes-and-fes-for-horses-back-muscle-studies": [
+   "VET-QA-0748",
+   "VET-QA-0749"
+  ],
+  "craniosacral-therapy-for-horses-what-the-evidence-shows": [
+   "VET-QA-0667",
+   "VET-QA-0668",
+   "VET-QA-0669"
+  ],
+  "osteopathy-for-horses-what-studies-show": [
+   "VET-QA-0750",
+   "VET-QA-0752"
+  ]
  }
 }
