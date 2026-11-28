@@ -192,3 +192,36 @@ PAGES.extend([
 <p>The article is about snake bites in general and does not single out rattlesnakes. It does not discuss breathing or bites to the face, or antivenom and other treatment. Your veterinarian decides treatment. See the <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">wound guide</a> and <a href="/qa/wounds/shock-causes-signs-and-first-aid/">shock first aid</a>.</p>''',
   src=['equussnake'], rel=['when-to-call-the-vet-for-a-horse-wound','shock-causes-signs-and-first-aid']),
 ])
+
+
+S.update({
+ 'aaepprep': ('AAEP — Be Prepared for an Equine Health Emergency (old.aaep.org)', 'https://old.aaep.org/sites/default/files/Documents/Be_Prepared_for_an_Equine_Health_Emergency.pdf'),
+})
+
+PAGES.extend([
+ dict(slug='what-to-put-in-a-horse-first-aid-kit', ids=['VET-QA-0497'], urgent=False,
+  q='What should be included in a horse first-aid kit?',
+  title='What to Put in a Horse First-Aid Kit',
+  meta='AAEP list for a horse first-aid kit: cotton roll, gauze, scissors, thermometer, saline, stethoscope and more, plus vet contact numbers to have ready.',
+  short='The AAEP lists cotton roll, cling wrap, assorted gauze pads, sharp scissors, a cup or container, a rectal thermometer with string and clip, surgical scrub and antiseptic solution, latex gloves, saline solution, a stethoscope and clippers. Keep the kit clean, dry and easy to reach.',
+  body='''<h2>Kit items listed by the AAEP</h2>
+<ul>
+<li>Cotton roll, cling wrap and gauze pads in assorted sizes</li>
+<li>Sharp scissors and clippers</li>
+<li>A cup or container</li>
+<li>A rectal thermometer with string and clip</li>
+<li>Surgical scrub and antiseptic solution</li>
+<li>Latex gloves and saline solution</li>
+<li>A stethoscope</li>
+</ul>
+<h2>Where to keep it and what else to prepare</h2>
+<ul>
+<li>Keep the kit in a clean, dry, easy-to-reach spot, and make sure others at the barn know where it is.</li>
+<li>Keep a kit in your trailer or towing vehicle, plus a smaller version for trail rides.</li>
+<li>Save your veterinarian's number in your phone, including after-hours contact information, and get a back-up or referring veterinarian's number.</li>
+<li>Learn the most direct route to an equine surgery center, and keep contacts for nearby friends and neighbors who can help.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The AAEP list names no medications or doses; ask your veterinarian what to add. See <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">when to call the vet for a wound</a> and <a href="/qa/infectious/how-to-take-a-horses-temperature/">how to take a temperature</a>.</p>''',
+  src=['aaepprep'], rel=['when-to-call-the-vet-for-a-horse-wound','shock-causes-signs-and-first-aid']),
+])

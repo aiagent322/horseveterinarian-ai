@@ -650,6 +650,9 @@
    "VET-QA-0428",
    "VET-QA-0431",
    "VET-QA-0429"
+  ],
+  "shipping-fever-signs-after-transport": [
+   "VET-QA-0603"
   ]
  },
  "hoof": {
@@ -701,6 +704,9 @@
    "VET-QA-0166",
    "VET-QA-0158",
    "VET-QA-0189"
+  ],
+  "object-stuck-in-a-horses-hoof": [
+   "VET-QA-0523"
   ]
  },
  "dental": {
@@ -842,6 +848,9 @@
   ],
   "what-to-do-if-a-snake-bites-your-horse": [
    "VET-QA-0573"
+  ],
+  "what-to-put-in-a-horse-first-aid-kit": [
+   "VET-QA-0497"
   ]
  },
  "neurologic": {
@@ -936,14 +945,24 @@
   "oleander-poisoning-in-horses": [
    "VET-QA-0570"
   ],
-  "preventing-plant-poisoning-in-horses": []
+  "preventing-plant-poisoning-in-horses": [],
+  "black-walnut-bedding-and-horses": [
+   "VET-QA-0571"
+  ]
  },
  "foal-care": {
-  "what-to-expect-after-a-foal-is-born": [],
-  "why-colostrum-matters-for-newborn-foals": [],
+  "what-to-expect-after-a-foal-is-born": [
+   "VET-QA-0557",
+   "VET-QA-0558"
+  ],
+  "why-colostrum-matters-for-newborn-foals": [
+   "VET-QA-0559"
+  ],
   "signs-of-a-sick-foal": [],
   "foal-diarrhea-and-foal-heat": [],
-  "newborn-foal-umbilical-cord-care": []
+  "newborn-foal-umbilical-cord-care": [
+   "VET-QA-0560"
+  ]
  },
  "senior-care": {
   "caring-for-a-senior-horse": [],
@@ -953,7 +972,9 @@
   "exercise-and-saddle-fit-for-older-horses": []
  },
  "hot-weather": {
-  "signs-of-heat-stress-in-horses": [],
+  "signs-of-heat-stress-in-horses": [
+   "VET-QA-0539"
+  ],
   "how-to-cool-an-overheated-horse": [],
   "heat-exhaustion-heat-cramps-and-heatstroke-in-horses": [],
   "anhidrosis-in-horses-when-a-horse-stops-sweating": [],
@@ -970,7 +991,9 @@
  "mare-foaling": {
   "how-to-prepare-for-your-mare-to-foal": [],
   "signs-a-mare-is-about-to-foal": [],
-  "when-foaling-goes-wrong-red-bag-and-slow-labor": [],
+  "when-foaling-goes-wrong-red-bag-and-slow-labor": [
+   "VET-QA-0563"
+  ],
   "retained-placenta-in-mares": [],
   "pregnancy-checks-after-breeding-a-mare": [],
   "feeding-a-mare-in-late-pregnancy-and-lactation": [],

@@ -10,7 +10,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='signs-of-heat-stress-in-horses', ids=[], urgent=True,
+ dict(slug='signs-of-heat-stress-in-horses', ids=['VET-QA-0539'], urgent=True,
   q='What are the signs of heat stress in horses?',
   title='Signs of Heat Stress in Horses',
   meta='Heavy sweating, fast breathing, a high temperature, tiredness and poor coordination can signal heat stress. Call your vet right away if a horse stops sweating.',

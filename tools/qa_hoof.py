@@ -203,3 +203,28 @@ PAGES = [
 <p>The sources reviewed give no exercises or therapies for chronic imbalance and no expected duration or improvement checklist beyond the above. A farrier and vet should plan it together. See <a href="/qa/hoof/hoof-imbalance-signs-and-effects/">signs and effects</a>.</p>''',
   src=['hhbalance','horsebal','equimedint'], rel=['hoof-imbalance-signs-and-effects','how-often-to-trim-or-shoe-a-horse','rotated-coffin-bone-treatment-and-outlook']),
 ]
+
+
+S.update({
+ 'equusnails': ('EQUUS — When to Let Nails Be (equisearch.com)', 'https://equisearch.com/articles/when-to-let-nails-be-12265/'),
+})
+
+PAGES.extend([
+ dict(slug='object-stuck-in-a-horses-hoof', ids=['VET-QA-0523'], urgent=True,
+  q="What should I do if a nail or other object is stuck in my horse's hoof?",
+  title='Nail or Object Stuck in a Horse\'s Hoof',
+  meta='EQUUS: call your veterinarian immediately if an object is lodged in the sole, hold the foot up, and do not pull it out right away. Watch for delayed lameness.',
+  short='Call your veterinarian immediately. EQUUS says to hold the foot up if you can so the object is not driven deeper, and not to pull it out right away. Your vet may leave it in place until radiographs show how deep it went.',
+  body='''<h2>What EQUUS says to do</h2>
+<ul>
+<li>Call your veterinarian immediately if an object is lodged in the sole.</li>
+<li>If you can, hold the foot up so the horse does not drive the object deeper into the tissues.</li>
+<li>Do not pull it out right away. Removing a nail can let the puncture close and trap bacteria that may reach critical structures such as the coffin joint and bursa.</li>
+<li>Your veterinarian may advise leaving the object in until radiographs show the depth and direction of penetration. Removal may also be advised; note the entry point for your vet.</li>
+</ul>
+<h2>Why not treat it yourself</h2>
+<p>EQUUS says you cannot reliably judge the depth of the wound by looking at it. It warns that a horse may seem fine at first and then become severely lame days later, with damage that cannot be reversed, so every hoof puncture needs a veterinary exam.</p>
+<h2>What the source does not cover</h2>
+<p>The article does not mention tetanus or how to stabilize the foot for transport. See <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a> and <a href="/qa/hoof/hoof-abscess-causes-and-prevention/">hoof abscess causes</a>.</p>''',
+  src=['equusnails'], rel=['signs-of-hoof-problems-and-when-to-call','hoof-abscess-causes-and-prevention']),
+])

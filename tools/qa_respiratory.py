@@ -312,3 +312,31 @@ PAGES = [
 <p><strong>Call your veterinarian promptly.</strong> The source reviewed does not say what to do after finding a strong pulse, when to call, or which tests a vet would use. Treat it as a reason for a veterinary exam rather than something to manage at home. See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a>, <a href="/qa/lameness/hoof-abscess-signs-and-treatment/">hoof abscess</a> and <a href="/qa/lameness/when-to-call-the-vet-for-hoof-problems/">when to call the vet for hoof problems</a>.</p>''',
   src=['equimedpulse'], rel=['how-to-check-a-digital-pulse','signs-of-serious-respiratory-problems']),
 ]
+
+
+S.update({
+ 'msdshipping': ('Merck Veterinary Manual (Owner Version) — Pleuropneumonia (Shipping Fever) in Horses (B. Rush, DVM; reviewed May 2019, updated Sept 2024)', 'https://www.msdvetmanual.com/horse-owners/lung-and-airway-disorders-of-horses/pleuropneumonia-shipping-fever-in-horses'),
+})
+
+PAGES.extend([
+ dict(slug='shipping-fever-signs-after-transport', ids=['VET-QA-0603'], urgent=True,
+  q='What signs after a long trailer trip should prompt a call about shipping fever?',
+  title='Shipping Fever: Signs After a Long Trailer Trip',
+  meta='The Merck Vet Manual lists shipping fever signs: fever, depression, poor appetite and chest pain with short strides. Delayed treatment can worsen outcomes.',
+  short='The Merck Veterinary Manual lists fever, depression, lethargy and poor appetite, plus signs of chest pain such as short strides, guarding, flinching when the chest is tapped and shallow breathing. Call your veterinarian promptly: it says treatment delayed more than 48 hours can lead to a poor outcome.',
+  body='''<h2>What shipping fever is</h2>
+<p>Shipping fever is the common name for pleuropneumonia. The Merck Veterinary Manual says it is more likely in horses weakened by a previous viral respiratory infection, and that long-distance transportation with head restraint, general anesthesia and strenuous exercise can impair lung defenses and let bacteria invade. Race and sport horses are at particular risk, and most affected horses are athletic and under 5 years old.</p>
+<h2>Signs listed</h2>
+<ul>
+<li>Fever, depression, lethargy and poor appetite.</li>
+<li>Chest-lining pain: short strides, guarding, flinching when the chest is tapped, and shallow breathing.</li>
+<li>An anxious expression, reluctance to move, cough or lie down, and a stiff or stilted gait.</li>
+<li>Grunting when the chest is pressed.</li>
+<li>Bad breath or foul-smelling nasal discharge, which suggests bacterial infection.</li>
+</ul>
+<h2>Why to call early</h2>
+<p>The manual says treatment delayed more than 48 hours can worsen the infection and lead to a poor outcome. Diagnosis involves an exam, bloodwork, chest ultrasound, fluid sampling and bacterial culture, and treatment uses antibiotics, anti-inflammatory drugs, pain relief and supportive care, sometimes for weeks to months.</p>
+<h2>What the source does not cover</h2>
+<p>The page gives no specific transport or prevention steps, no timeline for signs after a trip, and no home care. See <a href="/qa/respiratory/signs-of-pneumonia-in-horses/">signs of pneumonia</a> and <a href="/qa/respiratory/pneumonia-treatment-and-recovery/">pneumonia treatment and recovery</a>.</p>''',
+  src=['msdshipping'], rel=['signs-of-pneumonia-in-horses','pneumonia-treatment-and-recovery']),
+])

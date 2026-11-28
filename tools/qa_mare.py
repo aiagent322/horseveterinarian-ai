@@ -57,7 +57,7 @@ PAGES = [
 <p>They do not say how to confirm a due date for an individual mare. Ask your veterinarian about your mare.</p>''',
   src=['umnmare','okfoal'], rel=['how-to-prepare-for-your-mare-to-foal','when-foaling-goes-wrong-red-bag-and-slow-labor']),
 
- dict(slug='when-foaling-goes-wrong-red-bag-and-slow-labor', ids=[], urgent=True,
+ dict(slug='when-foaling-goes-wrong-red-bag-and-slow-labor', ids=['VET-QA-0563'], urgent=True,
   q='What should I do if foaling stops progressing or a red bag appears?',
   title='When Foaling Goes Wrong: Red Bag and Slow Labor',
   meta='A red membrane at the vulva, no progress after the water breaks, or an abnormal foal position is an emergency. Call your veterinarian immediately.',

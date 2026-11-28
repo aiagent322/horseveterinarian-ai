@@ -114,3 +114,31 @@ PAGES = [
 <p>Hagyard recommends advice from your veterinarian or county extension office, and the plants that matter vary by region. UConn notes most toxic plants must be eaten in large amounts before signs appear, but a few ornamentals are toxic in small amounts. These sources do not list the plants of every state. See <a href="/qa/toxic-plants/most-common-poisonous-plants-for-horses/">common poisonous plants</a>.</p>''',
   src=['ifasplants','uconnplants','usefp1'], rel=['most-common-poisonous-plants-for-horses','what-to-do-if-a-horse-eats-a-poisonous-plant','oleander-poisoning-in-horses']),
 ]
+
+
+S.update({
+ 'umnwalnut': ('University of Minnesota Extension — Black walnut: a toxic horse bedding', 'https://extension.umn.edu/horse-pastures-and-facilities/black-walnut-toxic-horse-bedding'),
+})
+
+PAGES.extend([
+ dict(slug='black-walnut-bedding-and-horses', ids=['VET-QA-0571'], urgent=True,
+  q='Why is black walnut bedding dangerous for horses?',
+  title='Why Black Walnut Bedding Is Dangerous for Horses',
+  meta='University of Minnesota Extension: black walnut shavings in bedding can cause laminitis. Remove the horse from the bedding and call your veterinarian.',
+  short='The University of Minnesota says the innermost wood of black walnut is toxic to horses by eating or skin contact, and bedding with as little as 20% fresh black walnut shavings can cause toxicity. Signs include stocking up, warm hooves and laminitis. Remove the horse from the bedding and call your veterinarian.',
+  body='''<h2>Why it is dangerous</h2>
+<p>The University of Minnesota says the innermost wood of black walnut is toxic to horses through eating or skin contact. As little as 20% fresh black walnut shavings in bedding can cause toxicity, whether the wood is old or new.</p>
+<h2>Signs listed</h2>
+<ul>
+<li>Early, within a few hours: depression, stocking up, warm hooves, acute laminitis, a stiff gait and reluctance to move.</li>
+<li>As it progresses: flared nostrils, colic, swelling in the neck and chest, and fast heart and breathing rates with a high body temperature.</li>
+<li>Severe cases: rotation of the coffin bone from laminitis.</li>
+</ul>
+<h2>If your horse is exposed</h2>
+<p>Remove the horse from the contaminated bedding right away and call your veterinarian. The University of Minnesota says signs often ease within hours of removal, and that veterinary treatment may include a mild sedative, mineral oil and anti-inflammatory drugs. Do not give any of these yourself.</p>
+<h2>Prevention</h2>
+<p>Do not use black walnut shavings for bedding. The source says they are dark brown to nearly black, unlike lighter pine shavings, and are commonly supplied by furniture manufacturers, so ask bulk suppliers what is in the shavings.</p>
+<h2>What the source does not cover</h2>
+<p>The page does not explain why the wood causes laminitis. See <a href="/qa/toxic-plants/what-to-do-if-a-horse-eats-a-poisonous-plant/">what to do if a horse eats a poisonous plant</a> and <a href="/qa/toxic-plants/preventing-plant-poisoning-in-horses/">prevention</a>.</p>''',
+  src=['umnwalnut'], rel=['what-to-do-if-a-horse-eats-a-poisonous-plant','preventing-plant-poisoning-in-horses']),
+])
