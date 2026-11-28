@@ -1239,6 +1239,25 @@
    "VET-QA-0680",
    "VET-QA-0681",
    "VET-QA-0683"
+  ],
+  "how-shockwave-therapy-works-and-what-evidence-shows": [
+   "VET-QA-0759",
+   "VET-QA-0760",
+   "VET-QA-0762",
+   "VET-QA-0772",
+   "VET-QA-0774"
+  ],
+  "shockwave-results-for-specific-conditions-in-horses": [
+   "VET-QA-0765",
+   "VET-QA-0763",
+   "VET-QA-0766",
+   "VET-QA-0767",
+   "VET-QA-0768"
+  ],
+  "shockwave-safety-contraindications-and-masking-pain": [
+   "VET-QA-0764",
+   "VET-QA-0769",
+   "VET-QA-0839"
   ]
  }
 }
