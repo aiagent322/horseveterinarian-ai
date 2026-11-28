@@ -737,3 +737,87 @@ HELD.update({
  'VET-QA-0672':'cryotherapy: ten-horse analgesia results not readable (PMC bot check)',
  'VET-QA-0677':'heat: clinical review on heat contraindications not located',
 })
+
+S.update({
+ 'esucd': ('UC Davis Center for Equine Health Horse Report — Equine Rehabilitation (electrical stimulation overview)', 'https://cehhorsereport.vetmed.ucdavis.edu/node/1186'),
+ 'essmart': ('SmartPak — Electro-Stimulation Therapy for Horses (A. Kaneps, DVM, PhD, updated March 2024)', 'https://www.smartpakequine.com/learn-products/electro-stimulation-therapy-e-stim-for-horses'),
+ 'esthehorse': ('The Horse — Electrotherapy Devices for Equine Veterinary Use', 'https://thehorse.com/121224/electrotherapy-devices-for-equine-veterinary-use/'),
+ 'esaaep': ('AAEP Proceedings 2019 — paper discussing TENS mechanisms and evidence', 'https://pubs.aaep.org/0A4370h/65thAnnCon2019/html/305.html'),
+ 'essr': ('Systematic review of complementary and alternative veterinary medicine in sport and companion animals: electrotherapy (AI-generated summary on Mad Barn)', 'https://madbarn.com/research/a-systematic-review-of-complementary-and-alternative-veterinary-medicine-in-sport-and-companion-animals-electrotherapy'),
+ 'esnmes': ('Journal of Equine Veterinary Science 2022;113:103934 — Effectiveness of NMES and dynamic mobilization exercises on equine multifidus cross-sectional area (Gómez Lucas et al.; abstract record)', 'https://repositorio.uax.es/handle/20.500.12080/44872'),
+ 'esfes': ('Journal of Equine Veterinary Science 2020;95:103255 — Functional Electrical Stimulation (FES) and the effect on equine multifidi asymmetry (abstract record)', 'https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_2467616554'),
+ 'esfesvpn': ('Veterinary Practice News — Research supports use of FES to ease back pain in horses (2017 AAEP presentation report)', 'https://www.veterinarypracticenews.com/?p=17930'),
+ 'cskanik': ('Acta Veterinaria Brno 2017;86:75-84 — Adapting craniosacral therapy to treat horses (Kanik, Augustyn, Tombarkiewicz)', 'https://actavet.vfu.cz/media/pdf/actavet_2017086010075.pdf'),
+ 'csvpn': ('Veterinary Practice News — Craniosacral Controversy', 'https://www.veterinarypracticenews.com/?p=7452'),
+ 'osomt': ('Acta Veterinaria Brno 2025;94:87-95 — Pilot study on the influence of osteopathic manual therapy on cortisol and testosterone concentrations in horses', 'https://actavet.vfu.cz/media/pdf/actavet_2025094020087.pdf'),
+ 'osifce': ('IFCE Equipedia — Osteopathic treatment in equestrian sport', 'https://equipedia.ifce.fr/en/equipedia-the-universe-of-the-horse-ifce/riding/the-rider/physical-condition/osteopathic-treatment-in-equestrian-sport'),
+ 'osreview': ('Animals 2021;11:2787 — review of mobilization and manipulation techniques in dogs and horses', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8532674'),
+ 'oscranial': ('Acta Veterinaria Brno 2022;91:347 — Effectiveness of cranial osteopathy therapy on nociception in equine back evaluated by pressure algometry', 'https://actavet.vfu.cz/media/pdf/actavet_2022091040347.pdf'),
+ 'osthesis': ('Universitat Autònoma de Barcelona doctoral thesis abstract (2024) — Osteopathic single manipulation of the sacroiliac joint and lower cervical spine', 'https://portalrecerca.uab.cat/en/studentTheses/osteopathic-single-manipulation-of-the-sacroiliac-joint-and-lower-2/'),
+})
+PAGES.extend([
+ dict(slug='tens-and-nmes-for-horses-what-they-are-and-the-evidence', ids=['VET-QA-0674','VET-QA-0676','VET-QA-0791'], urgent=False,
+  q='What is the difference between TENS and NMES for horses, and what does the evidence show?',
+  title='TENS vs NMES for Horses: What the Evidence Shows',
+  meta='TENS targets pain signals and NMES contracts muscle. A UC Davis overview says horse evidence for TENS is limited, and no single protocol is established.',
+  short='TENS is aimed at reducing pain signals; NMES is aimed at making muscles contract. A UC Davis overview says human evidence for TENS is well developed but horse evidence is limited. The sources read do not set one protocol, so settings belong to the treating veterinarian or rehabilitation clinician.',
+  body='''<h2>Two different tools</h2>
+<p>A SmartPak article by veterinary surgeon Andris Kaneps describes TENS as a low-voltage current meant to partly block pain-signal pathways, and describes NMES as electrical impulses that activate muscle groups. A UC Davis rehabilitation overview likewise describes electrostimulation for pain relief and says NMES, sold as functional electrical stimulation (FES) units, is used to contract large muscles. Because the two aim at different things, results for one do not carry over to the other.</p>
+<p>Proposed pain-relief explanations for TENS include blocking pain signals at the spinal cord and triggering release of the body’s own opioid-like chemicals. The sources discussing these ideas describe them as mechanisms proposed largely from human work, and I did not read a horse study that tested them.</p>
+<h2>Is TENS proven in horses?</h2>
+<p>No. The UC Davis overview says use in humans is well researched but evidence for use in horses is limited. A Mad Barn page summarizing a systematic review of equine electrotherapies counts five TENS papers among 41 included, and the part of its conclusion I could read says current scientific evidence was not sufficient to endorse use. That summary is AI-generated and was cut off, so treat it as a pointer to the original review, not a verdict.</p>
+<h2>Settings and session length</h2>
+<p>None of the sources I read set a single protocol for all horses or conditions. The two equine studies on <a href="/qa/therapies/nmes-and-fes-for-horses-back-muscle-studies/">NMES and FES</a> used different session schedules from each other, so one study’s schedule is not a standard. Kaneps states that electrostimulation should be given by a trained practitioner such as the supervising veterinarian or a rehabilitation therapist. Ask for the device, electrode placement, settings, session length and the plan for re-checking to be written down.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find a source I could read on skin irritation from electrode pads, device-specific safety, or conditions where electrical stimulation should be avoided, so this page makes no claims about them. A small Iranian field study of TENS for chronic tendon-sheath inflammation exists, but I read only part of its abstract and did not use it. See also <a href="/qa/therapies/massage-for-horses-what-studies-show/">massage for horses</a>.</p>''',
+  src=['esucd','essmart','esthehorse','esaaep','essr'], rel=['chiropractic-for-horses-what-studies-show']),
+ dict(slug='nmes-and-fes-for-horses-back-muscle-studies', ids=['VET-QA-0748','VET-QA-0749'], urgent=False,
+  q='Can NMES or FES change back muscles in horses, and can it replace exercise?',
+  title='NMES and FES for Horses: Back Muscle Studies',
+  meta='A 24-horse controlled study found FES improved multifidus symmetry on ultrasound. A small study compared NMES with exercises. Neither shows a pain cure.',
+  short='In a controlled study of 24 horses, 12 horses given FES showed better left-right symmetry of the multifidus muscle on ultrasound than 12 untreated horses. A separate 8-horse study compared NMES with exercises. Neither study shows NMES replaces rehabilitation exercise or cures back pain.',
+  body='''<h2>FES and multifidus symmetry (24 horses)</h2>
+<p>A controlled study in the Journal of Equine Veterinary Science (2020) gave 12 horses 24 bilateral FES treatments over the thoracolumbar region across 8 weeks, and followed 12 other horses that received none. Ultrasound measured the cross-sectional area of the multifidus muscle at seven levels, and all measurements were blinded for evaluation. Left-right asymmetry improved significantly at all seven levels after FES, the control horses showed no improvement, and the group difference was statistically significant. The change came from a mix of larger, smaller and unchanged muscle areas on each side, so it is a change in symmetry, not simply bigger muscles.</p>
+<p>The authors suggest the protocol could improve spinal function and help reduce back pain. The abstract I read reports symmetry measurements, and I did not see back-pain outcomes in it. A report of the 2017 conference presentation says the 12 treated horses were retired, only two of them for back problems, and none of the 24 had been ridden for two months. The presenter, Sheila Schils, is a principal of EquiNew, a company that sells equine therapy devices. This supports the symmetry finding under that protocol, not a cure for back pain in ridden horses.</p>
+<h2>NMES compared with exercises (8 horses)</h2>
+<p>A study in the same journal (2022) compared NMES with dynamic mobilization exercises in eight adult horses, four per group, over seven weeks. The NMES group had their back muscles stimulated for several minutes per session, four days a week. The exercise group moved the chin to set positions in flexion and bending exercises, and the multifidus was measured by ultrasound at three spinal levels. I could not read the results section, so this page does not report them. A SmartPak article by Andris Kaneps summarizes the study as showing a larger muscle-area increase with NMES than with the exercises.</p>
+<h2>Can NMES replace stretches or exercises?</h2>
+<p>The study did not test that. It compared separate NMES and exercise groups, measured muscle size, and did not evaluate a full rehabilitation program, so it does not show NMES can stand in for exercises such as chin-to-position stretches or ridden work. See <a href="/qa/therapies/stretching-and-dynamic-mobilization-for-horses-studies/">stretching and dynamic mobilization</a> and <a href="/qa/therapies/tens-and-nmes-for-horses-what-they-are-and-the-evidence/">TENS vs NMES</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not read results for lameness, pain scores or ridden performance after NMES or FES, and I did not read any study comparing devices. Both studies were small.</p>''',
+  src=['esfes','esfesvpn','esnmes','essmart'], rel=['stretching-and-dynamic-mobilization-for-horses-studies']),
+ dict(slug='craniosacral-therapy-for-horses-what-the-evidence-shows', ids=['VET-QA-0667','VET-QA-0668','VET-QA-0669'], urgent=False,
+  q='What is craniosacral therapy for horses, and is there evidence it works?',
+  title='Craniosacral Therapy for Horses: What the Evidence Shows',
+  meta='The main equine craniosacral paper is a 62-horse case series with no control group, so it cannot show the therapy works or that images show energy release.',
+  short='Craniosacral therapy uses very gentle holds meant to balance cerebrospinal fluid movement. The main equine paper describes 62 horses treated by one practitioner with no control group and no blinding, so it cannot show that craniosacral therapy treats lameness or behavior problems.',
+  body='''<h2>What it is</h2>
+<p>A 2017 paper in Acta Veterinaria Brno describes craniosacral therapy as a very gentle manual technique derived from osteopathy, aiming to balance fluctuation of cerebrospinal fluid through holds that let the body release tension in tissues. Thirteen holds were described for horses, adapted from human practice. That explanation is the practitioners’ proposal. The sources I read did not show that the therapy changes cerebrospinal fluid flow in horses. Veterinary Practice News reported that studies in people found examiners rarely agree on craniosacral findings and that no scientific evidence demonstrated treatment effectiveness.</p>
+<h2>What the equine paper is</h2>
+<p>The paper is a descriptive case series of 62 horses with varied disorders, with 241 treatments in total. It had no untreated or sham comparison group, and it does not describe randomization or blinding. The first author performed the treatments and also assessed outcomes. Each condition was scored on a 0 to 3 scale from no improvement to complete healing, using owner history, veterinary opinion and the practitioner’s records. Results are counts per condition. Outcomes for lameness were spread across the scale. With this design, improvement cannot be separated from natural recovery, other veterinary care, owner expectations or practitioner bias, so the paper does not show craniosacral therapy treats lameness or behavior problems.</p>
+<h2>Thermal images and “energy cysts”</h2>
+<p>The paper presents thermography (infrared surface-temperature images) for two illustrative cases, with no temperature values or statistics reported. It uses the concept of an energetic cyst, described as energy stored in connective tissue after injury, which is said not to show on ultrasound or X-ray, and it interprets one hock image as such a cyst unwinding. That interpretation was not independently validated. A thermal image shows surface temperature only, and temperature changes have other possible explanations, so the images do not prove stored trauma or an energy cyst was released.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find a controlled trial of craniosacral therapy in horses. For related manual therapies see <a href="/qa/therapies/osteopathy-for-horses-what-studies-show/">osteopathy</a> and <a href="/qa/therapies/chiropractic-for-horses-what-studies-show/">chiropractic</a>.</p>''',
+  src=['cskanik','csvpn'], rel=['massage-for-horses-what-studies-show']),
+ dict(slug='osteopathy-for-horses-what-studies-show', ids=['VET-QA-0750','VET-QA-0752'], urgent=False,
+  q='What is osteopathy for horses, and do hormone changes show it treats disease?',
+  title='Osteopathy for Horses: What Studies Show',
+  meta='A 38-stallion randomized pilot found cortisol and testosterone changed after osteopathy, but pain and function were not measured, so disease relief is unproven.',
+  short='Osteopathy is a hands-on manual therapy aimed at movement and balance. A randomized pilot in 38 stallions found cortisol and testosterone changed after osteopathic treatment, but it did not measure pain or function, so hormone changes do not show it treats disease.',
+  body='''<h2>What it is</h2>
+<p>The French equestrian institute IFCE describes osteopathy as a manual therapy aiming to restore natural body balance, treating the patient as a whole and keeping body parts as mobile as possible. A 2021 review of mobilization and manipulation techniques in dogs and horses included 13 equine papers and found the quality of evidence varied widely for treating pain, stiffness and muscle tightness. Techniques and practitioners differ, so evidence for one technique or body region does not establish that every service works.</p>
+<h2>Hormone study (38 stallions)</h2>
+<p>A 2025 pilot in Acta Veterinaria Brno enrolled 38 Thoroughbred stallions from one stable and split them into a treatment group of 19 and a control group of 19 that received regular handling. Treatment was given on days 0, 14 and 28, with blood drawn before, right after and one hour after. Cortisol dropped after treatment and stayed lower on days 14 and 28, while testosterone fell right after the first treatment and was higher than in controls on days 14 and 28. The record that prompted this page calls the horses healthy. The paper excluded horses with lameness or back pain, but all 38 had restricted joint movement on examination.</p>
+<p>The study had no sham group, the therapist could not be blinded, only stallions were studied, and pain and physical function were not measured. The authors themselves say the link between hormone changes and health benefits is unproven, so these results do not show osteopathy treats a disease, heals tissue or improves performance.</p>
+<h2>Other work seen</h2>
+<p>A 2022 study of cranial osteopathy in 32 Thoroughbreds (16 with back pain, 16 without) reported raised pressure-pain thresholds at many measured points after treatment. A 2024 Barcelona thesis abstract on single manipulations reported reduced back and sacroiliac pain and small gait changes lasting at least 15 days, but it does not state the number of horses or whether allocation was randomized, and notes small control groups. Neither is used as proof here.</p>
+<h2>What the sources do not cover</h2>
+<p>I could not confirm the details of a 2025 randomized sacroiliac trial, so this page makes no claim about it. See <a href="/qa/therapies/craniosacral-therapy-for-horses-what-the-evidence-shows/">craniosacral therapy</a> and <a href="/qa/therapies/chiropractic-for-horses-safety-and-limits/">chiropractic safety and limits</a>.</p>''',
+  src=['osomt','osifce','osreview','oscranial','osthesis'], rel=['chiropractic-for-horses-what-studies-show']),
+])
+HELD.update({
+ 'VET-QA-0747':'NMES 8-horse study: results and the one-level exception not readable (repository fetch needed approval)',
+ 'VET-QA-0751':'osteopathy: 29-horse randomized sacroiliac trial not located; thesis abstract gives no horse count or randomization',
+ 'VET-QA-0675':'electrical stimulation: skin irritation from electrode pads not sourced',
+})
