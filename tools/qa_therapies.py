@@ -168,7 +168,7 @@ HELD.update({
 })
 
 S.update({
- 'laserhilt': ('Animals 2020;10(8):1327 — Effects of High Intensity Laser Therapy in the Treatment of Tendon and Ligament Injuries in Performance Horses (Siqueira / Zaborski group)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7459490'),
+ 'laserhilt': ('Animals 2020;10(8):1327 — Effects of High Intensity Laser Therapy in the Treatment of Tendon and Ligament Injuries in Performance Horses', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7459490'),
  'laserspavin': ('Journal of Equine Veterinary Science 2022 — A Case Series of 11 Horses Diagnosed with Bone Spavin Treated with High Intensity Laser Therapy (Zielińska, Śniegucka, Kiełbowicz)', 'https://pubmed.ncbi.nlm.nih.gov/36470513/'),
  'laserled': ('Equine Veterinary Journal 2021;53:143-148 — Effect of infrared and red monochromatic light on equine wound healing (Michanek et al.)', 'https://research.slu.se/en/publications/effect-of-infrared-and-red-monochromatic-light-on-equine-wound-he/'),
  'laserback': ('Journal of Equine Veterinary Science 2020;86:102891 — Effects of Low-Level Laser Therapy and Chiropractic Care on Back Pain in Quarter Horses (Donnell, Frisbie, Haussler, Manchon)', 'https://pubmed.ncbi.nlm.nih.gov/32067657/'),
