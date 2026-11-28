@@ -60,7 +60,7 @@ PAGES = [
 <p>See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a>, <a href="/qa/lameness/laminitis-treatment-options/">treatment</a> and <a href="/qa/lameness/preventing-laminitis-and-founder/">prevention</a>.</p>''',
   src=['ucdlam','aaeplam','merlam'], rel=['signs-of-laminitis-and-founder','laminitis-treatment-options','preventing-laminitis-and-founder']),
 
- dict(slug='signs-of-laminitis-and-founder', ids=['VET-QA-0334','VET-QA-0356','VET-QA-0358','VET-QA-0359','VET-QA-0360','VET-QA-0361'], urgent=True,
+ dict(slug='signs-of-laminitis-and-founder', ids=['VET-QA-0334','VET-QA-0356','VET-QA-0358','VET-QA-0359','VET-QA-0360','VET-QA-0361', 'VET-QA-0336'], urgent=True,
   q='What are the signs of laminitis, and what should I watch for as it develops or recovers?',
   title='Signs of Laminitis and Founder in Horses',
   meta='Watch for lameness, reluctance to move, shifting weight, a sawhorse stance, warm hooves and a stronger pulse. Laminitis is an emergency, so call your vet.',
@@ -583,3 +583,121 @@ PAGES = [
 <p>Neither source gives a conditioning schedule, hoof-balance guidance or advice for young horses. The HorseDVM page names no individual author or review date. Ask your veterinarian or farrier about your horse. A splint that causes lameness or swells quickly should be examined; see <a href="/qa/lameness/splints-in-horses/">splints in horses</a>.</p>''',
   src=['horsedvmsplint','umnsplint'], rel=['splints-in-horses','preventing-hoof-problems','preventing-tendon-injuries']),
 ]
+
+
+S.update({
+ 'umnjoint': ('University of Minnesota Extension — Joint infections in horses', 'https://extension.umn.edu/horse-health/joint-infections-horses'),
+})
+
+PAGES.extend([
+ dict(slug='swollen-joint-or-wound-over-a-joint', ids=['VET-QA-0526'], urgent=True,
+  q='What should I do if my horse has a swollen joint?',
+  title='Swollen Joint or Wound Over a Joint in a Horse',
+  meta='University of Minnesota Extension: treat any sign of an infected or contaminated joint as an emergency, check wounds over joints, and call your vet right away.',
+  short='The University of Minnesota says to treat any sign of an infected or contaminated joint as an emergency, check wounds over joints right away to see whether the joint is involved, and call your veterinarian. Poor or delayed treatment can harm soundness, athletic career and survival.',
+  body='''<h2>Signs of joint infection listed</h2>
+<ul>
+<li>Lameness that begins 8 to 24 hours after infection.</li>
+<li>Joint swelling, which you may or may not notice.</li>
+<li>Fever in mature horses once infection is established. Foals often run a fever before lameness or swelling appears.</li>
+<li>If joint fluid drains through an open wound, the horse is rarely lame and may not have swelling.</li>
+</ul>
+<h2>Why a wound over a joint matters</h2>
+<p>The source says wounds over the joint are the most common cause in mature horses. Joint diagnosis or surgery and some medications that weaken normal joint defenses are other risks. In foals, bacteria usually spread through the bloodstream from the navel, gut or lungs.</p>
+<h2>What to do</h2>
+<ul>
+<li>Treat any sign of an infected or contaminated joint as an emergency.</li>
+<li>Check wounds over joints right away to see whether the joint is involved.</li>
+<li>Call your veterinarian. The source says treatment can start on the farm, but an equine hospital is often the best option.</li>
+</ul>
+<h2>Why not to wait</h2>
+<p>The University of Minnesota says poor or delayed treatment can harm soundness, athletic career and survival. It reports that foals treated within two days of signs had a 71% survival rate against 4% for those treated later, and that early, aggressive treatment in racehorses led to 85% survival. Treatment involves joint fluid sampling, intravenous antibiotics, joint flushing, anti-inflammatory drugs and sometimes surgical cleaning.</p>
+<h2>What the source does not cover</h2>
+<p>The page is about joint infection. It does not list other causes of a swollen joint, such as arthritis or injury, and does not give home care. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a> and the <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">wound guide</a>.</p>''',
+  src=['umnjoint'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
+])
+
+
+S.update({
+ 'merecknav': ('Merck Veterinary Manual — Navicular Syndrome in Horses (V. Moorman, DVM, PhD; full review Jun 2024)', 'https://www.merckvetmanual.com/musculoskeletal-system/disorders-of-the-foot-in-horses/navicular-syndrome-in-horses'),
+})
+
+PAGES.extend([
+
+ dict(slug='navicular-syndrome-diagnosis-and-management', ids=['VET-QA-0579'], urgent=False,
+  q='What does a diagnosis of navicular syndrome mean for my horse?',
+  title='Navicular Syndrome: What a Diagnosis Means',
+  meta='Merck Veterinary Manual: navicular syndrome is a progressive degenerative foot condition. Treatment is palliative with shoeing changes, rest and medication.',
+  short='The Merck Veterinary Manual describes navicular syndrome as a degenerative condition of the structures in the back of the foot, usually causing lameness in both front limbs. Treatment is palliative and lifelong care is often needed. The condition is progressive and the prognosis is guarded to fair.',
+  body='''<h2>What it is</h2>
+<p>Navicular syndrome is a degenerative condition that can affect the navicular bone, the navicular bursa, supporting ligaments and the deep digital flexor tendon. The Merck Veterinary Manual says middle-aged horses are commonly affected, especially American Quarter Horses, Thoroughbreds and warmbloods, and that horses with narrow, upright feet, contracted heels and small frogs are at highest risk. It is almost always in both front feet.</p>
+<h2>Typical signs</h2>
+<ul>
+<li>Front-limb lameness in both limbs, with one usually worse, ranging from mild to severe.</li>
+<li>A shortened stride, shuffling gait or stumbling.</li>
+<li>Heel or frog sensitivity to hoof testers. Owners often mistake it for shoulder pain.</li>
+</ul>
+<h2>How it is diagnosed</h2>
+<p>Diagnosis rests on clinical signs plus imaging. Radiographs may show changes in the navicular bone, but some horses have soft-tissue injuries without visible changes, and MRI gives the most comprehensive view.</p>
+<h2>Management and outlook</h2>
+<ul>
+<li>Treatment is palliative. Conservative options include shoeing changes such as rolling the toe, rest, anti-inflammatory drugs, and joint or bursa injections, sometimes with other therapies.</li>
+<li>Surgical options exist, such as bursoscopy, or nerve removal for horses that fail medical management; lameness often returns within one to two years after nerve removal.</li>
+<li>The condition is progressive, and the manual says prognosis is guarded to fair. Many horses respond but some do not improve over time.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>This is the professional-version page, so the plan for your horse should come from your veterinarian and farrier. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a> and <a href="/qa/lameness/when-to-call-the-vet-for-hoof-problems/">when to call the vet for hoof problems</a>.</p>''',
+  src=['merecknav'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
+])
+
+
+S.update({
+ 'msdppe': ('MSD Veterinary Manual — Prepurchase Examination of Horses (J. Textor, DVM, PhD; reviewed by A. Boyle, DVM; updated June 2025)', 'https://www.merckvetmanual.com/clinical-pathology-and-procedures/prepurchase-examination-of-horses/overview-of-prepurchase-examination-of-horses'),
+ 'okppe': ('Oklahoma State University Extension — Equine Purchase Examinations (E. Giedt, DVM, MBA)', 'https://extension.okstate.edu/fact-sheets/equine-purchase-examinations.html'),
+ 'kerstiff': ('EQUUS — What to Do About Age-Related Stiffness', 'https://equusmagazine.com/horse-care/agerelated-stiffness-30813'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-a-pre-purchase-exam-includes', ids=['VET-QA-0498'], urgent=False,
+  q='What should a pre-purchase veterinary examination include?',
+  title='What a Pre-Purchase Horse Exam Includes',
+  meta='The MSD Veterinary Manual and Oklahoma State describe a pre-purchase exam: physical, soundness and optional imaging or labs. It is not a pass/fail test.',
+  short='The MSD Veterinary Manual says a basic pre-purchase exam includes identification and age verification, a resting physical exam with an eye exam, and a soundness exam with flexion tests. Radiographs, bloodwork, endoscopy and other tests are add-ons. The exam informs your decision and does not guarantee future soundness.',
+  body='''<h2>Minimum and optional parts</h2>
+<ul>
+<li><strong>Minimum (MSD Veterinary Manual, June 2025):</strong> identification and age verification, a resting physical exam including the eyes, and a soundness exam at the walk and trot with flexion tests unless age or temperament rules them out.</li>
+<li><strong>Add-ons:</strong> radiography, neurologic evaluation, ultrasound, upper airway endoscopy, laboratory testing, and breeding soundness exams for breeding stock.</li>
+<li>Oklahoma State Extension adds health and vaccination history, vital signs, body condition, conformation, hoof testers, a Coggins test and drug screening when indicated.</li>
+</ul>
+<h2>How to prepare</h2>
+<ul>
+<li>Define the horse's intended use and set a budget for extra tests (Oklahoma State).</li>
+<li>Ask the seller for written health, vaccination, deworming and farrier records and any prior imaging.</li>
+<li>Attend the exam and discuss findings privately with the veterinarian.</li>
+</ul>
+<h2>Limits</h2>
+<p>The exam is not a pass/fail test and does not guarantee future soundness. Some conditions, such as myopathy and subclinical neurologic disease, may not be detectable, and a comprehensive exam will find some abnormal findings in almost every horse. The MSD page says the buyer makes the purchase decision.</p>
+<h2>What the sources do not cover</h2>
+<p>Oklahoma State shows no publication date, and the MSD page does not say who arranges the exam. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a>.</p>''',
+  src=['msdppe','okppe'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
+
+ dict(slug='when-stiffness-in-a-horse-needs-a-vet-exam', ids=['VET-QA-0527'], urgent=False,
+  q='How can I tell whether stiffness needs a veterinary examination?',
+  title='When Horse Stiffness Needs a Vet Exam',
+  meta='EQUUS: stiffness that fades within about 15 minutes of work is usually not a concern, but stiffness that lingers or worsens calls for a veterinary exam.',
+  short='EQUUS says older horses often seem stiff when leaving the stall or starting a ride, and stiffness that fades within about 15 minutes of work and does not return is usually not a concern. See your veterinarian if the horse takes longer to loosen up with each ride or never fully loosens up.',
+  body='''<h2>What EQUUS says</h2>
+<ul>
+<li>Inactivity tightens tissues, and inflammatory chemicals can build up in aging joints, so some warm-up stiffness is common in older horses.</li>
+<li>Stiffness that fades within about 15 minutes of work and does not return is usually not a concern.</li>
+<li><strong>See a veterinarian if</strong> the horse takes longer to loosen up with each ride, or the stiffness never fully resolves, even when mild.</li>
+</ul>
+<h2>Management mentioned</h2>
+<p>A veterinarian-developed plan, supplements or medications, more turnout with a friendly herd, and gradual warm-ups. Persistent stiffness most likely points to arthritis, according to the article.</p>
+<h2>When to act sooner</h2>
+<p>Sudden severe stiffness after exercise, sweating, trembling or reluctance to move can be tying-up. See <a href="/qa/exercise/tying-up-immediate-steps-and-recovery/">tying-up: immediate steps</a>.</p>
+<h2>What the source does not cover</h2>
+<p>The article lists no author or date and does not describe diagnostic methods. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes, treatment and outlook</a>.</p>''',
+  src=['kerstiff'], rel=['arthritis-causes-treatment-and-outlook','joint-supplements-for-arthritis']),
+])

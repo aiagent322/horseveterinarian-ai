@@ -9,7 +9,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='fecal-egg-counts-and-signs-of-worms', ids=['VET-QA-0397','VET-QA-0401'], urgent=False,
+ dict(slug='fecal-egg-counts-and-signs-of-worms', ids=['VET-QA-0397','VET-QA-0401', 'VET-QA-0819'], urgent=False,
   q='How can I tell if a horse has worms, and what are the signs?',
   title='Signs of Worms in Horses and Fecal Egg Counts',
   meta='Many horses with heavy worm burdens look normal. A fecal egg count through your vet finds most parasites; weight loss, dull coat or colic need a vet visit.',
@@ -94,3 +94,61 @@ PAGES = [
 <p>AAEP recommends fecal egg counts once or twice a year to identify high shedders so treatment can be targeted. Management and deworming work together; neither replaces the other (UMN). The sources give no stocking rate for your land, so none is listed. See <a href="/qa/parasites/fecal-egg-counts-and-signs-of-worms/">fecal egg counts</a>.</p>''',
   src=['umnpar','extpar','aaeppar'], rel=['fecal-egg-counts-and-signs-of-worms','deworming-frequency-and-schedule','over-deworming-and-resistance']),
 ]
+
+
+S.update({
+ 'usufec': ('Utah State University Extension — Fecal Egg Count Tests Improve Deworming Programs (P. Evans, K. Rood; April 2009)', 'https://extension.usu.edu/equine/research/fecal-egg-count-tests-improve-deworming-programs'),
+ 'ufdeworm': ('University of Florida IFAS Extension — Developing a Deworming Program for Florida Horses, VM251 (Bearden, Justesen, DeNotta; year not shown)', 'https://ask.ifas.ufl.edu/publication/VM251'),
+})
+
+PAGES.extend([
+
+ dict(slug='how-to-collect-a-manure-sample-for-a-fecal-egg-count', ids=['VET-QA-0499'], urgent=False,
+  q='How do I collect a manure sample for a fecal egg count?',
+  title='How to Collect a Manure Sample for a Fecal Egg Count',
+  meta='Utah State University Extension: use fresh manure, one or two fecal balls per horse, in a plastic bag. Test before deworming and 10 to 14 days after.',
+  short='Utah State University Extension says to use fresh manure, collect one or two fecal balls per horse in a plastic bag, and for group-housed horses sample two or three horses. Test before deworming to help choose a product, and 10 to 14 days afterward to check how well it worked.',
+  body='''<h2>Collecting the sample (Utah State University Extension)</h2>
+<ul>
+<li>Use fresh manure and give fresh samples to your veterinarian.</li>
+<li>Collect one or two fecal balls per horse and gather them in a plastic bag.</li>
+<li>For horses housed together in a pen or pasture, sample two or three of them to indicate the group's parasite level.</li>
+</ul>
+<h2>When to test</h2>
+<ul>
+<li>Before deworming, to help choose a product.</li>
+<li>10 to 14 days after deworming, to check how well it worked.</li>
+</ul>
+<h2>What the test shows and does not show</h2>
+<p>The test counts parasite eggs per gram of manure. The page says an individual horse at 200 to 500 eggs per gram has traditionally been a candidate for treatment, and that a significant burden soon after deworming may signal resistance. It is not a complete assessment of parasite load, because some stages, such as bots, do not appear in feces. The fact sheet dates from April 2009.</p>
+<h2>What the source does not cover</h2>
+<p>It does not say how to store or label the sample. Ask your veterinarian or lab for their handling instructions. See <a href="/qa/parasites/fecal-egg-counts-and-signs-of-worms/">fecal egg counts and signs of worms</a> and <a href="/qa/parasites/deworming-frequency-and-schedule/">deworming frequency</a>.</p>''',
+  src=['usufec'], rel=['fecal-egg-counts-and-signs-of-worms','deworming-frequency-and-schedule']),
+
+ dict(slug='parasite-control-for-foals-and-young-horses', ids=['VET-QA-0500'], urgent=False,
+  q='How does parasite control differ for foals and young horses?',
+  title='Parasite Control for Foals and Young Horses',
+  meta='University of Florida IFAS: ascarids are the main foal parasite and young horses are not dewormed by fecal count alone. Plan the schedule with your vet.',
+  short='The University of Florida IFAS says ascarids (roundworms) are the most important parasite of foals in their first year, and that targeted, fecal-count-based deworming is not used for horses under 12 months. A fecal egg count at about 6 months shows whether ascarids or small strongyles dominate. Plan the program with your veterinarian.',
+  body='''<h2>How foals differ from adults (University of Florida IFAS)</h2>
+<ul>
+<li>Ascarids are the most important parasite of foals in the first year, and heavy burdens can be fatal if untreated.</li>
+<li>Adults can be dewormed based on fecal egg count results, but foals and horses under 12 months should not. Adults over 3 years need routine treatment only at fecal counts of 200 to 500 eggs per gram or higher, plus at least one annual treatment for tapeworms and large strongyles.</li>
+<li>Foals and adults cannot be dewormed with the same products, because their resistance patterns differ.</li>
+</ul>
+<h2>Timing and drug classes</h2>
+<ul>
+<li>The key points describe at least four treatments in the first year: at 2 to 3 months, before weaning at 4 to 6 months, at about 9 months and at about 12 months. The body text instead says every 60 days until 6 months of age, so ask your veterinarian which schedule fits.</li>
+<li>The page recommends benzimidazole (fenbendazole) or pyrantel for ascarids, and says widespread resistance to ivermectin and moxidectin has been documented for ascarids. It advises ivermectin or moxidectin mainly for strongyles at about 9 and 12 months.</li>
+<li>At about 6 months, run a fecal egg count to see whether ascarids or small strongyles dominate, then match the drug class.</li>
+</ul>
+<h2>Management</h2>
+<ul>
+<li>Keep horse density low, and group horses by age so each group can have its own program.</li>
+<li>Test new arrivals with a fecal egg count before they join the herd.</li>
+<li>Remove manure from pasture at least twice a week, do not spread fresh manure on pastures, and rotate pastures with other livestock.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The page gives no doses and shows no publication year; it points to the AAEP internal parasite guidelines for current recommendations. See <a href="/qa/parasites/dewormer-types-and-choosing-one/">dewormer types</a> and <a href="/qa/parasites/over-deworming-and-resistance/">over-deworming and resistance</a>.</p>''',
+  src=['ufdeworm'], rel=['dewormer-types-and-choosing-one','over-deworming-and-resistance']),
+])

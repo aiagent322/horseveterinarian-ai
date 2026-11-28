@@ -203,3 +203,227 @@ PAGES = [
 <p>The sources reviewed give no exercises or therapies for chronic imbalance and no expected duration or improvement checklist beyond the above. A farrier and vet should plan it together. See <a href="/qa/hoof/hoof-imbalance-signs-and-effects/">signs and effects</a>.</p>''',
   src=['hhbalance','horsebal','equimedint'], rel=['hoof-imbalance-signs-and-effects','how-often-to-trim-or-shoe-a-horse','rotated-coffin-bone-treatment-and-outlook']),
 ]
+
+
+S.update({
+ 'equusnails': ('EQUUS — When to Let Nails Be (equisearch.com)', 'https://equisearch.com/articles/when-to-let-nails-be-12265/'),
+})
+
+PAGES.extend([
+ dict(slug='object-stuck-in-a-horses-hoof', ids=['VET-QA-0523'], urgent=True,
+  q="What should I do if a nail or other object is stuck in my horse's hoof?",
+  title='Nail or Object Stuck in a Horse\'s Hoof',
+  meta='EQUUS: call your veterinarian immediately if an object is lodged in the sole, hold the foot up, and do not pull it out right away. Watch for delayed lameness.',
+  short='Call your veterinarian immediately. EQUUS says to hold the foot up if you can so the object is not driven deeper, and not to pull it out right away. Your vet may leave it in place until radiographs show how deep it went.',
+  body='''<h2>What EQUUS says to do</h2>
+<ul>
+<li>Call your veterinarian immediately if an object is lodged in the sole.</li>
+<li>If you can, hold the foot up so the horse does not drive the object deeper into the tissues.</li>
+<li>Do not pull it out right away. Removing a nail can let the puncture close and trap bacteria that may reach critical structures such as the coffin joint and bursa.</li>
+<li>Your veterinarian may advise leaving the object in until radiographs show the depth and direction of penetration. Removal may also be advised; note the entry point for your vet.</li>
+</ul>
+<h2>Why not treat it yourself</h2>
+<p>EQUUS says you cannot reliably judge the depth of the wound by looking at it. It warns that a horse may seem fine at first and then become severely lame days later, with damage that cannot be reversed, so every hoof puncture needs a veterinary exam.</p>
+<h2>What the source does not cover</h2>
+<p>The article does not mention tetanus or how to stabilize the foot for transport. See <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a> and <a href="/qa/hoof/hoof-abscess-causes-and-prevention/">hoof abscess causes</a>.</p>''',
+  src=['equusnails'], rel=['signs-of-hoof-problems-and-when-to-call','hoof-abscess-causes-and-prevention']),
+])
+
+
+S.update({
+ 'equusshoe': ('EQUUS — What To Do When You Find a Lost Shoe (equusmagazine.com)', 'https://equusmagazine.com/horse-care/what-to-do-when-you-find-a-lost-shoe-8630'),
+})
+
+PAGES.extend([
+ dict(slug='what-to-do-if-a-horse-loses-a-shoe', ids=['VET-QA-0522'], urgent=False,
+  q='What should I do if my horse loses a shoe?',
+  title='What to Do If Your Horse Loses a Shoe',
+  meta='EQUUS: check a horse that lost a shoe for lameness, hoof damage, bleeding and wounds. Call a vet for lasting lameness, a sole wound or a shifting hoof wall.',
+  short='EQUUS says to check the horse for lameness, cracks or missing hoof wall around the nail holes, bleeding, and any wound on the sole or frog. Call the farrier or veterinarian if the hoof is bleeding, and call your veterinarian for significant lameness, a wound, or a hoof wall that shifts under weight.',
+  body='''<h2>What to check (EQUUS)</h2>
+<ul>
+<li><strong>Lameness:</strong> look for lameness in the leg. It may come from trauma higher up the leg or inside the foot, not just the hoof. Minor strains may improve with rest, but significant or lasting lameness needs a veterinarian.</li>
+<li><strong>Hoof damage:</strong> check around the nail holes for cracks or missing hoof wall.</li>
+<li><strong>Bleeding:</strong> look for blood at nail holes or other defects, which raises the risk of infection in deeper tissue.</li>
+<li><strong>Hoof wall stability:</strong> walk the horse on a smooth, hard surface. If any part of the wall shifts or spreads under weight, the crack is deeper than it looks.</li>
+<li><strong>Puncture wounds:</strong> check the sole and frog for any wound, however small, especially if the horse may have stepped on the shoe.</li>
+</ul>
+<h2>When to call</h2>
+<ul>
+<li>Call the farrier or your veterinarian if the hoof is bleeding.</li>
+<li>Call your veterinarian for significant or lasting lameness, any wound on the sole or frog, or a hoof wall that shifts.</li>
+</ul>
+<h2>Until help arrives</h2>
+<p>EQUUS advises restricting the horse's movement until the vet arrives, especially if the hoof wall is unstable. If a nail sticks out of the sole, leave it in place; see <a href="/qa/hoof/object-stuck-in-a-horses-hoof/">object stuck in a horse's hoof</a>. The article does not give turnout advice.</p>
+<h2>What the source does not cover</h2>
+<p>It does not describe how to protect or wrap the hoof, or how soon a farrier should reset the shoe. See <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a> and <a href="/qa/hoof/how-often-to-trim-or-shoe-a-horse/">how often to trim or shoe</a>.</p>''',
+  src=['equusshoe'], rel=['object-stuck-in-a-horses-hoof','signs-of-hoof-problems-and-when-to-call']),
+])
+
+
+S.update({
+ 'umnhoof': ('University of Minnesota Extension — Caring for your horse\'s hooves', 'https://extension.umn.edu/horse-care-and-management/caring-your-horses-hooves'),
+ 'umnfarrier': ('University of Minnesota Extension — Selecting a farrier for your horse', 'https://extension.umn.edu/horse-care-and-management/selecting-farrier-your-horse'),
+ 'petmdshoes': ('PetMD — Why Do Horses Need Shoes? (reviewed by K. Schraer, DVM; published May 28, 2026)', 'https://www.petmd.com/horse/shoes-horses-everything-you-need-know'),
+ 'bhsthrush': ('British Horse Society — Thrush', 'https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/hoof-care/thrush/'),
+ 'bhswld': ('British Horse Society — White line disease in horses (seedy toe)', 'https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/hoof-care/white-line-disease-in-horses/'),
+ 'bhscracks': ('British Horse Society — Hoof cracks in horses', 'https://www.bhs.org.uk/horse-care-and-welfare/health-care-management/hoof-care/hoof-cracks-in-horses/'),
+})
+
+PAGES.extend([
+
+ dict(slug='best-practices-for-horse-hoof-care', ids=['VET-QA-0326'], urgent=False,
+  q='What are the best practices for hoof care?',
+  title='Best Practices for Horse Hoof Care',
+  meta='University of Minnesota Extension: pick out each hoof daily, trim or shoe every 6 to 8 weeks in summer, and call the vet for a street nail or sudden lameness.',
+  short='The University of Minnesota says to pick out each hoof every day, trim or shoe about every 6 to 8 weeks in summer and every 6 to 12 weeks in winter, keep stalls clean and dry, and work with both your farrier and veterinarian. Call the vet immediately for a street nail or sudden, severe lameness.',
+  body='''<h2>Routine care (University of Minnesota Extension)</h2>
+<ul>
+<li>Pick out each hoof every day, and train the horse to tie and lift its feet.</li>
+<li>Trim or shoe about every 6 to 8 weeks in summer. In winter the interval is 6 to 12 weeks depending on hoof growth, and the routine trim schedule continues through winter. Show horses may need more frequent trims.</li>
+<li>Keep stalls and barns clean and dry, because thrush occurs in wet, soiled conditions.</li>
+</ul>
+<h2>Problems it names</h2>
+<ul>
+<li>Long toes and collapsed heels strain the tendons and navicular bone; short toes and long heels can traumatize the coffin bone and joint.</li>
+<li>Black, oozy, foul-smelling discharge around the frog suggests thrush.</li>
+<li>Hoof cracks can follow dry weather, frequent wet-to-dry changes, long trim intervals and poor hoof quality. Care includes moisturizing the hoof in dry weather, good nutrition and regular trimming, and full regrowth takes about 9 to 12 months.</li>
+</ul>
+<h2>When to call your veterinarian</h2>
+<p>Call immediately if your horse steps on a street nail. The page says sudden or severe lameness can indicate a solar abscess, and that lameness from a hot nail, thrush or laminitis also warrants veterinary care. It advises working closely with both your farrier and your veterinarian but does not give a complete list of call triggers.</p>
+<h2>What the source does not cover</h2>
+<p>The page does not compare shod and barefoot hooves directly or describe a first farrier visit. See <a href="/qa/hoof/how-often-to-trim-or-shoe-a-horse/">how often to trim or shoe</a> and <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a>.</p>''',
+  src=['umnhoof'], rel=['how-often-to-trim-or-shoe-a-horse','signs-of-hoof-problems-and-when-to-call']),
+
+ dict(slug='how-to-choose-a-farrier-and-prepare-for-a-visit', ids=['VET-QA-0519','VET-QA-0520'], urgent=False,
+  q='What should I look for when choosing a farrier?',
+  title='How to Choose a Farrier and Prepare for a Visit',
+  meta='University of Minnesota Extension: look for training, anatomy knowledge, calm horse handling, clear communication and reliability. Have your horse ready.',
+  short='The University of Minnesota says to look for formal training or an apprenticeship, knowledge of horse anatomy and biomechanics, calm handling, clear communication about your goals and budget, reliability, and recommendations from veterinarians and other owners. Have the horse caught, brushed and ready, and a flat, clean, well-lit work area.',
+  body='''<h2>What to look for (University of Minnesota Extension)</h2>
+<ul>
+<li><strong>Training:</strong> formal education, an apprenticeship, or both. No license is required in the U.S., so ask.</li>
+<li><strong>Knowledge:</strong> horse anatomy, physiology and biomechanics, and the ability to read a foot radiograph.</li>
+<li><strong>Experience and continuing education:</strong> years in practice, a track record with horses like yours, and clinics, seminars or professional organization membership.</li>
+<li><strong>Handling:</strong> works calmly, watches how horses move, and does not rush.</li>
+<li><strong>Communication:</strong> discusses your goals, the horse's needs and your budget, and explains the trimming or shoeing process.</li>
+<li><strong>Reliability:</strong> arrives on time, will work with your veterinarian, and can be reached quickly in an urgent situation.</li>
+<li><strong>References and fees:</strong> ask veterinarians and other owners, understand the fee structure, and do not choose on price alone.</li>
+</ul>
+<h2>Preparing for the visit</h2>
+<ul>
+<li>Have your horse caught, brushed and ready, especially when several horses are scheduled.</li>
+<li>Provide a flat, clean, well-lit area, ideally with a rubber mat for traction.</li>
+<li>Pay promptly and cancel appointments in advance.</li>
+<li>Train the horse to tie and to lift its feet for handling, as the hoof-care page advises.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The sources do not describe a specific first visit or how to teach a horse to stand for hoof care step by step. See <a href="/qa/hoof/best-practices-for-horse-hoof-care/">best practices for hoof care</a> and <a href="/qa/hoof/how-often-to-trim-or-shoe-a-horse/">how often to trim or shoe</a>.</p>''',
+  src=['umnfarrier','umnhoof'], rel=['best-practices-for-horse-hoof-care','how-often-to-trim-or-shoe-a-horse']),
+
+ dict(slug='shoes-or-barefoot-for-a-horse', ids=['VET-QA-0518'], urgent=False,
+  q='How do I know whether my horse needs shoes or can stay barefoot?',
+  title='Does My Horse Need Shoes or Can It Stay Barefoot?',
+  meta='PetMD, reviewed by a veterinarian: shoes or barefoot depends on footing, workload, hoof quality and lameness history. Decide with your farrier and vet.',
+  short='PetMD says the choice depends on the surfaces and workload, the horse\'s history of lameness, bruising, abscesses or thrush, whether hoof wear outpaces growth, and what the farrier sees in hoof angles, quality and soles. Work through it with your farrier and veterinarian, and remember it is not permanent.',
+  body='''<h2>Why horses wear shoes (PetMD)</h2>
+<ul>
+<li><strong>Traction,</strong> such as studded shoes on snow and ice.</li>
+<li><strong>Protection</strong> from excess wear and bruising on hard or abrasive ground or in heavy work.</li>
+<li><strong>Support or correction</strong> for conditions such as navicular syndrome, laminitis or past hoof damage.</li>
+</ul>
+<h2>Factors in the decision</h2>
+<ul>
+<li>Surfaces and workload, and performance goals.</li>
+<li>History of lameness, bruising, abscesses, thrush, laminitis, navicular disease or hoof wall problems.</li>
+<li>Whether hoof wear outpaces hoof growth, and the farrier's observations of hoof angles, quality, thin soles or uneven wear.</li>
+<li>Conformation, such as long toes, and breed: PetMD says some breeds, such as Thoroughbreds, often have softer hooves and may do poorly barefoot.</li>
+</ul>
+<h2>When each may fit</h2>
+<p>PetMD says barefoot may work well for healthy horses with strong hooves, light to moderate work and mostly soft footing, though barefoot performance horses usually need more hands-on care such as rasping between trims or hoof boots. Shoes may be better with heavy work on hard ground, soft or delicate hooves, a tendency toward stone bruises or abscesses, or veterinarian-directed rehabilitation for laminitis or white line disease.</p>
+<h2>Cautions</h2>
+<ul>
+<li>Consult your farrier for trimming and hoof observations and your veterinarian for lameness, hoof disease or therapeutic shoeing, and have them coordinate any corrective plan.</li>
+<li>Poorly fitted shoes, or shoes left on too long without a reset, can cause pain. Barefoot horses still need regular trims.</li>
+<li>Call both for severe or fast-onset lameness, heat or a strong digital pulse in the hoof, lower-limb swelling, new cracks, crumbling wall or a foul odor.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>PetMD gives no protocol for moving between shod and barefoot. See <a href="/qa/hoof/how-often-to-trim-or-shoe-a-horse/">how often to trim or shoe</a>.</p>''',
+  src=['petmdshoes'], rel=['how-often-to-trim-or-shoe-a-horse','improving-hoof-health-and-strength']),
+
+ dict(slug='thrush-in-horse-hooves', ids=['VET-QA-0577'], urgent=False,
+  q='What should I ask my farrier and vet about persistent thrush?',
+  title='Thrush in Horse Hooves: Farrier and Vet Questions',
+  meta='British Horse Society: thrush is a hoof infection with black, foul-smelling frog discharge. Call your vet if it does not improve, is lame or bleeds.',
+  short='The British Horse Society says thrush shows as a foul smell and black, oily discharge in the frog grooves. Treatment is a clean, dry area, daily cleaning, and a farrier trimming away diseased frog. Call your veterinarian if it does not improve, the horse is lame, the frog bleeds or the lower leg swells.',
+  body='''<h2>Causes and signs (BHS)</h2>
+<ul>
+<li>Bacteria grow when the hoof lacks oxygen: wet, muddy or dirty conditions, infrequent hoof picking, deep narrow frog clefts or contracted heels, and an unbalanced frog.</li>
+<li>Signs: a strong foul smell when picking out the hoof, black or tar-like discharge, a soft spongy frog or dead tissue, flinching when the frog is pressed, and in severe cases swelling and lameness.</li>
+</ul>
+<h2>Treatment steps listed</h2>
+<ul>
+<li>Move the horse to a clean, dry area with absorbent bedding.</li>
+<li>Clean the hoof once or twice daily with a stiff brush and a correctly diluted antibacterial solution, and avoid highly acidic solutions that can damage healthy tissue.</li>
+<li>Have the farrier trim loose or diseased frog tissue. Shoeing may help with heel instability or imbalance.</li>
+<li>For deep crevices the vet may suggest medicated gauze packing, and in severe cases a tetanus injection. Expect roughly two to three weeks, longer for serious cases.</li>
+</ul>
+<h2>Questions to bring to your farrier and vet</h2>
+<p>If thrush keeps coming back, the BHS causes point to what to ask about: whether heel contraction or deep clefts are trapping debris, whether the frog and hoof are balanced, whether shoeing would help, and how wet or soiled the horse's standing area is.</p>
+<h2>When to call your veterinarian</h2>
+<p>Call if thrush does not improve with treatment, the horse is lame, the frog tissue bleeds, or swelling appears in the lower limb.</p>
+<h2>What the source does not cover</h2>
+<p>It does not name a specific product. See <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a>.</p>''',
+  src=['bhsthrush'], rel=['signs-of-hoof-problems-and-when-to-call','best-practices-for-horse-hoof-care']),
+
+ dict(slug='white-line-disease-in-horses', ids=['VET-QA-0578'], urgent=False,
+  q='What is white line disease and what does a coordinated care plan involve?',
+  title='White Line Disease in Horses: Signs and Care',
+  meta='British Horse Society: white line disease (seedy toe) is a hoof wall separation infection. Call your farrier or vet promptly if you suspect it.',
+  short='The British Horse Society says white line disease, or seedy toe, is a hoof disease in which the inner layers of the hoof wall separate and let bacteria and fungi in. Signs include a crumbly white line and a hollow sound when the wall is tapped. Call your farrier or veterinarian promptly if you suspect it.',
+  body='''<h2>What it is and what causes it (BHS)</h2>
+<p>The inner layers of the hoof wall separate, leaving space for bacteria and fungi, which can weaken the hoof and cause lameness. The exact cause is not fully understood. Contributors named include mechanical stress from long toes, dropped heels or poor balance, very wet conditions, extreme dryness, and nutrition problems such as low biotin, zinc or copper, or excess iron.</p>
+<h2>Signs</h2>
+<ul>
+<li>A widening white line that looks crumbly, powdery or waxy, and a hollow sound when the wall is tapped.</li>
+<li>Grey or white crumbly material in cavities, usually at the toe.</li>
+<li>Later: a flared or dished wall or recurring abscesses. Most horses stay sound early, and lameness can develop as damage progresses.</li>
+</ul>
+<h2>Care plan elements listed</h2>
+<ul>
+<li>Removing the damaged section of hoof wall to expose the infection to air.</li>
+<li>Daily topical agents such as iodine, chlorine dioxide or antifungal gels until healthy tissue returns.</li>
+<li>Special shoes, such as heart-bar or bar shoes, to redistribute weight and stabilize the hoof.</li>
+<li>Clean, dry bedding and avoiding wet or muddy turnout. Recovery can be slow, especially if the coronary band is affected.</li>
+</ul>
+<h2>Prevention</h2>
+<p>Keep a regular farrier schedule, pick out hooves daily, feed a balanced diet and provide a dry standing area.</p>
+<h2>What the source does not cover</h2>
+<p>The page names both farrier and veterinarian as first contacts but does not divide their roles or say who diagnoses it. Ask both to coordinate. See <a href="/qa/hoof/hoof-abscess-causes-and-prevention/">hoof abscess causes</a> and <a href="/qa/hoof/hoof-imbalance-signs-and-effects/">hoof imbalance</a>.</p>''',
+  src=['bhswld'], rel=['hoof-abscess-causes-and-prevention','hoof-imbalance-signs-and-effects']),
+
+ dict(slug='hoof-wall-cracks-when-to-call', ids=['VET-QA-0580'], urgent=False,
+  q='When does a hoof-wall crack need veterinary attention as well as farrier care?',
+  title='Hoof Wall Cracks: When to Call the Vet',
+  meta='British Horse Society: call your vet or farrier straight away if a hoof crack reaches the coronary band, widens under weight or causes lameness.',
+  short='The British Horse Society says to call straight away if a crack reaches the coronary band or causes lameness. A crack that widens under weight is unstable, and heat, swelling near the coronary band, or pus or blood suggest infection. Shallow cracks are often cosmetic.',
+  body='''<h2>Types (BHS)</h2>
+<ul>
+<li>Vertical cracks are the most common. Grass cracks start at the bottom and are often linked to long hooves.</li>
+<li>Sand or quarter cracks start at the top and may be linked to poor balance or trauma.</li>
+<li>Horizontal cracks are less common and are often linked to abscesses or nutritional issues.</li>
+</ul>
+<h2>Signs of instability or seriousness</h2>
+<ul>
+<li>The crack widens when the horse puts weight on the hoof.</li>
+<li>Lameness, usually only with deep or infected cracks.</li>
+<li>Heat in the hoof, swelling near the coronary band, or pus or blood.</li>
+</ul>
+<h2>Who to call</h2>
+<p>The BHS says to call your vet or farrier straight away if a crack reaches the coronary band or causes lameness, and that it is better to be cautious when in doubt. It does not say which to call in each case, but infected cracks need cleaning and antimicrobials, which involves a veterinarian. The University of Minnesota says sand cracks may cause lameness and that treatment can include removing the cause, floating the wall or patching.</p>
+<h2>Causes and prevention</h2>
+<p>Causes include poor trimming or shoeing balance, trauma to the coronary band, poor hoof quality, infrequent farrier visits and conformation issues. Keep a regular farrier schedule, feed a balanced diet, avoid extreme wet-to-dry changes and pick out hooves daily.</p>
+<h2>What the source does not cover</h2>
+<p>Neither source gives a repair method you can do yourself. See <a href="/qa/hoof/hoof-imbalance-signs-and-effects/">hoof imbalance signs</a> and <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs of hoof problems</a>.</p>''',
+  src=['bhscracks','umnhoof'], rel=['hoof-imbalance-signs-and-effects','signs-of-hoof-problems-and-when-to-call']),
+])

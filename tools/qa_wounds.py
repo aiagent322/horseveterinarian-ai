@@ -163,3 +163,182 @@ PAGES = [
 <p>The sources reviewed give no recovery timeline, recheck schedule or full list of recovery signs; EquiMed does not describe improvement signs at all. Keep your vet informed and follow their monitoring instructions; call right away if gums turn pale again, the horse becomes depressed, cold or sweaty, or breathing or pulse worsen. See <a href="/qa/wounds/shock-causes-signs-and-first-aid/">causes, signs and first aid</a>.</p>''',
   src=['equimedshock','hcshock'], rel=['shock-causes-signs-and-first-aid','when-to-call-the-vet-for-a-horse-wound','signs-of-wound-infection']),
 ]
+
+
+S.update({
+ 'equussnake': ('EQUUS — Snake bite article (equusmagazine.com, "snake_bite_081710")', 'https://equusmagazine.com/injuries-and-first-aid/snake_bite_081710'),
+})
+
+PAGES.extend([
+ dict(slug='what-to-do-if-a-snake-bites-your-horse', ids=['VET-QA-0573'], urgent=True,
+  q='What should I do after a suspected rattlesnake bite to my horse?',
+  title='What to Do If a Snake Bites Your Horse',
+  meta='EQUUS says to call your veterinarian right away after a snake bite, and not to trap the snake, suck out venom or apply a tourniquet.',
+  short='Call your veterinarian right away. EQUUS says not to try to trap the snake, not to suck out the venom, and not to apply a tourniquet. You do not need to identify the species before treatment starts.',
+  body='''<h2>Do (EQUUS)</h2>
+<ul>
+<li>Call your veterinarian right away for guidance.</li>
+<li>Keep dogs and cats away from the snake, since a bite could be fatal to them.</li>
+<li>If the snake is trapped in a structure, call a professional to remove it.</li>
+<li>Identifying the snake's species is not needed before treatment starts.</li>
+</ul>
+<h2>Do not (EQUUS)</h2>
+<ul>
+<li>Do not try to trap the snake. EQUUS calls this a dangerous waste of time.</li>
+<li>Do not try to suck out the venom. It does not help the horse, and venom entering a cut in your mouth could harm you.</li>
+<li>Do not apply a tourniquet. It can cause other problems and does not effectively stop toxins from spreading.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The article is about snake bites in general and does not single out rattlesnakes. It does not discuss breathing or bites to the face, or antivenom and other treatment. Your veterinarian decides treatment. See the <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">wound guide</a> and <a href="/qa/wounds/shock-causes-signs-and-first-aid/">shock first aid</a>.</p>''',
+  src=['equussnake'], rel=['when-to-call-the-vet-for-a-horse-wound','shock-causes-signs-and-first-aid']),
+])
+
+
+S.update({
+ 'aaepprep': ('AAEP — Be Prepared for an Equine Health Emergency (old.aaep.org)', 'https://old.aaep.org/sites/default/files/Documents/Be_Prepared_for_an_Equine_Health_Emergency.pdf'),
+})
+
+PAGES.extend([
+ dict(slug='what-to-put-in-a-horse-first-aid-kit', ids=['VET-QA-0497'], urgent=False,
+  q='What should be included in a horse first-aid kit?',
+  title='What to Put in a Horse First-Aid Kit',
+  meta='AAEP list for a horse first-aid kit: cotton roll, gauze, scissors, thermometer, saline, stethoscope and more, plus vet contact numbers to have ready.',
+  short='The AAEP lists cotton roll, cling wrap, assorted gauze pads, sharp scissors, a cup or container, a rectal thermometer with string and clip, surgical scrub and antiseptic solution, latex gloves, saline solution, a stethoscope and clippers. Keep the kit clean, dry and easy to reach.',
+  body='''<h2>Kit items listed by the AAEP</h2>
+<ul>
+<li>Cotton roll, cling wrap and gauze pads in assorted sizes</li>
+<li>Sharp scissors and clippers</li>
+<li>A cup or container</li>
+<li>A rectal thermometer with string and clip</li>
+<li>Surgical scrub and antiseptic solution</li>
+<li>Latex gloves and saline solution</li>
+<li>A stethoscope</li>
+</ul>
+<h2>Where to keep it and what else to prepare</h2>
+<ul>
+<li>Keep the kit in a clean, dry, easy-to-reach spot, and make sure others at the barn know where it is.</li>
+<li>Keep a kit in your trailer or towing vehicle, plus a smaller version for trail rides.</li>
+<li>Save your veterinarian's number in your phone, including after-hours contact information, and get a back-up or referring veterinarian's number.</li>
+<li>Learn the most direct route to an equine surgery center, and keep contacts for nearby friends and neighbors who can help.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The AAEP list names no medications or doses; ask your veterinarian what to add. See <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">when to call the vet for a wound</a> and <a href="/qa/infectious/how-to-take-a-horses-temperature/">how to take a temperature</a>.</p>''',
+  src=['aaepprep'], rel=['when-to-call-the-vet-for-a-horse-wound','shock-causes-signs-and-first-aid']),
+])
+
+
+S.update({
+ 'ufevac': ('University of Florida IFAS Extension — Disaster preparedness for horses (VM252)', 'https://ask.ifas.ufl.edu/publication/VM252'),
+})
+
+PAGES.extend([
+ dict(slug='preparing-to-evacuate-horses-for-fire-or-flood', ids=['VET-QA-0553','VET-QA-0554'], urgent=False,
+  q='How should I prepare my horses for evacuation during a fire or flood?',
+  title='Preparing to Evacuate Horses for Fire or Flood',
+  meta='University of Florida IFAS: plan to evacuate for fire or flood. Prepare identification, records, a trailer, water and feed, and backup destinations ahead.',
+  short='The University of Florida IFAS says fire and flood call for an evacuation plan, not sheltering in place. Prepare permanent and temporary identification, copies of Coggins and vaccination records, a ready trailer with horses trained to load, 3 to 7 days of feed, water and medications, and one or two backup destinations.',
+  body='''<h2>Identification</h2>
+<ul>
+<li>Use permanent methods such as microchips, brands or lip tattoos, and keep microchip contact details current.</li>
+<li>Add temporary markings such as ID tags braided into the mane or tail, reflective collars or leg bands, or owner details written on the coat with livestock chalk. Attach anything to the head or neck with a breakaway halter, collar or Velcro closure.</li>
+</ul>
+<h2>Documents to have ready</h2>
+<ul>
+<li>Vaccination records, including Coggins and rabies, permanent ID and registration records, key medication prescriptions and health history, and a current health certificate.</li>
+<li>Identification photos, including some showing you with your horses.</li>
+<li>Paper copies in waterproof sleeves or laminated, plus digital backups.</li>
+</ul>
+<h2>Trailer and transport</h2>
+<ul>
+<li>Inspect the truck and trailer fully, including tires, wiring, floors and bearings, and keep the tow vehicle fueled.</li>
+<li>Train horses to load and unload before an emergency.</li>
+<li>Expect to stop at agricultural inspection stations and keep documents organized and easy to read.</li>
+</ul>
+<h2>Water, feed and supplies</h2>
+<ul>
+<li>Prepare a 3- to 7-day supply of feed, water and medications for each horse, and plan for 10 to 12 gallons of clean water per horse per day.</li>
+<li>Pack buckets, bedding, hay nets, halters and lead ropes, a first-aid kit with a thermometer, stethoscope, duct tape and wound and wrap materials, a flashlight, rain gear and basic tools.</li>
+</ul>
+<h2>Destination and afterward</h2>
+<ul>
+<li>Plan one or two backup destinations and contact shelters ahead to confirm policies and capacity. Arrange lodging for yourself, since many equine shelters do not house people.</li>
+<li>Assume feed, water and supplies will not be provided. Keep horses in individual stalls or with their home herd, and avoid sharing water, feed or equipment.</li>
+<li>Check each horse's temperature twice daily while sheltering and keep monitoring for 14 days after returning home.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The publication is not a veterinary emergency guide and does not say which records a vet needs for an emergency visit. See <a href="/qa/wounds/what-to-put-in-a-horse-first-aid-kit/">what to put in a first-aid kit</a>.</p>''',
+  src=['ufevac'], rel=['what-to-put-in-a-horse-first-aid-kit']),
+])
+
+
+S.update({
+ 'horseherd': ('The Horse — Introducing a New Horse to the Herd (experts P. Hitzler, K. Fenner, L. Torres Borda; May 11, 2025)', 'https://thehorse.com/147074/introducing-a-new-horse-to-the-herd/'),
+ 'msucastr': ('Michigan State University Veterinary Medical Center — Castration: After Surgery', 'https://cvm.msu.edu/hospital/services/equine-services/for-owners/castration/after-surgery'),
+ 'aaepbandage': ('AAEP / 3M Animal Care — Applying Pressure Bandages', 'https://aaep.org/issue/applying-pressure-bandages'),
+ 'extbandage': ('eXtension Horses — Proper Bandaging Technique and Types of Bandages (C. Wood, University of Kentucky; Jan 22, 2020)', 'https://horses.extension.org/proper-bandaging-technique-and-types-of-bandages-in-horse/'),
+})
+
+PAGES.extend([
+
+ dict(slug='introducing-a-new-horse-to-turnout-companions', ids=['VET-QA-0547'], urgent=False,
+  q='How can I introduce a new horse to turnout companions safely?',
+  title='Introducing a New Horse to the Herd Safely',
+  meta='The Horse, citing three experts: separate the horses by a safe fence first, add one calm companion at a time, supervise, and check daily for injuries.',
+  short='The Horse (May 2025) cites three experts who advise quarantining the newcomer, then letting horses meet across a safe, spaced fence, adding one calm companion at a time, keeping horses barefoot, giving escape routes, supervising closely at first and checking daily for cuts and weight changes.',
+  body='''<h2>Steps from the experts (The Horse, May 11, 2025)</h2>
+<ul>
+<li><strong>Quarantine first</strong> for about 15 days to screen for disease.</li>
+<li><strong>Meet across a fence:</strong> keep horses on opposite sides with space or spacer devices so they can touch noses but not legs, with a temporary electric line about a meter inside the main fence. Use tall fences without sharp edges or barbed wire.</li>
+<li><strong>Add companions gradually:</strong> start with the most congenial horse, not the lowest-ranked, and bring the herd to the newcomer rather than the reverse.</li>
+<li><strong>Safety:</strong> keep horses barefoot during integration, and provide escape routes such as rounded corners and shelters with at least two exits.</li>
+<li><strong>Resources:</strong> place feed and water across the fence first, then reintroduce them spaced apart.</li>
+<li><strong>Supervise</strong> closely for the first 30 minutes and check again within a few hours.</li>
+</ul>
+<h2>Afterward</h2>
+<p>Check daily for cuts, scrapes, hair loss and weight changes. If aggression or injury persists, separate the aggressor and target into adjacent paddocks. Unfriendly behavior often fades within weeks, and stable integration may take about two months.</p>
+<h2>What the source does not cover</h2>
+<p>It does not give veterinary wound care. See <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">when to call the vet for a wound</a>.</p>''',
+  src=['horseherd'], rel=['when-to-call-the-vet-for-a-horse-wound','wound-care-and-infection-prevention']),
+
+ dict(slug='caring-for-a-horse-after-gelding', ids=['VET-QA-0598'], urgent=False,
+  q='What should I monitor after my horse is gelded?',
+  title='Caring for a Horse After Gelding Surgery',
+  meta='Michigan State: limit activity for up to 24 hours, trot 15 to 20 minutes twice daily from the next day, and call your vet for poor healing or excess swelling.',
+  short='Michigan State University says to hold a newly gelded horse in a stall or small paddock for up to 24 hours, then begin 15 to 20 minutes of trotting twice a day to limit swelling. Keep him from mares for 14 to 30 days, and call your veterinarian right away for poor healing, excessive swelling or abnormal behavior.',
+  body='''<h2>Aftercare (Michigan State University Veterinary Medical Center)</h2>
+<ul>
+<li><strong>First day:</strong> hold the horse in a stall or small paddock for up to 24 hours to allow clotting.</li>
+<li><strong>Exercise:</strong> starting the day after surgery, trot 15 to 20 minutes twice a day, which limits swelling and helps fluid drain. Continue for two weeks or until the site has healed.</li>
+<li><strong>Medication:</strong> your veterinarian may prescribe antibiotics and anti-inflammatories.</li>
+<li><strong>Mares:</strong> keep him apart for 14 to 30 days because viable semen remains in the reproductive tract.</li>
+</ul>
+<h2>Call your veterinarian immediately if</h2>
+<p>the site does not heal, there is excessive swelling, or the horse is not acting normally.</p>
+<h2>What the source does not cover</h2>
+<p>The page gives no figure for acceptable bleeding and does not cover fly control. Ask your veterinarian what to expect for your horse. See <a href="/qa/wounds/signs-of-wound-infection/">signs of wound infection</a>.</p>''',
+  src=['msucastr'], rel=['signs-of-wound-infection','when-to-call-the-vet-for-a-horse-wound']),
+
+ dict(slug='checking-a-leg-bandage-for-tightness-and-problems', ids=['VET-QA-0601'], urgent=False,
+  q='What should I ask my vet about fitting and checking a leg bandage?',
+  title='Fitting and Checking a Horse Leg Bandage',
+  meta='AAEP and University of Kentucky guidance: use flat padding, even tension and 50% overlap, and watch for swelling above the wrap. Ask your vet before wrapping.',
+  short='AAEP guidance says to use soft padding, apply even tension without lumps, and watch for swelling above the bandage or increasing lameness, which can signal restricted circulation. The University of Kentucky says a wrap that slips or is too tight can damage the tendon, and it is often better to leave a leg bare than wrap it incorrectly.',
+  body='''<h2>Fitting (AAEP / 3M; University of Kentucky)</h2>
+<ul>
+<li>Start with clean, dry legs and bandages, and follow your veterinarian's instructions for any wound dressing.</li>
+<li>Use soft, absorbent padding that lies flat and wrinkle-free. The AAEP pressure-bandage page says at least two inches for control of bleeding and swelling, and the Kentucky article cites at least one inch for routine wraps.</li>
+<li>Apply even tension with no lumps or ridges, overlapping each layer by 50%. Never start or end a wrap over a joint.</li>
+<li>A common error is a bandage that is too loose. A properly applied wrap sounds like a ripe melon when flicked.</li>
+</ul>
+<h2>Checking</h2>
+<ul>
+<li>Watch for swelling above the bandage or increasing lameness.</li>
+<li>If it seems too tight, cut the outer layers, leave the padding and rewrap more loosely. If blood soaks through, add a second bandage over the first.</li>
+<li>A slipped or too-tight wrap can create "bandage bow," a pressure point behind the tendon that can damage it.</li>
+</ul>
+<h2>Call your veterinarian</h2>
+<p>immediately for any leg injury serious enough to need a pressure bandage, bleeding that does not stop in 15 to 20 minutes, wounds into a joint or tendon, a horse that will not walk, or a fever.</p>
+<h2>What the sources do not cover</h2>
+<p>The Kentucky article does not say how often to check or change a wrap, and the AAEP page lists no author or date. See <a href="/qa/wounds/what-to-put-in-a-horse-first-aid-kit/">first aid kit contents</a>.</p>''',
+  src=['aaepbandage','extbandage'], rel=['what-to-put-in-a-horse-first-aid-kit','when-to-call-the-vet-for-a-horse-wound','wound-care-and-infection-prevention']),
+])

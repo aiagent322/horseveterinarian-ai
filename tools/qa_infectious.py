@@ -325,3 +325,194 @@ PAGES = [
 <p>Fevered horses may stop drinking (Kentucky), and prolonged fever can lead to dehydration (EQUUS). The Kentucky page does not cover the skin pinch test. Call your veterinarian for a horse that is not drinking, has diarrhea, or has other signs of illness; see <a href="/qa/infectious/fever-treatment-and-when-to-call-the-vet/">when to call the vet</a> and <a href="/qa/gi/how-to-increase-a-horses-water-intake/">water intake</a>.</p>''',
   src=['ukyhealth','equusfever'], rel=['fever-treatment-and-when-to-call-the-vet','how-to-take-a-horses-temperature','fever-causes-and-signs']),
 ]
+
+
+S.update({
+ 'ucdtetanus': ('UC Davis Center for Equine Health — Tetanus (health topics page)', 'https://ceh.vetmed.ucdavis.edu/health-topics/tetanus'),
+ 'aaeprabies': ('AAEP — Rabies Vaccination Guidelines', 'https://aaep.org/resource/rabies-vaccination-guidelines/'),
+})
+
+PAGES.extend([
+ dict(slug='signs-of-tetanus-in-horses', ids=['VET-QA-0589'], urgent=True,
+  q='What are the warning signs of tetanus in a horse?',
+  title='Signs of Tetanus in Horses',
+  meta='UC Davis lists tetanus signs in horses: stiffness, lockjaw, spasms, a sawhorse stance and sensitivity to touch or sound. Call your veterinarian right away.',
+  short='UC Davis lists stiffness, lameness or colic (usually after a wound in the prior month), abnormal gait, trembling, muscle spasms, lockjaw, heavy sweating and saliva, a sawhorse stance, and sensitivity to touch, sound and light. Call your veterinarian right away.',
+  body='''<h2>Signs listed by UC Davis</h2>
+<ul>
+<li>Stiffness, lameness or colic, usually with a wound in the prior month.</li>
+<li>Abnormal gait, trembling and muscle spasms.</li>
+<li>Lockjaw: the horse cannot open the mouth.</li>
+<li>Profuse sweating and saliva buildup, with possible feed aspiration.</li>
+<li>Sensitivity to touch, worse with loud sounds or bright light.</li>
+<li>A "sawhorse" stance from leg stiffness.</li>
+<li>Difficulty rising, urinating or defecating, and respiratory failure in severe cases.</li>
+</ul>
+<h2>Risk factors</h2>
+<p>UC Davis says spores enter open wounds, especially puncture wounds, and that wound size does not determine risk because superficial wounds have also been linked to cases. It adds that spores are present in soil and the horse's intestinal tract, and that risk rises when a wound occurs more than six months after the last vaccine.</p>
+<h2>Veterinary care and vaccination</h2>
+<p>UC Davis describes diagnosis from clinical signs and wound history, and treatment with penicillin, tetanus antitoxin and other medications plus a dark, quiet stall with deep bedding and, for severe cases, slinging. This is veterinary care, so call your veterinarian right away if you see these signs. UC Davis says tetanus toxoid is an AAEP core vaccine for all horses, with annual boosters, and that a horse wounded more than six months after vaccination should be revaccinated immediately.</p>
+<h2>What the source does not cover</h2>
+<p>The page does not say whether tetanus is contagious; it describes infection through wound contamination. It does not give first-aid steps for owners. See the <a href="/emergency/wound-care/">wound care guide</a> and <a href="/qa/infectious/fever-causes-and-signs/">fever causes and signs</a>.</p>''',
+  src=['ucdtetanus'], rel=['fever-causes-and-signs']),
+
+ dict(slug='rabies-exposure-in-horses', ids=['VET-QA-0588'], urgent=True,
+  q='What should I do if a horse may have been exposed to rabies?',
+  title='What to Do If a Horse May Be Exposed to Rabies',
+  meta='The AAEP says a vaccinated horse exposed to rabies gets an immediate booster, and state health authorities set monitoring. Call your veterinarian right away.',
+  short='Call your veterinarian right away. The AAEP says a vaccinated horse gets an immediate booster from a licensed veterinarian and is observed for the period state health authorities direct. For an unvaccinated horse, contact state health authorities immediately.',
+  body='''<h2>AAEP guidance after exposure</h2>
+<ul>
+<li><strong>Vaccinated horse:</strong> a licensed veterinarian gives an immediate booster, then the horse is observed for the number of days state health authorities direct. The horse must have proof of a USDA-approved rabies vaccine.</li>
+<li><strong>Unvaccinated horse:</strong> contact state health authorities right away. The AAEP says their options may include isolation for up to six months with immediate post-exposure vaccination, or immediate euthanasia.</li>
+<li><strong>Who decides:</strong> state public health officials determine the observation period for vaccinated horses and the monitoring or disposition for unvaccinated horses.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The AAEP guidelines do not address human safety around a possibly exposed horse, and they do not list signs of rabies. Call your veterinarian and local public health authorities, and keep your vaccination records ready.</p>
+<p>See <a href="/qa/infectious/signs-of-west-nile-virus/">signs of West Nile virus</a> for another disease that can affect the nervous system.</p>''',
+  src=['aaeprabies'], rel=['signs-of-west-nile-virus']),
+])
+
+
+S.update({
+ 'psucoggins': ('Penn State Extension — What Is a Coggins Test? (B. Kirkland; updated Aug 2, 2022)', 'https://extension.psu.edu/what-is-a-coggins-test'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-is-a-coggins-test', ids=['VET-QA-0549'], urgent=False,
+  q='What is a Coggins test and when might it be requested?',
+  title='What Is a Coggins Test and When Is It Required?',
+  meta='A Coggins test is a blood test for equine infectious anemia antibodies. Penn State Extension: results expire after a year and are needed to cross state lines.',
+  short='Penn State Extension says a Coggins test is a blood test for antibodies to equine infectious anemia (EIA). A veterinarian draws the blood and an accredited lab runs it. Results expire one year after testing, and the test is required for interstate travel and by many shows, facilities and sales.',
+  body='''<h2>What it is (Penn State Extension, updated August 2, 2022)</h2>
+<ul>
+<li>A blood test that checks for antibodies to equine infectious anemia, a viral disease with no current treatment.</li>
+<li>A licensed veterinarian draws the blood and sends it to an accredited lab. The lab reports to the veterinarian, who shares the result with the owner.</li>
+<li>Results ("Coggins papers") come as a paper or electronic certificate. Keep them with the horse's health records.</li>
+</ul>
+<h2>When it is requested</h2>
+<ul>
+<li>Required for interstate travel. The article says all states required it for horses crossing state lines as of 2022.</li>
+<li>Many horse shows and equine facilities require it, as do sales and purchases.</li>
+<li>Results expire one year from the testing date. Pennsylvania exempts foals under six months whose dam tested negative, and other states set their own rules.</li>
+</ul>
+<h2>What a negative result means</h2>
+<p>It shows the antibody was absent at the time of testing only. The article still recommends biosecurity, such as fly control, sterile needles, and quarantining new horses for at least 14 days.</p>
+<h2>If a test is positive</h2>
+<p>The article says positive horses are lifelong carriers and must be permanently quarantined at least 200 yards from other horses, or euthanized. It does not say who reports positives to authorities, so ask your veterinarian about your state's rules.</p>
+<h2>What the source does not cover</h2>
+<p>It does not describe other test methods or give costs. See <a href="/qa/vaccination/health-papers-for-horse-travel-cvi-and-coggins/">health papers for horse travel</a>.</p>''',
+  src=['psucoggins'], rel=['fever-causes-and-signs','ehv-1-prevention-and-isolation']),
+])
+
+
+S.update({
+ 'ufpigeon': ('University of Florida IFAS — Pigeon Fever in Horses, VM185 (S. DeNotta, A. House; Feb 14, 2023)', 'https://ask.ifas.ufl.edu/publication/VM185'),
+ 'aaepphf': ('AAEP — Potomac Horse Fever (Oct 1, 2025)', 'https://aaep.org/resource/potomac-horse-fever/'),
+ 'aaepphfvacc': ('AAEP — Potomac Horse Fever Vaccination Guidelines', 'https://aaep.org/resource/potomac-horse-fever-vaccination-guidelines/'),
+ 'cehsalm': ('UC Davis Center for Equine Health — Salmonellosis', 'https://ceh.vetmed.ucdavis.edu/node/3166'),
+ 'msdsalm': ('MSD Veterinary Manual — Controlling Salmonellosis', 'https://www.msdvetmanual.com/multimedia/table/controlling-salmonellosis'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-is-pigeon-fever-in-horses', ids=['VET-QA-0585'], urgent=False,
+  q='What is pigeon fever, and can an abscess\'s appearance alone identify it?',
+  title='What Is Pigeon Fever in Horses?',
+  meta='University of Florida IFAS: pigeon fever is a bacterial infection causing chest or belly abscesses. Culture confirms it, so have a vet check any new swelling.',
+  short='The University of Florida says pigeon fever is a bacterial infection (Corynebacterium pseudotuberculosis) that most often causes large painful abscesses in the chest or belly. Definitive diagnosis requires culturing the bacteria from an abscess or draining wound, so appearance alone is not enough. Have a veterinarian assess any new swelling.',
+  body='''<h2>What it is (University of Florida IFAS, February 2023)</h2>
+<ul>
+<li>An infection with a soil bacterium that enters through skin wounds, and flies and other insects may also spread it. Birds are not involved.</li>
+<li>Early signs: poor appetite, fever, lethargy, swelling along the chest or belly, and lameness.</li>
+<li>Three forms: external abscesses (the most common, about 90%, usually in the pectoral muscles), internal abscesses (about 8%, with a generally poor prognosis and months of treatment) and ulcerative lymphangitis (least common, with severe limb swelling and lameness).</li>
+</ul>
+<h2>Why a vet should confirm it</h2>
+<p>Definitive diagnosis requires culturing the bacteria from an abscess or draining wound. A blood test helps confirm internal abscesses, and ultrasound can locate abscesses. Veterinary treatment commonly includes antibiotics and lancing and flushing external abscesses, and your veterinarian decides what fits.</p>
+<h2>What to do to limit spread</h2>
+<ul>
+<li>Pus is highly infectious. Collect as much as possible in a waste bag and dispose of it carefully, and collect and dispose of bedding from infected horses.</li>
+<li>Isolate affected horses, ideally on concrete or rubber flooring that can be disinfected, and use fly control.</li>
+<li>Wear gloves. The page says no horse-to-human infections are reported, but human infections have occurred from the sheep strain through wounds exposed to infected material.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It focuses on Florida and gives no dosing. See <a href="/qa/skin/when-to-call-the-vet-for-skin-problems/">when to call the vet for skin problems</a> and <a href="/qa/infectious/fever-causes-and-signs/">fever causes and signs</a>.</p>''',
+  src=['ufpigeon'], rel=['fever-causes-and-signs','fever-treatment-and-when-to-call-the-vet']),
+
+ dict(slug='potomac-horse-fever-signs-and-regional-risk', ids=['VET-QA-0586'], urgent=True,
+  q='What is Potomac horse fever and how should I discuss regional risk with my vet?',
+  title='Potomac Horse Fever: Signs and Regional Risk',
+  meta='AAEP: Potomac horse fever causes fever, diarrhea, colic and laminitis, mostly summer and fall in endemic areas. Ask your vet about local risk and vaccination.',
+  short='The AAEP says Potomac horse fever is a non-contagious infectious disease of horses in endemic areas, usually in summer and fall, with signs that can include high fever, diarrhea, colic and laminitis. A fever may begin 7 to 14 days before colitis. Ask your veterinarian about local risk and whether vaccination makes sense.',
+  body='''<h2>What it is and the signs (AAEP, October 2025)</h2>
+<ul>
+<li>A non-contagious infectious disease caused by Neorickettsia bacteria, affecting horses of all ages and breeds in endemic areas, usually in summer and fall, though cases can occur in any season.</li>
+<li>Highly variable signs: fever up to 107°F that may start 7 to 14 days before colitis, toxic mucous membranes, diarrhea (absent to severe), poor appetite, lethargy, laminitis with or without diarrhea, mild to moderate colic, and swelling of the limbs and belly.</li>
+<li>Pregnant mares can abort from transplacental infection.</li>
+</ul>
+<h2>Talking about regional risk with your vet</h2>
+<ul>
+<li>The AAEP vaccination page says the vaccine is labeled as an aid in prevention and is not labeled to prevent abortion, and reports mortality of 5% to 30%.</li>
+<li>Ask your veterinarian whether Potomac horse fever occurs near you, whether your horse's turnout or travel increases exposure, and whether and when to vaccinate.</li>
+</ul>
+<h2>When to call</h2>
+<p>Call your veterinarian promptly for a horse with fever, diarrhea, colic or signs of laminitis. See <a href="/qa/infectious/how-to-take-a-horses-temperature/">how to take a temperature</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>The AAEP page does not describe transmission, diagnosis or prevention, so we do not state them here. See <a href="/qa/infectious/fever-causes-and-signs/">fever causes and signs</a>.</p>''',
+  src=['aaepphf','aaepphfvacc'], rel=['fever-causes-and-signs','fever-treatment-and-when-to-call-the-vet','how-to-take-a-horses-temperature']),
+
+ dict(slug='what-to-do-while-a-horse-is-tested-for-salmonella', ids=['VET-QA-0587'], urgent=True,
+  q='What should a barn do while a horse is being assessed for possible salmonellosis?',
+  title='Possible Salmonella in a Horse: Barn Steps While Testing',
+  meta='UC Davis and MSD: isolate a horse with diarrhea, have the vet test it, and disinfect shared equipment. Salmonella can also affect people. Call your vet now.',
+  short='UC Davis Center for Equine Health advises isolating affected horses and following biosecurity protocols, and the MSD Veterinary Manual advises isolating an ill horse and having your veterinarian examine and test it. UC Davis lists disinfecting shoes and equipment and says the bacteria can cause diarrhea in people as well as horses.',
+  body='''<h2>What to do now</h2>
+<ul>
+<li>Call your veterinarian and isolate the horse while the cause is investigated (UC Davis; MSD Veterinary Manual).</li>
+<li>Disinfect shoes and equipment that were shared. UC Davis names accelerated hydrogen peroxide products and 2% Virkon-S as effective against Salmonella.</li>
+<li>Do not let horses eat off the ground at shows and events, and keep new horses on the premises for at least 3 weeks before they interact with residents.</li>
+</ul>
+<h2>Why it matters</h2>
+<ul>
+<li>Salmonella spreads through contaminated feed or water, direct contact with infected horses, and surfaces contaminated with manure. Mice, chickens, pigeons and wildlife can also be sources.</li>
+<li>Some horses shed the bacteria without signs, and stress can trigger illness in them.</li>
+<li>Adults may have diarrhea, fever, lethargy, poor appetite and colic. The disease can cause diarrhea in people as well as horses.</li>
+</ul>
+<h2>Testing</h2>
+<p>UC Davis says diagnosis is based on clinical signs, low white blood cell counts and fecal culture, with PCR identifying the bacteria more quickly. Multiple fecal samples may be needed because shedding is intermittent.</p>
+<h2>What the sources do not cover</h2>
+<p>The UC Davis page does not address dedicated equipment specifically or give specific human precautions. Ask your veterinarian for a barn plan. See <a href="/qa/infectious/signs-of-dehydration-in-horses/">signs of dehydration</a>.</p>''',
+  src=['cehsalm','msdsalm'], rel=['signs-of-dehydration-in-horses','fever-treatment-and-when-to-call-the-vet','preventing-and-containing-strangles']),
+])
+
+
+S.update({
+ 'csunewhorse': ('Colorado State University Animal Biosecurity — Selecting a Farm, Arrival, and Quarantine Procedures for Owners', 'https://animalbiosecurity.colostate.edu/horse-selecting-owner/'),
+})
+
+PAGES.extend([
+
+ dict(slug='preparing-for-a-new-horse-arrival-and-quarantine', ids=['VET-QA-0546'], urgent=False,
+  q='How should I prepare before bringing a new horse home?',
+  title='Bringing a New Horse Home: Arrival and Quarantine',
+  meta='Colorado State advises a vaccinated horse with a negative Coggins and a CVI, then a separate quarantine stall and temperature checks every 12 hours.',
+  short='Colorado State University advises that a horse be healthy, vaccinated, have a negative Coggins test and a certificate of veterinary inspection before travel, then go straight to a clean quarantine stall. Take its temperature soon after arrival and every 12 hours, and quarantine for 7 to 30 days depending on risk.',
+  body='''<h2>Before travel (Colorado State University)</h2>
+<ul>
+<li>The horse should be healthy, vaccinated, with a negative Coggins test and a certificate of veterinary inspection (CVI). A CVI only confirms health at the time of the exam.</li>
+<li>Vaccinate at least two to four weeks before the move.</li>
+</ul>
+<h2>On arrival</h2>
+<ul>
+<li>Take the horse directly to a quarantine area: a stall cleaned and disinfected first, 35 to 200 meters from other horses, with no possible direct contact.</li>
+<li>Take the temperature soon after arrival, then every 12 hours.</li>
+<li>Quarantine lasts 7 to 30 days depending on perceived risk.</li>
+<li>Wash hands before touching other horses after handling the newcomer, and use shared exercise areas when others are least likely to be there.</li>
+</ul>
+<h2>Moving to the general population</h2>
+<p>Use a thoroughly cleaned and disinfected stall, and keep disinfecting shared items the horse uses for several days.</p>
+<h2>What the source does not cover</h2>
+<p>The page lists no authors or date, and does not specifically address separate equipment. Call your veterinarian for fever, nasal discharge, cough or diarrhea. See <a href="/qa/infectious/how-to-take-a-horses-temperature/">how to take a temperature</a> and <a href="/qa/vaccination/health-papers-for-horse-travel-cvi-and-coggins/">health papers for travel</a>.</p>''',
+  src=['csunewhorse'], rel=['how-to-take-a-horses-temperature','fever-causes-and-signs','preventing-and-containing-strangles']),
+])

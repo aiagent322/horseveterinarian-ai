@@ -197,7 +197,7 @@ PAGES = [
 </ul>''',
   src=['equuscough','ufasra','umnpneu'], rel=['causes-of-cough-in-horses','respiratory-treatment-options','pneumonia-complications-and-prevention']),
 
- dict(slug='common-respiratory-conditions-in-horses', ids=['VET-QA-0417','VET-QA-0418'], urgent=False,
+ dict(slug='common-respiratory-conditions-in-horses', ids=['VET-QA-0417','VET-QA-0418', 'VET-QA-0530'], urgent=False,
   q='What are common respiratory conditions and issues in horses?',
   title='Common Respiratory Conditions in Horses',
   meta='Common respiratory problems include viral infections, strangles, pneumonia and equine asthma (heaves), plus upper airway problems that affect performance.',
@@ -312,3 +312,55 @@ PAGES = [
 <p><strong>Call your veterinarian promptly.</strong> The source reviewed does not say what to do after finding a strong pulse, when to call, or which tests a vet would use. Treat it as a reason for a veterinary exam rather than something to manage at home. See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a>, <a href="/qa/lameness/hoof-abscess-signs-and-treatment/">hoof abscess</a> and <a href="/qa/lameness/when-to-call-the-vet-for-hoof-problems/">when to call the vet for hoof problems</a>.</p>''',
   src=['equimedpulse'], rel=['how-to-check-a-digital-pulse','signs-of-serious-respiratory-problems']),
 ]
+
+
+S.update({
+ 'msdshipping': ('Merck Veterinary Manual (Owner Version) — Pleuropneumonia (Shipping Fever) in Horses (B. Rush, DVM; reviewed May 2019, updated Sept 2024)', 'https://www.msdvetmanual.com/horse-owners/lung-and-airway-disorders-of-horses/pleuropneumonia-shipping-fever-in-horses'),
+})
+
+PAGES.extend([
+ dict(slug='shipping-fever-signs-after-transport', ids=['VET-QA-0603'], urgent=True,
+  q='What signs after a long trailer trip should prompt a call about shipping fever?',
+  title='Shipping Fever: Signs After a Long Trailer Trip',
+  meta='The Merck Vet Manual lists shipping fever signs: fever, depression, poor appetite and chest pain with short strides. Delayed treatment can worsen outcomes.',
+  short='The Merck Veterinary Manual lists fever, depression, lethargy and poor appetite, plus signs of chest pain such as short strides, guarding, flinching when the chest is tapped and shallow breathing. Call your veterinarian promptly: it says treatment delayed more than 48 hours can lead to a poor outcome.',
+  body='''<h2>What shipping fever is</h2>
+<p>Shipping fever is the common name for pleuropneumonia. The Merck Veterinary Manual says it is more likely in horses weakened by a previous viral respiratory infection, and that long-distance transportation with head restraint, general anesthesia and strenuous exercise can impair lung defenses and let bacteria invade. Race and sport horses are at particular risk, and most affected horses are athletic and under 5 years old.</p>
+<h2>Signs listed</h2>
+<ul>
+<li>Fever, depression, lethargy and poor appetite.</li>
+<li>Chest-lining pain: short strides, guarding, flinching when the chest is tapped, and shallow breathing.</li>
+<li>An anxious expression, reluctance to move, cough or lie down, and a stiff or stilted gait.</li>
+<li>Grunting when the chest is pressed.</li>
+<li>Bad breath or foul-smelling nasal discharge, which suggests bacterial infection.</li>
+</ul>
+<h2>Why to call early</h2>
+<p>The manual says treatment delayed more than 48 hours can worsen the infection and lead to a poor outcome. Diagnosis involves an exam, bloodwork, chest ultrasound, fluid sampling and bacterial culture, and treatment uses antibiotics, anti-inflammatory drugs, pain relief and supportive care, sometimes for weeks to months.</p>
+<h2>What the source does not cover</h2>
+<p>The page gives no specific transport or prevention steps, no timeline for signs after a trip, and no home care. See <a href="/qa/respiratory/signs-of-pneumonia-in-horses/">signs of pneumonia</a> and <a href="/qa/respiratory/pneumonia-treatment-and-recovery/">pneumonia treatment and recovery</a>.</p>''',
+  src=['msdshipping'], rel=['signs-of-pneumonia-in-horses','pneumonia-treatment-and-recovery']),
+])
+
+
+S.update({
+ 'ucdsmoke': ('UC Davis Veterinary Medical Teaching Hospital — Smoke Inhalation Quick Reference Guide (G. Magdesian, J. Watson; no date shown)', 'https://www.vetmed.ucdavis.edu/sites/g/files/dgvnsk491/files/inline-files/smoke-inhalation-quick-reference-guide.pdf'),
+})
+
+PAGES.extend([
+ dict(slug='monitoring-a-horse-after-wildfire-smoke', ids=['VET-QA-0575'], urgent=False,
+  q='How should I monitor a horse after wildfire smoke exposure?',
+  title='Monitoring a Horse After Wildfire Smoke Exposure',
+  meta='UC Davis: normal resting breathing is 12 to 24 breaths a minute. Call a vet for over 30, nostril flaring, hard breathing, repeated coughing or nasal discharge.',
+  short='UC Davis says normal resting breathing is 12 to 24 breaths per minute. Have a veterinarian examine the horse if the resting rate stays above 30, the nostrils flare, breathing effort is obviously increased, coughing is repetitive or deep, or there is abnormal nasal discharge. Also watch for skin and tissue injury in the first few days.',
+  body='''<h2>What to watch (UC Davis)</h2>
+<p>Drs. Gary Magdesian and Joie Watson of the UC Davis Veterinary Medical Teaching Hospital say smoke exposure can cause respiratory injury ranging from mild irritation to severe airway or lung damage. Knowing what is normal helps you decide whether to call a veterinarian.</p>
+<ul>
+<li>Normal respiratory rate at rest: 12 to 24 breaths per minute.</li>
+<li>Have a veterinarian examine the horse if the resting rate is consistently above 30 breaths per minute.</li>
+<li>Also call for obvious nostril flaring, visibly increased effort in the abdomen and rib cage, repetitive or deep coughing, or abnormal nasal discharge.</li>
+<li>Watch for skin and tissue injury, especially in the first few days after exposure.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The guide gives no timeline for returning to work or advice on turnout, stall air or feeding, and its date is not shown. Ask your veterinarian before restarting exercise. See <a href="/qa/respiratory/normal-respiratory-rate-in-horses/">normal respiratory rate in horses</a> and <a href="/qa/respiratory/when-to-call-the-vet-for-nasal-discharge/">when to call the vet for nasal discharge</a>.</p>''',
+  src=['ucdsmoke'], rel=['normal-respiratory-rate-in-horses','causes-of-cough-in-horses']),
+])

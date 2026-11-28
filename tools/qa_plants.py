@@ -11,7 +11,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='what-to-do-if-a-horse-eats-a-poisonous-plant', ids=[], urgent=True,
+ dict(slug='what-to-do-if-a-horse-eats-a-poisonous-plant', ids=['VET-QA-0569'], urgent=True,
   q='What should I do if my horse eats a poisonous plant?',
   title='What to Do If a Horse Eats a Poisonous Plant',
   meta='Call your veterinarian right away, remove the horse from the plant or hay, and save a sample or photos of the plant. Some poisonings cause permanent damage.',
@@ -76,7 +76,7 @@ PAGES = [
 <p>The University of Tennessee advises limiting access to red maple trees, checking pastures after storms or high winds, removing fallen leaves and providing enough forage. UConn Extension adds that dried or wilted maple leaves should be removed from pastures, especially after storms. See <a href="/qa/toxic-plants/what-to-do-if-a-horse-eats-a-poisonous-plant/">what to do</a>.</p>''',
   src=['utplants','usefp2','uconnplants'], rel=['what-to-do-if-a-horse-eats-a-poisonous-plant','most-common-poisonous-plants-for-horses','preventing-plant-poisoning-in-horses']),
 
- dict(slug='oleander-poisoning-in-horses', ids=[], urgent=True,
+ dict(slug='oleander-poisoning-in-horses', ids=['VET-QA-0570'], urgent=True,
   q='Is oleander poisonous to horses, and what are the signs?',
   title='Oleander Poisoning in Horses',
   meta='Oleander is toxic to horses, and dried leaves and clippings stay toxic. Colic, trouble standing or an irregular pulse need a vet at once. Keep it from pasture.',
@@ -114,3 +114,66 @@ PAGES = [
 <p>Hagyard recommends advice from your veterinarian or county extension office, and the plants that matter vary by region. UConn notes most toxic plants must be eaten in large amounts before signs appear, but a few ornamentals are toxic in small amounts. These sources do not list the plants of every state. See <a href="/qa/toxic-plants/most-common-poisonous-plants-for-horses/">common poisonous plants</a>.</p>''',
   src=['ifasplants','uconnplants','usefp1'], rel=['most-common-poisonous-plants-for-horses','what-to-do-if-a-horse-eats-a-poisonous-plant','oleander-poisoning-in-horses']),
 ]
+
+
+S.update({
+ 'umnwalnut': ('University of Minnesota Extension — Black walnut: a toxic horse bedding', 'https://extension.umn.edu/horse-pastures-and-facilities/black-walnut-toxic-horse-bedding'),
+})
+
+PAGES.extend([
+ dict(slug='black-walnut-bedding-and-horses', ids=['VET-QA-0571'], urgent=True,
+  q='Why is black walnut bedding dangerous for horses?',
+  title='Why Black Walnut Bedding Is Dangerous for Horses',
+  meta='University of Minnesota Extension: black walnut shavings in bedding can cause laminitis. Remove the horse from the bedding and call your veterinarian.',
+  short='The University of Minnesota says the innermost wood of black walnut is toxic to horses by eating or skin contact, and bedding with as little as 20% fresh black walnut shavings can cause toxicity. Signs include stocking up, warm hooves and laminitis. Remove the horse from the bedding and call your veterinarian.',
+  body='''<h2>Why it is dangerous</h2>
+<p>The University of Minnesota says the innermost wood of black walnut is toxic to horses through eating or skin contact. As little as 20% fresh black walnut shavings in bedding can cause toxicity, whether the wood is old or new.</p>
+<h2>Signs listed</h2>
+<ul>
+<li>Early, within a few hours: depression, stocking up, warm hooves, acute laminitis, a stiff gait and reluctance to move.</li>
+<li>As it progresses: flared nostrils, colic, swelling in the neck and chest, and fast heart and breathing rates with a high body temperature.</li>
+<li>Severe cases: rotation of the coffin bone from laminitis.</li>
+</ul>
+<h2>If your horse is exposed</h2>
+<p>Remove the horse from the contaminated bedding right away and call your veterinarian. The University of Minnesota says signs often ease within hours of removal, and that veterinary treatment may include a mild sedative, mineral oil and anti-inflammatory drugs. Do not give any of these yourself.</p>
+<h2>Prevention</h2>
+<p>Do not use black walnut shavings for bedding. The source says they are dark brown to nearly black, unlike lighter pine shavings, and are commonly supplied by furniture manufacturers, so ask bulk suppliers what is in the shavings.</p>
+<h2>What the source does not cover</h2>
+<p>The page does not explain why the wood causes laminitis. See <a href="/qa/toxic-plants/what-to-do-if-a-horse-eats-a-poisonous-plant/">what to do if a horse eats a poisonous plant</a> and <a href="/qa/toxic-plants/preventing-plant-poisoning-in-horses/">prevention</a>.</p>''',
+  src=['umnwalnut'], rel=['what-to-do-if-a-horse-eats-a-poisonous-plant','preventing-plant-poisoning-in-horses']),
+])
+
+
+S.update({
+ 'uconnbot': ('UConn Extension — Equine Botulism: Causes, Signs, and Prevention (J. Nadeau; EXT138, Aug 2025)', 'https://extension.uconn.edu/?p=17293'),
+})
+
+PAGES.extend([
+ dict(slug='botulism-in-horses-hay-and-feed-handling', ids=['VET-QA-0574'], urgent=True,
+  q='What is botulism and how does feed handling affect a horse\'s risk?',
+  title='Botulism in Horses: Hay and Feed Handling',
+  meta='UConn Extension: botulism in horses can follow feed or hay holding toxin, such as a dead animal in a bale. Signs include weakness and tremors. Call your vet.',
+  short='UConn Extension says botulism toxin blocks muscle contraction, including the diaphragm. Signs include tremors, weakness, drooling, trouble swallowing and inability to stand, and death can occur in one to two days. Inspect hay for dead animals, control rodents, and avoid wet or poor-quality round bales.',
+  body='''<h2>What it is</h2>
+<p>UConn Extension says botulism toxins from <em>Clostridium botulinum</em> block acetylcholine, so muscles cannot contract, including the diaphragm. Type B is the most common type in horses, and type C is linked to feed containing decomposed carcasses or animal bones. Horses can take in the bacteria from soil, which is most common in foals, or eat feed that already contains toxin, which is rare.</p>
+<h2>Signs and timing</h2>
+<ul>
+<li>Tremors, weakness, inability to stand and a stiff gait.</li>
+<li>Drooling, trouble swallowing and a hanging tongue.</li>
+<li>Loss of tail tone, dilated pupils, drooping eyelids and green or milky nasal discharge.</li>
+<li>Respiratory failure. Signs can appear within hours or up to 7 to 10 days after eating contaminated feed, and some horses are found dead.</li>
+</ul>
+<p>Call your veterinarian right away if you see these signs. UConn says antitoxin is the main treatment and works best at the first sign of illness; large toxin exposure often leads to death despite treatment.</p>
+<h2>Feed handling that lowers risk (UConn)</h2>
+<ul>
+<li>Inspect hay and feed for small dead animals, control rodents, and remove and bury dead animals promptly.</li>
+<li>Avoid poor-quality round bales, especially those baled too wet. Keep round bales covered, check them regularly, and feed only what horses can eat in about a week.</li>
+<li>UConn says hay should be baled below 22% moisture, or treated with acid preservatives.</li>
+<li>Vaccinate horses fed silage or haylage, because insufficient acidity can allow toxin production.</li>
+</ul>
+<h2>Vaccination</h2>
+<p>UConn says a USDA-approved vaccine protects only against type B. Unvaccinated horses, or those with unknown history, need a three-dose initial series and then annual revaccination. Ask your veterinarian for the right schedule.</p>
+<h2>What the source does not cover</h2>
+<p>It gives no way to confirm a bale is safe by sight alone. See <a href="/qa/toxic-plants/preventing-plant-poisoning-in-horses/">preventing plant poisoning</a> and <a href="/qa/feeding/how-to-tell-if-hay-is-unsafe-to-feed/">how to tell if hay is unsafe to feed</a>.</p>''',
+  src=['uconnbot'], rel=['preventing-plant-poisoning-in-horses','what-to-do-if-a-horse-eats-a-poisonous-plant']),
+])

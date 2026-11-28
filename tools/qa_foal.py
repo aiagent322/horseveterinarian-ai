@@ -11,7 +11,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='what-to-expect-after-a-foal-is-born', ids=[], urgent=True,
+ dict(slug='what-to-expect-after-a-foal-is-born', ids=['VET-QA-0557', 'VET-QA-0558'], urgent=True,
   q='What should a newborn foal be doing in the first hours, and when do I call the vet?',
   title='What to Expect After a Foal Is Born: The 1-2-3 Rule',
   meta='A healthy foal stands within about 1 hour and nurses within about 2. Call your veterinarian if a milestone is missed. Every foal needs a vet exam in day one.',
@@ -37,7 +37,7 @@ PAGES = [
 <p>These pages do not give resuscitation steps or normal vital sign ranges, and this page does not either. See <a href="/qa/foal-care/why-colostrum-matters-for-newborn-foals/">colostrum</a> and <a href="/qa/foal-care/signs-of-a-sick-foal/">signs of a sick foal</a>.</p>''',
   src=['aaepneo','extfoal'], rel=['why-colostrum-matters-for-newborn-foals','signs-of-a-sick-foal','newborn-foal-umbilical-cord-care']),
 
- dict(slug='why-colostrum-matters-for-newborn-foals', ids=[], urgent=True,
+ dict(slug='why-colostrum-matters-for-newborn-foals', ids=['VET-QA-0559'], urgent=True,
   q='Why is colostrum important for a newborn foal?',
   title='Why Colostrum Matters for Newborn Foals',
   meta='Foals get no antibodies before birth, so colostrum is their protection. A vet can test antibody levels. Call your veterinarian if the foal is not nursing.',
@@ -75,7 +75,7 @@ PAGES = [
 <p>These sources give no home treatment and no normal temperature or heart rate ranges, so this page gives none. A foal cannot be assessed from a web page. See <a href="/qa/foal-care/foal-diarrhea-and-foal-heat/">foal diarrhea</a> and <a href="/qa/foal-care/what-to-expect-after-a-foal-is-born/">the 1-2-3 rule</a>.</p>''',
   src=['psufoal','aaepneo','aaepscour','extfoal'], rel=['foal-diarrhea-and-foal-heat','what-to-expect-after-a-foal-is-born','why-colostrum-matters-for-newborn-foals']),
 
- dict(slug='foal-diarrhea-and-foal-heat', ids=[], urgent=True,
+ dict(slug='foal-diarrhea-and-foal-heat', ids=['VET-QA-0561'], urgent=True,
   q='Is diarrhea normal in a foal, and what is foal heat diarrhea?',
   title='Foal Diarrhea and Foal Heat: When to Call the Vet',
   meta='Foal heat diarrhea is mild and appears in the first weeks, but foals under 30 days old with diarrhea need prompt vet care because they dehydrate fast.',
@@ -92,7 +92,7 @@ PAGES = [
 <p>Treatments, fluids and tests are not covered here. See <a href="/qa/foal-care/signs-of-a-sick-foal/">signs of a sick foal</a>.</p>''',
   src=['merckfoalheat','aaepscour','extfoal'], rel=['signs-of-a-sick-foal','why-colostrum-matters-for-newborn-foals']),
 
- dict(slug='newborn-foal-umbilical-cord-care', ids=[], urgent=False,
+ dict(slug='newborn-foal-umbilical-cord-care', ids=['VET-QA-0560'], urgent=False,
   q='How do I care for a newborn foal umbilical cord?',
   title='Newborn Foal Umbilical Cord Care',
   meta='Sources advise leaving the cord alone, using only a diluted antiseptic and checking the navel daily. Call your vet for pus, swelling, bleeding or urine drip.',

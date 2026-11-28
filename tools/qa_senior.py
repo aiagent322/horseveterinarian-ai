@@ -114,3 +114,90 @@ PAGES = [
 <p>Stiffness, swelling, lameness or limited range of motion are arthritis signs listed by the University of Minnesota. The sources give no exercise schedules or limits, so ask your veterinarian what suits your horse. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis</a> and <a href="/qa/senior-care/caring-for-a-senior-horse/">caring for a senior horse</a>.</p>''',
   src=['umnsenior','okolder','ugaolder'], rel=['caring-for-a-senior-horse','common-health-problems-in-older-horses']),
 ]
+
+
+S.update({
+ 'umnsenior': ('University of Minnesota Extension — Caring for your senior horse (J. Wilson, DVM; L. Bullock; reviewed 2024)', 'https://extension.umn.edu/horse-health/caring-your-senior-horse'),
+ 'ucdlife': ('UC Davis Center for Equine Health — Caring for Horses Through Life and Death (Horse Report, Oct 2013)', 'https://ceh.vetmed.ucdavis.edu/node/2841'),
+ 'msuqol': ('Michigan State University Veterinary Medical Center — Determining Quality of Life', 'https://cvm.msu.edu/hospital/services/equine-services/for-owners/making-difficult-decisions/determining-quality-of-life'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-a-senior-horse-health-review-should-include', ids=['VET-QA-0538'], urgent=False,
+  q="What should a senior horse's routine health review include?",
+  title='What a Senior Horse Health Review Should Include',
+  meta='University of Minnesota Extension: senior horses benefit from annual or twice-yearly exams covering teeth, weight, soundness, vaccines and sometimes bloodwork.',
+  short='University of Minnesota Extension says a senior horse should have an annual or semiannual exam that includes a dental check, a weight estimate and body condition score, a soundness check, vaccine planning, and optional routine blood and urine tests. Review the care plan every 6 to 12 months.',
+  body='''<h2>The exam (University of Minnesota Extension, reviewed 2024)</h2>
+<ul>
+<li>Dental check, and at least yearly dental care.</li>
+<li>Bodyweight estimate and body condition score.</li>
+<li>Soundness check, including joints and movement.</li>
+<li>Vaccine planning, since vaccines and deworming continue after retirement.</li>
+<li>Optional routine blood and urine tests to catch subtle age-related organ problems.</li>
+</ul>
+<h2>Changes the page says to watch for</h2>
+<ul>
+<li><strong>Digestive:</strong> tooth wear or loss, weight loss or loose manure, and higher colic risk.</li>
+<li><strong>Muscles and joints:</strong> arthritis, laminitis linked to Cushing's syndrome, and muscle loss along the topline.</li>
+<li><strong>Immune and endocrine:</strong> greater infection risk, worsened by Cushing's syndrome.</li>
+<li><strong>Respiratory:</strong> recurrent airway obstruction (heaves) tends to progress.</li>
+</ul>
+<h2>Between exams</h2>
+<ul>
+<li>Watch gray horses for melanomas, and check white skin areas for reddened or raised spots.</li>
+<li>Check saddle fit, since older horses often have less back muscle.</li>
+<li>Keep up regular hoof trimming, and manage arthritis with weight control, light daily activity and vet-guided supplements or medications.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It does not set a fixed age at which a horse becomes a senior or list specific blood tests. See <a href="/qa/senior-care/caring-for-a-senior-horse/">caring for a senior horse</a> and <a href="/qa/senior-care/common-health-problems-in-older-horses/">common health problems in older horses</a>.</p>''',
+  src=['umnsenior'], rel=['caring-for-a-senior-horse','common-health-problems-in-older-horses','feeding-a-senior-horse']),
+
+ dict(slug='how-to-monitor-an-older-horses-quality-of-life', ids=['VET-QA-0537'], urgent=False,
+  q="How can I monitor an older horse's quality of life?",
+  title="How to Monitor an Older Horse's Quality of Life",
+  meta='UC Davis Center for Equine Health suggests recording movement, eating, drinking and body weight daily and reviewing the trend with your veterinarian.',
+  short='UC Davis Center for Equine Health suggests recording movement, eating, drinking and body weight over time and reviewing the trend. Watch for a horse that cannot rise, poor appetite or dental problems, low water intake, and loss of 20% or more of body weight, and assess quality of life at regular intervals.',
+  body='''<h2>Daily observations (UC Davis Center for Equine Health)</h2>
+<ul>
+<li>Record Movement, Eating, Drinking and body Weight over time, then review the trend.</li>
+<li>Check whether the horse can rise from lying down.</li>
+<li>Watch for constant struggling during simple movement, poor appetite or dental problems, inadequate water intake, and a loss of 20% or more of body weight.</li>
+</ul>
+<h2>Quality of life assessment</h2>
+<ul>
+<li>Assess the horse at regular intervals, considering environment, nutrition, behavior, medical measures and the owner's observations.</li>
+<li>Include emotional distress such as fear, boredom, loneliness or depression, and comforts such as social contact, eating and mental stimulation.</li>
+<li>Judge quality of life from the horse's own perspective. Palliative care can sometimes improve comfort.</li>
+</ul>
+<h2>What to do with the records</h2>
+<p>Share the trend with your veterinarian and review it together. Michigan State University's veterinary hospital lists questions to discuss, including whether the horse is in pain, still interested in its surroundings, and what care it will need. See <a href="/qa/senior-care/talking-with-your-vet-about-euthanasia-and-end-of-life-planning/">talking with your vet about end-of-life planning</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>Neither page provides a validated scoring scale. The page is a 2013 extension newsletter piece.</p>''',
+  src=['ucdlife','msuqol'], rel=['caring-for-a-senior-horse','common-health-problems-in-older-horses','why-is-my-older-horse-losing-weight']),
+
+ dict(slug='talking-with-your-vet-about-euthanasia-and-end-of-life-planning', ids=['VET-QA-0602'], urgent=False,
+  q='How can I discuss humane euthanasia and an end-of-life plan with my vet?',
+  title='Talking With Your Vet About Euthanasia and End-of-Life Plans',
+  meta='Michigan State and UC Davis: discuss pain, prognosis and quality of life early, and write down timing, who is present, aftercare and who can authorize.',
+  short='Michigan State University lists questions to discuss with your veterinarian, including pain, likely duration, prognosis, care needs and cost. UC Davis suggests discussing timing, who is present, location and aftercare early, and writing an advance directive. Your veterinarian can help you weigh the decision but cannot make it for you.',
+  body='''<h2>Questions to discuss (Michigan State University)</h2>
+<ul>
+<li>Is the horse in pain or distress, and how long is the suffering likely to last?</li>
+<li>Could the horse recover, even partly, or regain some usefulness?</li>
+<li>What special care will it need, and can you provide it and keep covering its costs?</li>
+<li>Is the horse still interested in its surroundings, or withdrawn? What other options are there?</li>
+</ul>
+<p>The page lists signs where euthanasia may be considered, including chronic or incurable pain that cannot be managed, continuous pain medication with poor quality of life, continuous confinement to a box stall, no chance of survival, or a condition that makes the horse dangerous. Your veterinarian can help you weigh the decision but cannot make it for you, and a second opinion is a sensible step if you are unsure.</p>
+<h2>Planning ahead (UC Davis Center for Equine Health)</h2>
+<ul>
+<li>Work with your veterinarian early to discuss timing, who should be present, location and aftercare.</li>
+<li>Prepare a written advance directive covering the horse's identity, insurance details, emergency contacts, veterinarians, treatment wishes, financial limits and aftercare preferences.</li>
+<li>Designate who may authorize euthanasia if you cannot be reached, give copies to your veterinarian and barn manager, and update the document yearly.</li>
+<li>UC Davis lists endpoints such as untreatable severe pain, a 20% loss of normal body weight, and inability to reach food and water.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>They do not describe the procedure or give legal or disposal rules, which vary by location; ask your veterinarian. See <a href="/qa/senior-care/how-to-monitor-an-older-horses-quality-of-life/">how to monitor quality of life</a>.</p>''',
+  src=['msuqol','ucdlife'], rel=['how-to-monitor-an-older-horses-quality-of-life','caring-for-a-senior-horse']),
+])

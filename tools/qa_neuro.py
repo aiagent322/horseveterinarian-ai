@@ -134,3 +134,57 @@ PAGES = [
 <p>Unload promptly and let the horse walk or graze; a healthy horse should be alert, drinking and eating within one to two hours. <strong>Contact your veterinarian</strong> for nasal discharge, refusal to eat, fever, reduced manure, colic or diarrhea, since some illnesses appear two to three days after transport. See <a href="/qa/respiratory/">respiratory questions</a>.</p>''',
   src=['horsetransport'], rel=['anxiety-causes-and-management','behavior-techniques-and-common-behavior-issues']),
 ]
+
+
+S.update({
+ 'msdepm': ('MSD Veterinary Manual — Equine Protozoal Myeloencephalitis (S. Colmer, VMD; reviewed by A. Boyle, DVM; full review July 2024)', 'https://www.merckvetmanual.com/nervous-system/equine-protozoal-myeloencephalitis/equine-protozoal-myeloencephalitis'),
+ 'cehheadshake': ('UC Davis Center for Equine Health — Trigeminal-mediated Headshaking', 'https://ceh.vetmed.ucdavis.edu/node/3296'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-is-epm-and-why-an-abnormal-gait-is-not-a-diagnosis', ids=['VET-QA-0590'], urgent=False,
+  q='What is EPM and how is it different from simply having an abnormal gait?',
+  title='What Is EPM? Why an Abnormal Gait Is Not a Diagnosis',
+  meta='MSD Veterinary Manual: EPM is a protozoal infection of the nervous system. Many other conditions cause an abnormal gait, so a vet exam and testing are needed.',
+  short='The MSD Veterinary Manual says EPM is a central nervous system infection caused mainly by the protozoan Sarcocystis neurona. Its signs vary and can mimic other neurologic diseases, and positive blood antibody titers show exposure, not active disease. Diagnosis needs a complete neurologic exam and testing to exclude other causes.',
+  body='''<h2>What EPM is (MSD Veterinary Manual, full review July 2024)</h2>
+<ul>
+<li>A central nervous system infection of horses caused mainly by Sarcocystis neurona, or less often Neospora hughesi, common in the Americas. Horses are infected by ingesting sporocysts shed in opossum feces.</li>
+<li>Signs are highly variable. The most common are asymmetric ataxia and limb weakness with regional muscle atrophy. Others include dullness, trouble swallowing, head tilt, facial nerve deficits and seizures.</li>
+<li>Onset is usually insidious, though it can be acute. Horses are typically not painful or feverish.</li>
+</ul>
+<h2>Why an abnormal gait is not enough</h2>
+<ul>
+<li>Signs overlap with other conditions such as cervical stenotic myelopathy, EHV-1 myeloencephalopathy and rabies.</li>
+<li>Positive serum antibody titers show exposure, not active disease, so blood serology alone can give false positives.</li>
+</ul>
+<h2>How a vet investigates</h2>
+<p>A complete neurologic exam, with other causes excluded using spinal fluid analysis, imaging and other testing, plus paired serum and spinal fluid antibody tests. Treatment uses FDA-approved antiprotozoal drugs, typically for 28 days. About 60% of horses improve, fewer than 25% recover completely, and relapses can occur. No proven preventive or vaccine is available.</p>
+<h2>What to do</h2>
+<p>Call your veterinarian for new stumbling, weakness or incoordination, and see <a href="/qa/neurologic/neurologic-signs-stumbling-and-worsening/">neurologic signs and when they worsen</a>.</p>''',
+  src=['msdepm'], rel=['neurologic-signs-stumbling-and-worsening','rehabilitation-exercises-for-neurologic-horses']),
+
+ dict(slug='when-to-investigate-repeated-headshaking', ids=['VET-QA-0593'], urgent=False,
+  q='When should repeated headshaking be investigated as a medical problem?',
+  title='Repeated Headshaking: When to Investigate',
+  meta='UC Davis: trigeminal-mediated headshaking is diagnosed by ruling out teeth, eyes, ears and more. See your vet and record triggers, timing and severity.',
+  short='UC Davis Center for Equine Health describes trigeminal-mediated headshaking as uncontrollable head shaking, flicking or jerking with no apparent cause, triggered by wind, light, sound or exercise. There is no single test; vets rule out dental, eye, ear, neck and other causes. Severe cases can be dangerous, so have repeated headshaking examined.',
+  body='''<h2>What it is (UC Davis Center for Equine Health)</h2>
+<ul>
+<li>Uncontrolled shaking, flicking or jerking of the head, usually vertical, with an anxious expression, snorting, nose rubbing or striking at the face.</li>
+<li>Triggers include wind, bright sunlight, loud or high-pitched sounds, vibration and increased exercise. About 60% of cases are seasonal.</li>
+<li>Severe cases can cause self-inflicted trauma, interfere with eating, and become dangerous to horses and riders or handlers.</li>
+</ul>
+<h2>Why investigate</h2>
+<p>There is no single test. Diagnosis relies on clinical signs, a physical exam and history, after ruling out other causes including tooth abscess or dental disease, eye masses, ear infections or mites, neck pain, sinusitis, guttural pouch disorders, tumors and ill-fitting tack. Imaging and nerve blocks may be used.</p>
+<h2>What to record</h2>
+<ul>
+<li>When it started and its relation to weather such as wind, sun and season.</li>
+<li>Triggers such as exercise intensity or loud sounds, and how severe it is, including any self-injury or feeding problems.</li>
+<li>Diet, tack fit, fly mask or nose net use, and any medications.</li>
+</ul>
+<h2>Management and outlook</h2>
+<p>There is no specific or curative treatment. Avoiding triggers can help, and nose nets and UV-protective fly masks may help, though full resolution is rare. Medications have variable results. Do not ride a horse whose headshaking is unsafe. See <a href="/qa/dental/head-tossing-and-bit-comfort-with-dental-problems/">head tossing and dental problems</a>.</p>''',
+  src=['cehheadshake'], rel=['neurologic-signs-stumbling-and-worsening','anxiety-signs-and-diagnosis']),
+])

@@ -370,7 +370,7 @@ PAGES = [
 <p>Isolate affected horses, give each horse its own tack and disinfect tack, blankets and grooming tools. The sources reviewed give no doses, and they do not cover other types of fungal skin infection in detail. See <a href="/qa/skin/preventing-ringworm-and-fungal-infections/">prevention</a>.</p>''',
   src=['ucdring','ucdskin'], rel=['signs-of-ringworm-and-fungal-skin-infections','preventing-ringworm-and-fungal-infections','when-to-call-the-vet-for-skin-problems']),
 
- dict(slug='preventing-ringworm-and-fungal-infections', ids=['VET-QA-0454'], urgent=False,
+ dict(slug='preventing-ringworm-and-fungal-infections', ids=['VET-QA-0454', 'VET-QA-0595'], urgent=False,
   q='How can I prevent fungal infections in a horse?',
   title='Preventing Ringworm and Fungal Infections',
   meta='Keep new horses apart for a few weeks, give each horse its own tack and grooming tools, and disinfect shared gear. Treat early to limit spread.',
@@ -436,3 +436,149 @@ PAGES = [
 <p><strong>Call immediately</strong> for swelling that spreads to the face or airways, trouble breathing, very pale gums, collapse or a sudden widespread reaction (Merck). See <a href="/qa/skin/signs-of-anaphylaxis-and-severe-allergic-reactions/">anaphylaxis signs</a> and <a href="/emergency/wound-care/">wound care</a>.</p>''',
   src=['ucdskin','umnscr','psurain','ucdring','merckana'], rel=['common-causes-of-skin-conditions-in-horses','signs-of-anaphylaxis-and-severe-allergic-reactions','preventing-skin-problems-in-horses']),
 ]
+
+
+S.update({
+ 'ucdmelanoma': ('UC Davis Center for Equine Health — Melanoma in Horses', 'https://ceh.vetmed.ucdavis.edu/node/3436'),
+ 'msdskintumors': ('MSD Veterinary Manual (pet owner) — Tumors of the Skin in Horses (A. Villalobos, DVM; updated July 2026)', 'https://www.msdvetmanual.com/horse-owners/skin-disorders-of-horses/tumors-of-the-skin-in-horses'),
+ 'pstick': ('Penn State Extension — Tick Safer Horses: How To Do a Tick Check on Your Horse (E. Machtinger)', 'https://extension.psu.edu/tick-safer-horses-how-to-do-a-tick-check-on-your-horse'),
+ 'iltick': ('University of Illinois Extension — Ticks and Horses (D. Hagstrom)', 'https://extension.illinois.edu/ticks/ticks-and-horses'),
+ 'thehorsetail': ('The Horse — Tail Rubbing in Horses (N. Loving, DVM; Nov 1, 2009)', 'https://thehorse.com/153745/tail-rubbing-in-horses/'),
+ 'ufibh': ('University of Florida IFAS — Insect Bite Hypersensitivity in Horses, AN359 (Marsella et al.; reviewed Aug 2023)', 'https://ask.ifas.ufl.edu/publication/AN359'),
+ 'stabletail': ('Stable Management — Tail Rubbing in Horses: Causes, Diagnosis, Treatment, and Prevention', 'https://stablemanagement.com/?p=11384'),
+})
+
+PAGES.extend([
+
+ dict(slug='new-or-changing-lump-on-a-gray-horse', ids=['VET-QA-0594'], urgent=False,
+  q='What should I know about a new or changing lump on a gray horse?',
+  title='New or Changing Lump on a Gray Horse: Melanoma',
+  meta='UC Davis: melanoma is common in gray horses but any coat color can be affected. Melanomas can turn malignant, so have new lumps examined early.',
+  short='UC Davis Center for Equine Health says melanoma is common in gray horses but can occur in any coat color. Melanomas are usually benign at first but can become malignant and spread, and early diagnosis leads to better outcomes, so have a new or changing lump examined rather than assuming it is harmless.',
+  body='''<h2>What melanomas look like (UC Davis Center for Equine Health)</h2>
+<ul>
+<li>Small, dark, dome-shaped nodules under the skin that may merge into clusters or plaques.</li>
+<li>Common sites: under the tail, around the anus and genitals, on the lips and eyelids, and under the throatlatch.</li>
+<li>Masses can interfere with saddles or bridles, and internal tumors may cause problems such as difficulty defecating.</li>
+</ul>
+<h2>Why a vet should look</h2>
+<ul>
+<li>Melanomas are usually benign at first but can become malignant and spread to other parts of the body.</li>
+<li>Tumors tend to increase in size and number as gray horses age, and new ones can appear even after removal.</li>
+<li>Diagnosis uses biopsy or fine needle aspiration, with ultrasound and rectal palpation to look for internal masses.</li>
+<li>The MSD Veterinary Manual adds that telling benign from malignant tumors requires specialized knowledge and lab equipment, and that identifying skin tumors should be left to a veterinarian.</li>
+</ul>
+<h2>Treatment</h2>
+<p>UC Davis lists surgical excision with wide margins as the first choice, with local chemotherapy for small tumors and radiation in some locations. It says there is no clear consensus on the best treatment and results are inconsistent. Prognosis is excellent for benign, easily removed tumors and guarded for invasive ones.</p>
+<h2>What to record</h2>
+<p>Note each lump's location and size and whether it grows, bleeds or interferes with tack, and share that with your veterinarian. Do not treat a lump at home.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not say how often to recheck a stable lump. See <a href="/qa/skin/when-a-skin-lump-needs-a-vet-exam/">when a skin lump needs a vet exam</a>.</p>''',
+  src=['ucdmelanoma','msdskintumors'], rel=['when-to-call-the-vet-for-skin-problems','common-causes-of-skin-conditions-in-horses']),
+
+ dict(slug='when-a-skin-lump-needs-a-vet-exam', ids=['VET-QA-0534'], urgent=False,
+  q='When should a skin lump be examined by a vet?',
+  title='When a Skin Lump Needs a Vet Exam',
+  meta='MSD Veterinary Manual: sarcoids, melanomas and other tumors can look alike, and identifying them should be left to a vet. Record changes and call early.',
+  short='The MSD Veterinary Manual says skin tumors vary widely, distinguishing a tumor from inflammatory disease can be difficult, and identifying them should be left to a veterinarian. Have a new or changing lump examined rather than assuming it is a harmless wart, and note its location, growth, bleeding and any interference with tack.',
+  body='''<h2>Why appearance alone is not enough (MSD Veterinary Manual, updated July 2026)</h2>
+<ul>
+<li>Sarcoids range from small wart-like lesions to large, ulcerated growths, and are common on the trunk, inner thighs and face, often at old injury sites.</li>
+<li>Other tumors include melanomas (black nodules), squamous cell carcinomas near the eyes, lips and genitals, warts, mast cell tumors, and others.</li>
+<li>Many conditions resemble warts, and distinguishing a tumor from an inflammatory disease can be difficult.</li>
+<li>A veterinarian can perform fine needle aspiration or a biopsy.</li>
+</ul>
+<h2>What to record</h2>
+<p>Note where the lump is, how fast it grows, and whether it bleeds, ulcerates, rubs under tack or interferes with normal activity. A photo helps. These notes are our suggestion; the manual itself recommends veterinary evaluation for identification and care.</p>
+<h2>Treatment points from the source</h2>
+<ul>
+<li>Surgery is usually the most effective option.</li>
+<li>Benign tumors that are not ulcerated and do not disrupt activity may need no treatment, especially in aged horses.</li>
+<li>Sarcoids can regress without treatment, but more than 50% recur after surgery.</li>
+<li>Warts often resolve on their own, and early surgery may cause recurrence.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It does not address treating lumps at home. See <a href="/qa/skin/new-or-changing-lump-on-a-gray-horse/">lumps on a gray horse</a> and <a href="/qa/skin/when-to-call-the-vet-for-skin-problems/">when to call the vet for skin problems</a>.</p>''',
+  src=['msdskintumors'], rel=['when-to-call-the-vet-for-skin-problems','common-causes-of-skin-conditions-in-horses','new-or-changing-lump-on-a-gray-horse']),
+
+ dict(slug='how-to-check-your-horse-for-ticks', ids=['VET-QA-0533'], urgent=False,
+  q='How do I check my horse for ticks?',
+  title='How to Check Your Horse for Ticks and Remove Them',
+  meta='Penn State and Illinois Extension: feel through the coat, check ears, mane, elbows, groin and tail, and remove ticks with fine-tip tweezers close to the skin.',
+  short='Penn State Extension says to groom first, then feel the whole body with your fingertips, moving with and against the hair, including the ears, mane crest, elbows, between the hind legs and under the tail. Illinois Extension says to remove a tick with fine-tip tweezers close to the skin and pull up steadily, without crushing or twisting it.',
+  body='''<h2>How to check (Penn State Extension)</h2>
+<ul>
+<li>Check daily if the horse is pastured in or near tick habitat or ridden there. Otherwise make it part of grooming, and check year-round.</li>
+<li>Groom first, since dirt clumps can look like ticks. Secure the horse so you can safely reach every area.</li>
+<li>Feel with light fingertip pressure, moving with and against the hair, and investigate any bump. Watch for hair that parts unusually.</li>
+<li>Look at the ears, jaw, forelock, mane crest, elbows and between the front legs, between the hind legs including the groin, sheath or udder, and under the tail. A full check takes about 5 to 10 minutes.</li>
+</ul>
+<h2>How to remove a tick (Illinois Extension)</h2>
+<ul>
+<li>Use fine-tip tweezers, grasp the tick as close to the skin as possible, and pull up with steady, even pressure.</li>
+<li>Do not crush, jerk or twist it, which can leave mouthparts in the skin or push blood back into the horse.</li>
+<li>Clean the bite and your hands with rubbing alcohol and water.</li>
+</ul>
+<h2>Why timing matters</h2>
+<p>Illinois Extension says removing an attached tick within 24 hours greatly reduces the chance of infection with the organisms that cause anaplasmosis and Lyme disease. It describes tick paralysis, with inability to stand or trouble breathing or swallowing, as an acutely life-threatening emergency, so call your veterinarian right away if you see those signs.</p>
+<h2>What the sources do not cover</h2>
+<p>Neither page says when to submit a tick for identification or when to test a horse. Ask your veterinarian about tick-borne disease in your area. See <a href="/qa/skin/when-to-call-the-vet-for-skin-problems/">when to call the vet for skin problems</a>.</p>''',
+  src=['pstick','iltick'], rel=['when-to-call-the-vet-for-skin-problems','common-causes-of-skin-conditions-in-horses']),
+
+ dict(slug='persistent-tail-rubbing-in-horses', ids=['VET-QA-0532'], urgent=False,
+  q='What should I do about persistent tail rubbing or itching?',
+  title='Persistent Tail Rubbing in Horses: Causes and Next Steps',
+  meta='Tail rubbing is a sign to investigate, not a diagnosis of worms. Insect hypersensitivity is a common cause. Note the pattern and ask your vet to check.',
+  short='The Horse (Nancy Loving, DVM) says causes include gnat irritation, skin disease, sunburn and internal parasites, and the first question is whether the rubbing is seasonal or year-round. Seasonal rubbing is often hypersensitivity to Culicoides gnat bites. Record the pattern and have your veterinarian check, rather than assuming worms.',
+  body='''<h2>What to note first</h2>
+<ul>
+<li>Is the rubbing seasonal or year-round? The Horse presents this as the first key question.</li>
+<li>Is only the tail itchy, or also the mane, face, ears, chest or belly? The University of Florida says insect bite hypersensitivity commonly affects the face, ears, chest, mane, tail and groin, with hair broken from rubbing.</li>
+<li>Any skin changes, hair loss or bleeding.</li>
+</ul>
+<h2>Possible causes (The Horse; Stable Management)</h2>
+<ul>
+<li>Hypersensitivity to insect bites, most often Culicoides gnats ("sweet itch"), which is often seasonal.</li>
+<li>Skin disease, sunburn and internal parasites.</li>
+<li>Stable Management adds debris in a male horse's sheath and pinworms irritating the anus.</li>
+</ul>
+<h2>Why not just treat for worms</h2>
+<p>Because several causes look alike, a diagnosis comes from the pattern and an exam. Chronic rubbing of damaged skin can lead to tail pyoderma, which is harder to resolve, and a severely rubbed tail can turn to a "rattail" with bleeding.</p>
+<h2>What to do</h2>
+<p>Ask your veterinarian to examine the horse and check for insect allergy, parasites or other skin disease. See <a href="/qa/skin/common-causes-of-skin-conditions-in-horses/">common causes of skin conditions</a> and <a href="/qa/skin/when-to-call-the-vet-for-skin-problems/">when to call the vet</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>The Horse article was partly paywalled, so its coverage of diagnosis and treatment is not reflected here. Neither page lists products to use.</p>''',
+  src=['thehorsetail','ufibh','stabletail'], rel=['common-causes-of-skin-conditions-in-horses','when-to-call-the-vet-for-skin-problems','allergy-testing-for-horses']),
+])
+
+
+S.update({
+ 'ugasheath': ('University of Georgia Extension Equine Program — Sheath Cleaning for Geldings (A. Best; July 6, 2026)', 'https://equine.caes.uga.edu/?p=470'),
+})
+
+PAGES.extend([
+
+ dict(slug='when-sheath-cleaning-or-a-sheath-problem-needs-a-vet', ids=['VET-QA-0596'], urgent=False,
+  q='When should sheath cleaning or a sheath problem be discussed with a vet?',
+  title='Sheath Cleaning: When to Involve a Vet',
+  meta='University of Georgia Extension: inspect a gelding\'s sheath yearly, and call your vet for swelling, foul odor, difficulty urinating, masses or severe pain.',
+  short='University of Georgia Extension says to inspect a gelding\'s sheath at least once a year and clean every 6 to 12 months if buildup is significant. Call your veterinarian for strong foul odor, swelling or bleeding, unusual discharge, difficulty urinating, masses or lesions, severe pain, or a horse that will not cooperate.',
+  body='''<h2>Why it matters (University of Georgia Extension, July 2026)</h2>
+<ul>
+<li>Smegma and debris build up in the sheath folds, can irritate tissue and cause swelling, and can form a firm "bean" in the urethral fossa near the tip of the penis. A large bean can press on the urethra and interfere with urination.</li>
+<li>Checking lets owners spot problems early, including masses. Early detection of squamous cell carcinoma improves treatment outcomes.</li>
+</ul>
+<h2>How often</h2>
+<p>Inspect at least once a year and clean every 6 to 12 months if significant buildup is present. Some horses produce little, so inspection matters more than frequent cleaning.</p>
+<h2>Call your veterinarian for</h2>
+<ul>
+<li>Strong foul odor, swelling or bleeding, or unusual discharge.</li>
+<li>Difficulty or straining to urinate.</li>
+<li>Masses or lesions, or severe pain during cleaning.</li>
+<li>A horse that will not cooperate. A veterinarian may sedate him.</li>
+</ul>
+<h2>Cautions on the page</h2>
+<p>Wear disposable gloves, use warm water and a soft cloth, avoid harsh soaps, keep your body close to the horse and do not stand directly behind him.</p>
+<p>If straining to urinate is the main sign, see <a href="/qa/exercise/preventing-urinary-problems-in-horses/">urinary problems</a> and call your veterinarian. See also <a href="/qa/skin/when-to-call-the-vet-for-skin-problems/">when to call the vet for skin problems</a>.</p>''',
+  src=['ugasheath'], rel=['when-to-call-the-vet-for-skin-problems','when-a-skin-lump-needs-a-vet-exam']),
+])

@@ -11,7 +11,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='which-vaccines-do-horses-need', ids=[], urgent=False,
+ dict(slug='which-vaccines-do-horses-need', ids=['VET-QA-0493'], urgent=False,
   q='Which vaccines does my horse need, and are they needed if it never leaves the farm?',
   title='Which Vaccines Do Horses Need? Core vs Risk-Based',
   meta='The AAEP lists four core vaccines for every horse: tetanus, rabies, West Nile and EEE/WEE. Risk-based vaccines depend on travel and exposure. Ask your vet.',
@@ -54,7 +54,7 @@ PAGES = [
 <p>Penn State gives no detailed schedule. The Merck page is a professional reference that points readers to the AAEP for current US recommendations, and its exposure criteria for EHV are not concrete. A horse that is new to you, has no vaccine records or has had a past reaction needs a plan from your veterinarian. See <a href="/qa/vaccination/vaccine-reactions-in-horses/">vaccine reactions</a>.</p>''',
   src=['psuvacc','merckvacc'], rel=['which-vaccines-do-horses-need','vaccines-for-show-and-traveling-horses','vaccine-reactions-in-horses']),
 
- dict(slug='vaccines-for-show-and-traveling-horses', ids=[], urgent=False,
+ dict(slug='vaccines-for-show-and-traveling-horses', ids=['VET-QA-0494'], urgent=False,
   q='Do show horses and horses that travel need extra vaccines?',
   title='Vaccines for Show and Traveling Horses',
   meta='Horses that show, travel or live at busy barns face more exposure. Sources point to influenza, strangles and EHV boosters, chosen with your vet by risk.',
@@ -75,7 +75,7 @@ PAGES = [
 <p>Penn State notes protection can take weeks to develop, so plan well before an event. The sources do not give event-specific rules, and the AAEP says safety data on giving several vaccines at once are not available. Ask your veterinarian to match the plan to your travel schedule. See <a href="/conditions/strangles/">strangles</a> and <a href="/qa/vaccination/which-vaccines-do-horses-need/">core vs risk-based vaccines</a>.</p>''',
   src=['psuvacc','merckvacc','aaepadv'], rel=['which-vaccines-do-horses-need','how-often-do-horses-need-vaccines','vaccine-reactions-in-horses']),
 
- dict(slug='vaccinating-foals-and-broodmares', ids=[], urgent=False,
+ dict(slug='vaccinating-foals-and-broodmares', ids=['VET-QA-0567'], urgent=False,
   q='When should foals be vaccinated, and what do broodmares need before foaling?',
   title='Vaccinating Foals and Broodmares',
   meta='Mares are vaccinated before foaling so colostrum protects the foal. Foal timing depends on vaccine status and colostrum; your vet sets the schedule.',
@@ -98,7 +98,7 @@ PAGES = [
 <p>The Merck page is a professional reference. It does not give a single age for some vaccines, such as influenza for foals of unvaccinated mares, and its EHV-1/4 foal timing is ambiguous. Penn State notes only that foal and broodmare schedules differ. A foal that did not nurse well or whose mare's vaccine history is unknown should be checked by a veterinarian. See <a href="/qa/vaccination/which-vaccines-do-horses-need/">core vs risk-based vaccines</a>.</p>''',
   src=['merckvacc','psuvacc'], rel=['which-vaccines-do-horses-need','how-often-do-horses-need-vaccines','vaccine-reactions-in-horses']),
 
- dict(slug='vaccine-reactions-in-horses', ids=[], urgent=True,
+ dict(slug='vaccine-reactions-in-horses', ids=['VET-QA-0600'], urgent=True,
   q='What reactions can horses have to vaccines, and when should I call the vet?',
   title='Horse Vaccine Reactions: What to Watch For',
   meta='Mild swelling, soreness, fever or dullness can follow a vaccine. Hives, colic, bleeding under the skin or collapse need a vet. Keep lot numbers.',
@@ -122,3 +122,94 @@ PAGES = [
 <p>The AAEP page does not describe how to treat reactions or what to do before revaccinating a horse that has reacted. It refers readers to a separate AAEP guideline on testing horses with severe past reactions. See <a href="/emergency/fever/">fever emergency guide</a> and <a href="/qa/vaccination/how-often-do-horses-need-vaccines/">how often horses need vaccines</a>.</p>''',
   src=['aaepadv','hsvginj'], rel=['how-often-do-horses-need-vaccines','which-vaccines-do-horses-need','vaccines-for-show-and-traveling-horses']),
 ]
+
+
+S.update({
+ 'aaepadultchart': ('AAEP — Adult Horse Vaccination Chart (May 2020)', 'https://old.aaep.org/sites/default/files/Documents/AdultVaccinationChartFINAL05.11.20.pdf'),
+ 'aaepfoalchart': ('AAEP — Foal Vaccination Chart (2020)', 'https://old.aaep.org/sites/default/files/Documents/Foal_Vaccination_Chart_FINAL_0520.pdf'),
+ 'psucvi': ('Penn State Extension — Understanding Certificates of Veterinarian Inspection (B. Kirkland; updated April 2, 2024)', 'https://extension.psu.edu/understanding-certificates-of-veterinarian-inspection-health-certificates'),
+})
+
+PAGES.extend([
+
+ dict(slug='vaccinating-a-horse-with-no-vaccination-records', ids=['VET-QA-0495'], urgent=False,
+  q='How should I plan vaccinations for a horse with no vaccination records?',
+  title='Vaccinating a Horse With No Vaccination Records',
+  meta='AAEP charts treat unknown history like unvaccinated: adults get a two-dose primary series for several vaccines. Your vet sets the plan.',
+  short='The AAEP charts treat a horse with unknown vaccination history like an unvaccinated one, which for adults means a primary series rather than a single booster, and for foals a series that depends on the dam. Tell your veterinarian the history is unknown and try to find old records.',
+  body='''<h2>What the AAEP adult chart says (May 2020)</h2>
+<p>For adult horses previously unvaccinated or with unknown history:</p>
+<ul>
+<li><strong>Tetanus:</strong> 2-dose series, second dose 4 to 6 weeks after the first, then annual revaccination.</li>
+<li><strong>EEE/WEE:</strong> 2-dose series 4 to 6 weeks apart, then revaccinate before the next vector season.</li>
+<li><strong>Rabies:</strong> a single dose, then annual revaccination.</li>
+<li><strong>West Nile virus:</strong> the chart's layout made the exact interval hard to read in the copy we used, so confirm details with your veterinarian or at aaep.org.</li>
+<li><strong>Risk-based vaccines:</strong> influenza and equine herpesvirus are given as 2- or 3-dose series 3 to 4 weeks apart depending on the manufacturer, and strangles as a 2- or 3-dose series, with revaccination intervals set by risk.</li>
+</ul>
+<h2>Foals</h2>
+<p>The AAEP foal chart uses a different schedule when the dam's history is unknown. For tetanus, foals of unvaccinated or unknown-history mares start at 3 to 4 months, against 4 to 6 months for foals of vaccinated mares. For rabies, foals of mares vaccinated in the prior year get a 2-dose series because of possible maternal antibody interference, while foals of unvaccinated or unknown-history mares get 1 dose at 4 to 6 months.</p>
+<h2>What to do</h2>
+<ul>
+<li>Tell your veterinarian that the history is unknown, and ask previous owners, barns, trainers and clinics for records.</li>
+<li>Let your veterinarian choose the vaccines and intervals for your horse's age, region, travel and use. The AAEP says programs should be developed with a licensed veterinarian.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>The charts give no advice on blood testing to check immunity, and they are guidelines, not product labels. See <a href="/qa/vaccination/which-vaccines-do-horses-need/">core and risk-based vaccines</a>.</p>''',
+  src=['aaepadultchart','aaepfoalchart'], rel=['which-vaccines-do-horses-need','how-often-do-horses-need-vaccines','vaccinating-foals-and-broodmares']),
+
+ dict(slug='health-papers-for-horse-travel-cvi-and-coggins', ids=['VET-QA-0548'], urgent=False,
+  q='What health paperwork might my horse need for travel?',
+  title='Health Papers for Horse Travel: CVI and Coggins',
+  meta='Penn State Extension: crossing a state line needs a veterinary inspection certificate and a negative EIA test. Rules vary by state and event.',
+  short='Penn State Extension says a horse crossing a state line needs a Certificate of Veterinary Inspection (health certificate) and a negative EIA (Coggins) test. A CVI usually expires after 30 days, and each state sets its own rules, so ask your veterinarian early and check the destination and the event.',
+  body='''<h2>Common paperwork (Penn State Extension, updated April 2, 2024)</h2>
+<ul>
+<li><strong>Certificate of Veterinary Inspection (CVI):</strong> shows a veterinarian recently inspected the horse and found no obvious signs of illness. It is required for travel between states, for some travel within a state, and by many shows and sale barns.</li>
+<li><strong>Negative EIA (Coggins) test:</strong> required with the CVI when crossing a state line.</li>
+<li><strong>Identification:</strong> a CVI lists the horse's breed, sex, color, age and permanent ID such as a microchip or tattoo.</li>
+</ul>
+<h2>What a CVI contains</h2>
+<p>Origin and destination contacts, the veterinarian's name, clinic and accreditation number, the horse's description, the EIA test result, date and lab, the CVI number and issue date, and the transport date and purpose.</p>
+<h2>Validity and rules</h2>
+<ul>
+<li>A CVI usually expires after thirty days, though some states allow extensions up to six months. In some outbreak areas it may be valid for only 72 hours.</li>
+<li>Each state sets its own requirements, and some events and facilities ask for more, such as proof of a negative EIA test.</li>
+</ul>
+<h2>What to do</h2>
+<ul>
+<li>Contact your veterinarian early to confirm origin and destination requirements, and check with the facility or event.</li>
+<li>Check current state requirements. The article points to Global Vet Link (animalregs.com) but notes it may not be up to date.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It does not cover international travel, and it does not list every state's rules. See <a href="/qa/infectious/what-is-a-coggins-test/">what a Coggins test is</a> and <a href="/qa/vaccination/vaccines-for-show-and-traveling-horses/">vaccines for show and traveling horses</a>.</p>''',
+  src=['psucvi'], rel=['vaccines-for-show-and-traveling-horses','which-vaccines-do-horses-need']),
+])
+
+
+S.update({
+ 'tuftswell': ('Tufts Veterinary Field Service — Routine & Wellness Care for Horses', 'https://vet.tufts.edu/tufts-veterinary-field-service/services-species/horses/routine-wellness-care-horses'),
+})
+
+PAGES.extend([
+
+ dict(slug='how-often-should-a-horse-have-a-wellness-exam', ids=['VET-QA-0496'], urgent=False,
+  q='How often should my horse have a routine veterinary examination?',
+  title='How Often Should a Horse Have a Wellness Exam?',
+  meta='Tufts Veterinary Field Service suggests a yearly wellness exam for young and adult horses and twice a year for horses over 20. Ask your vet to tailor it.',
+  short='Tufts Veterinary Field Service suggests a wellness physical exam once a year for young and adult horses and twice a year for geriatric horses over 20. Routine care it lists includes annual core vaccines, dental exams, fecal egg counts and an annual Coggins test. Your veterinarian can tailor the schedule to your horse.',
+  body='''<h2>Frequency (Tufts Veterinary Field Service)</h2>
+<ul>
+<li>Young and adult horses: a wellness physical exam once a year.</li>
+<li>Geriatric horses over 20: twice a year.</li>
+</ul>
+<h2>Routine care the page lists</h2>
+<ul>
+<li><strong>Vaccines:</strong> annual core vaccines for rabies, eastern and western equine encephalomyelitis, tetanus and West Nile virus. Show horses may also need flu-rhino and strangles vaccines.</li>
+<li><strong>Dental:</strong> a comprehensive teeth exam at least once or twice a year, and at least two oral exams a year for geriatric horses.</li>
+<li><strong>Parasite control:</strong> a fecal egg count each spring and fall to guide an individualized deworming plan.</li>
+<li><strong>Bloodwork:</strong> an annual Coggins test for equine infectious anemia, and PPID monitoring for geriatric horses.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The page shows no publication date and does not say how risk-based exposure should change the schedule. Ask your veterinarian. See <a href="/qa/vaccination/how-often-do-horses-need-vaccines/">how often horses need vaccines</a> and <a href="/qa/parasites/fecal-egg-counts-and-signs-of-worms/">fecal egg counts</a>.</p>''',
+  src=['tuftswell'], rel=['how-often-do-horses-need-vaccines','which-vaccines-do-horses-need']),
+])

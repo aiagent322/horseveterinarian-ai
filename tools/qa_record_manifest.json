@@ -23,7 +23,8 @@
   ],
   "what-to-monitor-after-a-colic-episode": [
    "VET-QA-0026",
-   "VET-QA-0027"
+   "VET-QA-0027",
+   "VET-QA-0517"
   ],
   "how-to-prevent-colic": [
    "VET-QA-0002",
@@ -135,6 +136,12 @@
   ],
   "signs-of-malnutrition-in-horses": [
    "VET-QA-0125"
+  ],
+  "signs-of-choke-in-horses": [
+   "VET-QA-0515"
+  ],
+  "what-not-to-do-if-a-horse-is-choking": [
+   "VET-QA-0516"
   ]
  },
  "held": {
@@ -258,6 +265,18 @@
   "monitoring-insulin-in-horses-with-ems": [
    "VET-QA-0262",
    "VET-QA-0260"
+  ],
+  "can-a-horse-with-a-laminitis-history-go-back-on-pasture": [
+   "VET-QA-0524"
+  ],
+  "ppid-vs-insulin-dysregulation-and-ems": [
+   "VET-QA-0536"
+  ],
+  "hypp-test-results-and-what-they-mean": [
+   "VET-QA-0591"
+  ],
+  "pssm1-test-and-tying-up": [
+   "VET-QA-0592"
   ]
  },
  "lameness": {
@@ -271,7 +290,8 @@
    "VET-QA-0358",
    "VET-QA-0359",
    "VET-QA-0360",
-   "VET-QA-0361"
+   "VET-QA-0361",
+   "VET-QA-0336"
   ],
   "laminitis-treatment-options": [
    "VET-QA-0366",
@@ -399,6 +419,18 @@
   "preventing-splints-in-horses": [
    "VET-QA-0306",
    "VET-QA-0309"
+  ],
+  "swollen-joint-or-wound-over-a-joint": [
+   "VET-QA-0526"
+  ],
+  "navicular-syndrome-diagnosis-and-management": [
+   "VET-QA-0579"
+  ],
+  "what-a-pre-purchase-exam-includes": [
+   "VET-QA-0498"
+  ],
+  "when-stiffness-in-a-horse-needs-a-vet-exam": [
+   "VET-QA-0527"
   ]
  },
  "infectious": {
@@ -478,6 +510,27 @@
   ],
   "signs-of-dehydration-in-horses": [
    "VET-QA-0214"
+  ],
+  "signs-of-tetanus-in-horses": [
+   "VET-QA-0589"
+  ],
+  "rabies-exposure-in-horses": [
+   "VET-QA-0588"
+  ],
+  "what-is-a-coggins-test": [
+   "VET-QA-0549"
+  ],
+  "what-is-pigeon-fever-in-horses": [
+   "VET-QA-0585"
+  ],
+  "potomac-horse-fever-signs-and-regional-risk": [
+   "VET-QA-0586"
+  ],
+  "what-to-do-while-a-horse-is-tested-for-salmonella": [
+   "VET-QA-0587"
+  ],
+  "preparing-for-a-new-horse-arrival-and-quarantine": [
+   "VET-QA-0546"
   ]
  },
  "skin": {
@@ -558,7 +611,8 @@
    "VET-QA-0448"
   ],
   "preventing-ringworm-and-fungal-infections": [
-   "VET-QA-0454"
+   "VET-QA-0454",
+   "VET-QA-0595"
   ],
   "common-causes-of-skin-conditions-in-horses": [
    "VET-QA-0468"
@@ -568,6 +622,21 @@
   ],
   "when-to-call-the-vet-for-skin-problems": [
    "VET-QA-0478"
+  ],
+  "new-or-changing-lump-on-a-gray-horse": [
+   "VET-QA-0594"
+  ],
+  "when-a-skin-lump-needs-a-vet-exam": [
+   "VET-QA-0534"
+  ],
+  "how-to-check-your-horse-for-ticks": [
+   "VET-QA-0533"
+  ],
+  "persistent-tail-rubbing-in-horses": [
+   "VET-QA-0532"
+  ],
+  "when-sheath-cleaning-or-a-sheath-problem-needs-a-vet": [
+   "VET-QA-0596"
   ]
  },
  "respiratory": {
@@ -613,7 +682,8 @@
   ],
   "common-respiratory-conditions-in-horses": [
    "VET-QA-0417",
-   "VET-QA-0418"
+   "VET-QA-0418",
+   "VET-QA-0530"
   ],
   "normal-respiratory-rate-in-horses": [
    "VET-QA-0419",
@@ -638,6 +708,12 @@
    "VET-QA-0428",
    "VET-QA-0431",
    "VET-QA-0429"
+  ],
+  "shipping-fever-signs-after-transport": [
+   "VET-QA-0603"
+  ],
+  "monitoring-a-horse-after-wildfire-smoke": [
+   "VET-QA-0575"
   ]
  },
  "hoof": {
@@ -689,6 +765,31 @@
    "VET-QA-0166",
    "VET-QA-0158",
    "VET-QA-0189"
+  ],
+  "object-stuck-in-a-horses-hoof": [
+   "VET-QA-0523"
+  ],
+  "what-to-do-if-a-horse-loses-a-shoe": [
+   "VET-QA-0522"
+  ],
+  "best-practices-for-horse-hoof-care": [
+   "VET-QA-0326"
+  ],
+  "how-to-choose-a-farrier-and-prepare-for-a-visit": [
+   "VET-QA-0519",
+   "VET-QA-0520"
+  ],
+  "shoes-or-barefoot-for-a-horse": [
+   "VET-QA-0518"
+  ],
+  "thrush-in-horse-hooves": [
+   "VET-QA-0577"
+  ],
+  "white-line-disease-in-horses": [
+   "VET-QA-0578"
+  ],
+  "hoof-wall-cracks-when-to-call": [
+   "VET-QA-0580"
   ]
  },
  "dental": {
@@ -742,12 +843,22 @@
   ],
   "when-to-call-the-vet-for-eating-problems": [
    "VET-QA-0063"
+  ],
+  "broken-or-loose-tooth-in-a-horse": [
+   "VET-QA-0584"
+  ],
+  "eotrh-in-horses-front-tooth-resorption": [
+   "VET-QA-0582"
+  ],
+  "foul-smelling-nasal-discharge-and-tooth-problems": [
+   "VET-QA-0583"
   ]
  },
  "eye": {
   "uveitis-symptoms-and-causes": [
    "VET-QA-0080",
-   "VET-QA-0081"
+   "VET-QA-0081",
+   "VET-QA-0528"
   ],
   "uveitis-treatment-and-monitoring": [
    "VET-QA-0086",
@@ -797,6 +908,9 @@
    "VET-QA-0069",
    "VET-QA-0070",
    "VET-QA-0109"
+  ],
+  "managing-a-horse-with-reduced-vision": [
+   "VET-QA-0529"
   ]
  },
  "wounds": {
@@ -827,6 +941,25 @@
    "VET-QA-0490",
    "VET-QA-0491",
    "VET-QA-0480"
+  ],
+  "what-to-do-if-a-snake-bites-your-horse": [
+   "VET-QA-0573"
+  ],
+  "what-to-put-in-a-horse-first-aid-kit": [
+   "VET-QA-0497"
+  ],
+  "preparing-to-evacuate-horses-for-fire-or-flood": [
+   "VET-QA-0553",
+   "VET-QA-0554"
+  ],
+  "introducing-a-new-horse-to-turnout-companions": [
+   "VET-QA-0547"
+  ],
+  "caring-for-a-horse-after-gelding": [
+   "VET-QA-0598"
+  ],
+  "checking-a-leg-bandage-for-tightness-and-problems": [
+   "VET-QA-0601"
   ]
  },
  "neurologic": {
@@ -854,6 +987,12 @@
   ],
   "travel-comfort-and-stress-reduction": [
    "VET-QA-0238"
+  ],
+  "what-is-epm-and-why-an-abnormal-gait-is-not-a-diagnosis": [
+   "VET-QA-0590"
+  ],
+  "when-to-investigate-repeated-headshaking": [
+   "VET-QA-0593"
   ]
  },
  "exercise": {
@@ -878,12 +1017,16 @@
   ],
   "exercise-and-routine-for-horses-with-ulcers": [
    "VET-QA-0145"
+  ],
+  "monitoring-a-horses-recovery-after-exercise": [
+   "VET-QA-0542"
   ]
  },
  "parasites": {
   "fecal-egg-counts-and-signs-of-worms": [
    "VET-QA-0397",
-   "VET-QA-0401"
+   "VET-QA-0401",
+   "VET-QA-0819"
   ],
   "deworming-frequency-and-schedule": [
    "VET-QA-0398",
@@ -898,6 +1041,12 @@
   ],
   "preventing-worm-infestations": [
    "VET-QA-0396"
+  ],
+  "how-to-collect-a-manure-sample-for-a-fecal-egg-count": [
+   "VET-QA-0499"
+  ],
+  "parasite-control-for-foals-and-young-horses": [
+   "VET-QA-0500"
   ]
  },
  "equipment": {
@@ -906,64 +1055,170 @@
   ]
  },
  "vaccination": {
-  "which-vaccines-do-horses-need": [],
+  "which-vaccines-do-horses-need": [
+   "VET-QA-0493"
+  ],
   "how-often-do-horses-need-vaccines": [],
-  "vaccines-for-show-and-traveling-horses": [],
-  "vaccinating-foals-and-broodmares": [],
-  "vaccine-reactions-in-horses": []
+  "vaccines-for-show-and-traveling-horses": [
+   "VET-QA-0494"
+  ],
+  "vaccinating-foals-and-broodmares": [
+   "VET-QA-0567"
+  ],
+  "vaccine-reactions-in-horses": [
+   "VET-QA-0600"
+  ],
+  "vaccinating-a-horse-with-no-vaccination-records": [
+   "VET-QA-0495"
+  ],
+  "health-papers-for-horse-travel-cvi-and-coggins": [
+   "VET-QA-0548"
+  ],
+  "how-often-should-a-horse-have-a-wellness-exam": [
+   "VET-QA-0496"
+  ]
  },
  "toxic-plants": {
-  "what-to-do-if-a-horse-eats-a-poisonous-plant": [],
+  "what-to-do-if-a-horse-eats-a-poisonous-plant": [
+   "VET-QA-0569"
+  ],
   "most-common-poisonous-plants-for-horses": [],
   "red-maple-poisoning-in-horses": [],
-  "oleander-poisoning-in-horses": [],
-  "preventing-plant-poisoning-in-horses": []
+  "oleander-poisoning-in-horses": [
+   "VET-QA-0570"
+  ],
+  "preventing-plant-poisoning-in-horses": [],
+  "black-walnut-bedding-and-horses": [
+   "VET-QA-0571"
+  ],
+  "botulism-in-horses-hay-and-feed-handling": [
+   "VET-QA-0574"
+  ]
  },
  "foal-care": {
-  "what-to-expect-after-a-foal-is-born": [],
-  "why-colostrum-matters-for-newborn-foals": [],
+  "what-to-expect-after-a-foal-is-born": [
+   "VET-QA-0557",
+   "VET-QA-0558"
+  ],
+  "why-colostrum-matters-for-newborn-foals": [
+   "VET-QA-0559"
+  ],
   "signs-of-a-sick-foal": [],
-  "foal-diarrhea-and-foal-heat": [],
-  "newborn-foal-umbilical-cord-care": []
+  "foal-diarrhea-and-foal-heat": [
+   "VET-QA-0561"
+  ],
+  "newborn-foal-umbilical-cord-care": [
+   "VET-QA-0560"
+  ]
  },
  "senior-care": {
   "caring-for-a-senior-horse": [],
   "feeding-a-senior-horse": [],
   "why-is-my-older-horse-losing-weight": [],
   "common-health-problems-in-older-horses": [],
-  "exercise-and-saddle-fit-for-older-horses": []
+  "exercise-and-saddle-fit-for-older-horses": [],
+  "what-a-senior-horse-health-review-should-include": [
+   "VET-QA-0538"
+  ],
+  "how-to-monitor-an-older-horses-quality-of-life": [
+   "VET-QA-0537"
+  ],
+  "talking-with-your-vet-about-euthanasia-and-end-of-life-planning": [
+   "VET-QA-0602"
+  ]
  },
  "hot-weather": {
-  "signs-of-heat-stress-in-horses": [],
+  "signs-of-heat-stress-in-horses": [
+   "VET-QA-0539"
+  ],
   "how-to-cool-an-overheated-horse": [],
   "heat-exhaustion-heat-cramps-and-heatstroke-in-horses": [],
-  "anhidrosis-in-horses-when-a-horse-stops-sweating": [],
-  "keeping-horses-cool-in-hot-weather": [],
+  "anhidrosis-in-horses-when-a-horse-stops-sweating": [
+   "VET-QA-0541"
+  ],
+  "keeping-horses-cool-in-hot-weather": [
+   "VET-QA-0540"
+  ],
   "water-and-electrolytes-for-horses-in-hot-weather": []
  },
  "winter-care": {
-  "do-horses-need-blankets-in-winter": [],
+  "do-horses-need-blankets-in-winter": [
+   "VET-QA-0543"
+  ],
   "water-in-winter-and-impaction-colic-risk": [],
-  "feeding-horses-in-cold-weather": [],
-  "winter-shelter-hoof-care-and-exercise-for-horses": [],
+  "feeding-horses-in-cold-weather": [
+   "VET-QA-0545"
+  ],
+  "winter-shelter-hoof-care-and-exercise-for-horses": [
+   "VET-QA-0544"
+  ],
   "signs-a-horse-is-too-cold": []
  },
  "mare-foaling": {
-  "how-to-prepare-for-your-mare-to-foal": [],
+  "how-to-prepare-for-your-mare-to-foal": [
+   "VET-QA-0562"
+  ],
   "signs-a-mare-is-about-to-foal": [],
-  "when-foaling-goes-wrong-red-bag-and-slow-labor": [],
-  "retained-placenta-in-mares": [],
-  "pregnancy-checks-after-breeding-a-mare": [],
-  "feeding-a-mare-in-late-pregnancy-and-lactation": [],
-  "weaning-a-foal": []
+  "when-foaling-goes-wrong-red-bag-and-slow-labor": [
+   "VET-QA-0563"
+  ],
+  "retained-placenta-in-mares": [
+   "VET-QA-0564"
+  ],
+  "pregnancy-checks-after-breeding-a-mare": [
+   "VET-QA-0565"
+  ],
+  "feeding-a-mare-in-late-pregnancy-and-lactation": [
+   "VET-QA-0566"
+  ],
+  "weaning-a-foal": [
+   "VET-QA-0568"
+  ]
  },
  "feeding": {
-  "how-much-hay-should-a-horse-eat-each-day": [],
-  "grass-hay-or-alfalfa-for-horses": [],
-  "how-to-read-a-hay-analysis": [],
-  "how-to-tell-if-hay-is-unsafe-to-feed": [],
-  "ration-balancers-and-supplements-for-horses": [],
-  "how-much-water-and-salt-does-a-horse-need": [],
-  "how-to-estimate-your-horses-weight-and-body-condition": []
+  "how-much-hay-should-a-horse-eat-each-day": [
+   "VET-QA-0501"
+  ],
+  "grass-hay-or-alfalfa-for-horses": [
+   "VET-QA-0502"
+  ],
+  "how-to-read-a-hay-analysis": [
+   "VET-QA-0504"
+  ],
+  "how-to-tell-if-hay-is-unsafe-to-feed": [
+   "VET-QA-0505"
+  ],
+  "ration-balancers-and-supplements-for-horses": [
+   "VET-QA-0506",
+   "VET-QA-0514"
+  ],
+  "how-much-water-and-salt-does-a-horse-need": [
+   "VET-QA-0512",
+   "VET-QA-0513"
+  ],
+  "how-to-estimate-your-horses-weight-and-body-condition": [
+   "VET-QA-0510"
+  ],
+  "blister-beetles-in-alfalfa-hay": [
+   "VET-QA-0572"
+  ],
+  "what-to-do-if-a-horse-breaks-into-the-feed-room": [
+   "VET-QA-0576"
+  ],
+  "should-you-soak-your-horses-hay": [
+   "VET-QA-0509"
+  ],
+  "how-to-reduce-hay-waste": [
+   "VET-QA-0508"
+  ],
+  "why-is-my-horse-losing-weight-despite-eating": [
+   "VET-QA-0511"
+  ],
+  "feeding-and-weight-checks-for-a-miniature-horse": [
+   "VET-QA-0604"
+  ],
+  "can-a-horse-be-fed-without-grain": [
+   "VET-QA-0503"
+  ]
  }
 }

@@ -207,3 +207,80 @@ PAGES = [
 <p>The sources reviewed give no timeframe such as "a day of not eating"; a horse that stops eating should be treated as urgent. See the <a href="/emergency/choke/">choke emergency guide</a>, the <a href="/emergency/not-eating/">not-eating guide</a> and <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a>.</p>''',
   src=['petmdteeth','tslndent','horsesenior','ufdent'], rel=['signs-of-dental-problems-in-horses','missing-teeth-causes-and-diet-changes','teeth-floating-risks-and-aftercare']),
 ]
+
+
+S.update({
+ 'msudental': ('Michigan State University College of Veterinary Medicine — Signs of Common Dental Problems', 'https://cvm.msu.edu/hospital/services/equine-services/for-owners/general-conditions-and-seeing-your-vet/dental-care/signs-of-common-dental-problems'),
+})
+
+PAGES.extend([
+ dict(slug='broken-or-loose-tooth-in-a-horse', ids=['VET-QA-0584'], urgent=False,
+  q='What should I do if I notice a broken or loose tooth in my horse?',
+  title='Broken or Loose Tooth in a Horse',
+  meta='Michigan State lists broken or lost teeth as a common horse dental problem. Call your veterinarian if you see quidding, odor, facial swelling or blood.',
+  short='Michigan State lists broken or lost teeth among common dental problems and says to contact your veterinarian if you notice signs such as dropping feed, foul mouth odor, facial swelling, nasal discharge, excessive drooling or blood in the mouth. The page gives no steps to take yourself.',
+  body='''<h2>Signs to call your veterinarian (Michigan State)</h2>
+<ul>
+<li>Dropping feed from the mouth (quidding) and undigested feed in the manure.</li>
+<li>Foul mouth odor, excessive drooling or blood in the mouth.</li>
+<li>Swelling or discharge from the nose, and facial swelling.</li>
+<li>Changes in body condition, poor performance, head tilting or resistance to the bridle.</li>
+</ul>
+<h2>Why a veterinary exam</h2>
+<p>Michigan State says horses with dental problems may show pain or no outward signs at all, which is why regular dental exams matter. It names broken or lost teeth, sharp enamel points that can cut the mouth, infected teeth and gums, over-worn teeth, periodontal disease, retained baby teeth and intrusive wolf teeth as common problems.</p>
+<h2>What the source does not cover</h2>
+<p>The page gives no specific steps for a broken or loose tooth, so do not try to remove or treat it yourself. See <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a> and <a href="/qa/dental/when-to-call-the-vet-for-eating-problems/">when to call the vet for eating problems</a>.</p>''',
+  src=['msudental'], rel=['signs-of-dental-problems-in-horses','when-to-call-the-vet-for-eating-problems']),
+])
+
+
+S.update({
+ 'ucdeotrh': ('UC Davis Center for Equine Health — Equine Odontoclastic Tooth Resorption and Hypercementosis (EOTRH)', 'https://ceh.vetmed.ucdavis.edu/node/3421'),
+ 'msdsinus': ('MSD Veterinary Manual (pet owner) — Disorders of the Paranasal Sinuses in Horses (B. Rush, DVM; updated July 2026)', 'https://www.msdvetmanual.com/horse-owners/lung-and-airway-disorders-of-horses/disorders-of-the-paranasal-sinuses-in-horses'),
+})
+
+PAGES.extend([
+
+ dict(slug='eotrh-in-horses-front-tooth-resorption', ids=['VET-QA-0582'], urgent=False,
+  q='What is EOTRH and why might an older horse need more than routine floating?',
+  title='EOTRH in Horses: Painful Front Tooth Disease',
+  meta='UC Davis: EOTRH is a progressive dental disease of middle-aged and older horses, mostly the incisors. Diagnosis needs radiographs, not just a routine float.',
+  short='UC Davis says EOTRH (equine odontoclastic tooth resorption and hypercementosis) is a progressive dental condition of middle-aged and older horses that mainly affects the incisors. Diagnosis relies on a dental exam, history and radiographs. Mild cases are managed with regular care, and severe cases may need teeth removed.',
+  body='''<h2>What it is and who gets it (UC Davis Center for Equine Health)</h2>
+<ul>
+<li>A progressive dental condition mainly affecting the incisors and canine teeth, and occasionally the premolars.</li>
+<li>Mostly middle-aged and older horses. Thoroughbreds and warmbloods over 15 are about half of reported cases, but any breed or sex can be affected, and mild cases have been seen at about 10 years old.</li>
+</ul>
+<h2>Signs</h2>
+<p>Early on there may be none. Later signs include tooth discoloration, red or swollen gums, reluctance to bite treats, difficulty grazing, chewing problems, tooth fractures, draining tracts, drooling, quidding, bad breath and weight loss.</p>
+<h2>Why more than a routine float</h2>
+<p>Diagnosis is based on a dental exam, history and radiographs, with incisor changes graded 0 to 3. The source does not say whether routine floating is enough; it lists removing feed buildup between teeth as part of care for mild cases and notes there is no way to slow progression. Ask your veterinarian for a dental exam with radiographs if your older horse shows these signs.</p>
+<h2>Treatment and outlook</h2>
+<ul>
+<li>Mild cases: regular care such as feed removal, topical medications, antibiotics, pain management and diet changes.</li>
+<li>Severe cases may need surgical removal of teeth and affected tissue, with anti-inflammatories and antibiotics afterward.</li>
+<li>Most horses improve in quality of life after surgery, and many learn to graze with their lips and tongue.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It lists no author or date and does not explain the cause. See <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a> and <a href="/qa/dental/missing-teeth-causes-and-diet-changes/">diet changes for missing teeth</a>.</p>''',
+  src=['ucdeotrh'], rel=['signs-of-dental-problems-in-horses','common-dental-problems-and-treatment','missing-teeth-causes-and-diet-changes']),
+
+ dict(slug='foul-smelling-nasal-discharge-and-tooth-problems', ids=['VET-QA-0583'], urgent=False,
+  q='Could foul-smelling discharge from one nostril be related to a tooth problem?',
+  title='Foul-Smelling Nasal Discharge From One Nostril: Teeth?',
+  meta='MSD Veterinary Manual: a tooth-root abscess typically causes foul-smelling, one-sided nasal discharge, but other sinus problems can look alike. See your vet.',
+  short='Yes, it can. The MSD Veterinary Manual says tooth root abscesses typically cause foul-smelling nasal discharge and can lead to secondary sinusitis, with one-sided discharge and sometimes facial deformity. Other sinus diseases cause similar signs, so smell and side do not prove a dental cause. Arrange a veterinary exam.',
+  body='''<h2>What the manual says (MSD Veterinary Manual, updated July 2026)</h2>
+<ul>
+<li>Secondary sinusitis can result from a tooth root infection, a fracture or a sinus cyst.</li>
+<li>Tooth root abscesses typically produce a foul-smelling nasal discharge. The teeth most likely involved are, from more to less likely, the first molar, fourth premolar and third premolar.</li>
+<li>Sinus disease commonly causes one-sided discharge that may be pus-containing or bloody, plus facial swelling on one side, tearing from one eye and noisy breathing.</li>
+</ul>
+<h2>Why smell is not proof</h2>
+<p>Primary sinusitis after an upper respiratory infection, ethmoid hematoma (usually in horses over 6) and sinus cysts can cause similar signs, so a dental cause needs a veterinary exam.</p>
+<h2>How a vet investigates</h2>
+<p>Endoscopy of the nasal passage, skull X-rays and CT, and sampling sinus fluid in a sedated standing horse for culture. Treatment of secondary sinusitis involves removing the affected cheek teeth or cysts.</p>
+<h2>What to do</h2>
+<p>The manual gives no specific timing, but one-sided discharge, facial swelling, tearing from one eye and noisy breathing are signs of sinus disorders, so arrange a veterinary evaluation and report the side, smell and any facial swelling. See <a href="/qa/respiratory/causes-of-nasal-discharge-in-horses/">causes of nasal discharge</a> and <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a>.</p>''',
+  src=['msdsinus'], rel=['signs-of-dental-problems-in-horses','common-dental-problems-and-treatment','when-to-call-the-vet-for-eating-problems']),
+])
