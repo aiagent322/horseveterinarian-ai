@@ -166,3 +166,59 @@ HELD.update({
  'VET-QA-0775': 'HISA 30/14-day shockwave rule: HISA text not located; searches returned only state and older rules',
  'VET-QA-0838': 'provider price quotes: named-provider pages not fetched; not publishing prices',
 })
+
+S.update({
+ 'laserhilt': ('Animals 2020;10(8):1327 — Effects of High Intensity Laser Therapy in the Treatment of Tendon and Ligament Injuries in Performance Horses (Siqueira / Zaborski group)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7459490'),
+ 'laserspavin': ('Journal of Equine Veterinary Science 2022 — A Case Series of 11 Horses Diagnosed with Bone Spavin Treated with High Intensity Laser Therapy (Zielińska, Śniegucka, Kiełbowicz)', 'https://pubmed.ncbi.nlm.nih.gov/36470513/'),
+ 'laserled': ('Equine Veterinary Journal 2021;53:143-148 — Effect of infrared and red monochromatic light on equine wound healing (Michanek et al.)', 'https://research.slu.se/en/publications/effect-of-infrared-and-red-monochromatic-light-on-equine-wound-he/'),
+ 'laserback': ('Journal of Equine Veterinary Science 2020;86:102891 — Effects of Low-Level Laser Therapy and Chiropractic Care on Back Pain in Quarter Horses (Donnell, Frisbie, Haussler, Manchon)', 'https://pubmed.ncbi.nlm.nih.gov/32067657/'),
+ 'laserclip': ('Irish Veterinary Journal 2007;60:295-299 — Depth of penetration of low level laser therapy through the equine tendon in vivo (T. Ryan, R. Smith)', 'https://pubmed.ncbi.nlm.nih.gov/21851694/'),
+ 'laserheat': ('Animals 2022;12(10):1253 — Photothermal Effects of High-Intensity Laser Therapy on the Superficial Digital Flexor Tendon Area in Clinically Healthy Racehorses', 'https://mdpi.com/2076-2615/12/10/1253'),
+ 'laserfda': ('FDA — Frequently Asked Questions About Lasers (hazard classes)', 'https://www.fda.gov/radiation-emitting-products/laser-products-and-instruments/frequently-asked-questions-about-lasers'),
+})
+PAGES.extend([
+ dict(slug='laser-and-light-therapy-for-horses-what-studies-show', ids=['VET-QA-0709','VET-QA-0710','VET-QA-0711','VET-QA-0708','VET-QA-0712'], urgent=False,
+  q='What do studies show for laser and LED light therapy in horses (tendons, arthritis, back pain, wounds)?',
+  title='Laser and Light Therapy for Horses: What Studies Show',
+  meta='Small studies suggest pain relief from laser for tendon, hock and back problems, but red and infrared LED did not speed wound healing in one controlled trial.',
+  short='Evidence is small and condition-specific. A 26-horse randomized study found less pain and swelling with high-intensity laser for tendon and ligament injuries, but no change in lesion echogenicity. An 11-horse hock series and a 61-horse back trial were encouraging. An 8-horse wound trial of red and infrared LED found no clinically relevant benefit.',
+  body='''<h2>Tendon and ligament injuries</h2>
+<p>In a randomized study of 26 horses with tendinopathies, high-intensity laser therapy (HILT) was compared with no treatment. The authors reported analgesic and anti-swelling effects, visual lameness reduction and a lower ultrasound lesion percentage, but no difference in change of lesion echogenicity. Pain, swelling, imaging appearance and structural healing are different outcomes, so less pain does not show that the tendon has healed or is ready for unrestricted work.</p>
+<h2>Hock arthritis (bone spavin)</h2>
+<p>A case series of 11 horses with bone spavin (Zielińska and colleagues, 2022) gave each horse 10 HILT sessions over 14 days. Four horses improved by two lameness grades and four by one grade; no horse was sound on the spavin flexion test afterward. With no comparison group, the series cannot separate the treatment effect from other factors, and it does not show cartilage regrowth or a cure.</p>
+<h2>Back pain</h2>
+<p>A randomized trial of 61 competing Quarter Horses with thoracolumbar pain (Donnell and colleagues, 2020) compared laser, chiropractic and combined care. The report states that the low-level laser, as applied in the study, produced significant reductions in back pain, epaxial muscle hypertonicity and trunk stiffness. This supports possible benefit under those conditions, not a promise for every cause of back pain.</p>
+<h2>Wounds and LED light</h2>
+<p>In a randomized, blinded controlled trial (Michanek and colleagues, 2021), eight healthy horses each had a 2 cm wound on each side of the neck; one wound received pulsating red (about 637 nm) and near-infrared (about 956 nm) light and the other served as a control. The results did not indicate any clinically relevant positive effect on healing of those experimental wounds. The finding applies to that device and protocol.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not give a return-to-work time, a dose, or evidence for other devices. Several records of this kind describe a "laser" and an "LED blanket" as interchangeable; these studies do not show that. See <a href="/qa/therapies/laser-light-therapy-safety-heat-and-device-classes/">laser safety, heat and device classes</a>.</p>''',
+  src=['laserhilt','laserspavin','laserback','laserled'], rel=['laser-light-therapy-safety-heat-and-device-classes','how-shockwave-therapy-works-and-what-evidence-shows']),
+
+ dict(slug='laser-light-therapy-safety-heat-and-device-classes', ids=['VET-QA-0718','VET-QA-0706','VET-QA-0713','VET-QA-0714'], urgent=False,
+  q='Is laser therapy safe, does Class 4 mean better, and do clipping or coat affect delivery?',
+  title='Laser Therapy for Horses: Safety, Heat and Laser Classes',
+  meta='FDA laser classes rate hazard, not effectiveness. High-intensity laser raised skin temperature in racehorses, and clipping increased light transmission.',
+  short='FDA laser classes describe hazard, not clinical results. FDA says Class 4 lasers are an immediate skin and eye hazard, including from reflected light. A racehorse study measured a significant skin-temperature rise after high-intensity laser, and an 810 nm study found clipping increased light transmission through the leg.',
+  body='''<h2>Laser classes describe hazard</h2>
+<p>FDA lists Class 3B lasers as an immediate skin hazard from the direct beam and an immediate eye hazard when viewed directly, and Class 4 lasers as an immediate skin and eye hazard from the direct or reflected beam that may also present a fire hazard. These are hazard classes. FDA's table does not rate them for treatment results, so a higher class does not by itself show a better outcome. Effectiveness depends on the device, the condition and how it is applied.</p>
+<h2>Heating the skin</h2>
+<p>A study of clinically healthy racehorses (<em>Animals</em>, 2022) measured the surface temperature over the superficial digital flexor tendon before and just after HILT and found a statistically significant increase. A warm surface does not show healing, and it shows why high-power devices need trained, careful use.</p>
+<h2>Coat, clipping and light delivery</h2>
+<p>In an in vivo study of 17 equine forelimbs using an 810 nm, 500 mW probe (Ryan and Smith, 2007), light reaching a sensor on the opposite side of the tendon was greater after clipping, and after clipping and cleaning with alcohol, than in the unprepared state. Alcohol without clipping did not increase transmission. Transmission was not affected by coat color, and it was associated with leg condition. The result is specific to that setup and is not a general instruction for any device.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not specify protective eyewear, provider qualifications, session costs, or how a given LED product compares with a laser. See <a href="/qa/therapies/laser-and-light-therapy-for-horses-what-studies-show/">what studies show</a>.</p>''',
+  src=['laserfda','laserheat','laserclip'], rel=['laser-and-light-therapy-for-horses-what-studies-show','how-shockwave-therapy-works-and-what-evidence-shows']),
+])
+HELD.update({
+ 'VET-QA-0702': 'PBM definition: no source fetched',
+ 'VET-QA-0703': 'LED blanket vs veterinary laser equivalence: no source fetched',
+ 'VET-QA-0704': 'red vs near-infrared: no source fetched',
+ 'VET-QA-0705': 'heat lamp vs PBM: no source fetched',
+ 'VET-QA-0707': 'cold laser safety: no source fetched',
+ 'VET-QA-0715': 'watts vs dose: no source fetched',
+ 'VET-QA-0716': 'dose-dependent PBM response: no source fetched',
+ 'VET-QA-0717': 'laser eyewear: no source fetched',
+ 'VET-QA-0719': 'FDA animal-device rules: FDA page not located',
+ 'VET-QA-0720': 'provider qualifications: no source fetched',
+ 'VET-QA-0837': 'provider price quotes: not publishing prices',
+})
