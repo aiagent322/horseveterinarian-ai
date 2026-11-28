@@ -184,3 +184,32 @@ PAGES.extend([
 <p>It does not cover international travel, and it does not list every state's rules. See <a href="/qa/infectious/what-is-a-coggins-test/">what a Coggins test is</a> and <a href="/qa/vaccination/vaccines-for-show-and-traveling-horses/">vaccines for show and traveling horses</a>.</p>''',
   src=['psucvi'], rel=['vaccines-for-show-and-traveling-horses','which-vaccines-do-horses-need']),
 ])
+
+
+S.update({
+ 'tuftswell': ('Tufts Veterinary Field Service — Routine & Wellness Care for Horses', 'https://vet.tufts.edu/tufts-veterinary-field-service/services-species/horses/routine-wellness-care-horses'),
+})
+
+PAGES.extend([
+
+ dict(slug='how-often-should-a-horse-have-a-wellness-exam', ids=['VET-QA-0496'], urgent=False,
+  q='How often should my horse have a routine veterinary examination?',
+  title='How Often Should a Horse Have a Wellness Exam?',
+  meta='Tufts Veterinary Field Service suggests a yearly wellness exam for young and adult horses and twice a year for horses over 20. Ask your vet to tailor it.',
+  short='Tufts Veterinary Field Service suggests a wellness physical exam once a year for young and adult horses and twice a year for geriatric horses over 20. Routine care it lists includes annual core vaccines, dental exams, fecal egg counts and an annual Coggins test. Your veterinarian can tailor the schedule to your horse.',
+  body='''<h2>Frequency (Tufts Veterinary Field Service)</h2>
+<ul>
+<li>Young and adult horses: a wellness physical exam once a year.</li>
+<li>Geriatric horses over 20: twice a year.</li>
+</ul>
+<h2>Routine care the page lists</h2>
+<ul>
+<li><strong>Vaccines:</strong> annual core vaccines for rabies, eastern and western equine encephalomyelitis, tetanus and West Nile virus. Show horses may also need flu-rhino and strangles vaccines.</li>
+<li><strong>Dental:</strong> a comprehensive teeth exam at least once or twice a year, and at least two oral exams a year for geriatric horses.</li>
+<li><strong>Parasite control:</strong> a fecal egg count each spring and fall to guide an individualized deworming plan.</li>
+<li><strong>Bloodwork:</strong> an annual Coggins test for equine infectious anemia, and PPID monitoring for geriatric horses.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The page shows no publication date and does not say how risk-based exposure should change the schedule. Ask your veterinarian. See <a href="/qa/vaccination/how-often-do-horses-need-vaccines/">how often horses need vaccines</a> and <a href="/qa/parasites/fecal-egg-counts-and-signs-of-worms/">fecal egg counts</a>.</p>''',
+  src=['tuftswell'], rel=['how-often-do-horses-need-vaccines','which-vaccines-do-horses-need']),
+])

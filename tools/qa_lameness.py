@@ -649,3 +649,55 @@ PAGES.extend([
 <p>This is the professional-version page, so the plan for your horse should come from your veterinarian and farrier. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a> and <a href="/qa/lameness/when-to-call-the-vet-for-hoof-problems/">when to call the vet for hoof problems</a>.</p>''',
   src=['merecknav'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
 ])
+
+
+S.update({
+ 'msdppe': ('MSD Veterinary Manual — Prepurchase Examination of Horses (J. Textor, DVM, PhD; reviewed by A. Boyle, DVM; updated June 2025)', 'https://www.merckvetmanual.com/clinical-pathology-and-procedures/prepurchase-examination-of-horses/overview-of-prepurchase-examination-of-horses'),
+ 'okppe': ('Oklahoma State University Extension — Equine Purchase Examinations (E. Giedt, DVM, MBA)', 'https://extension.okstate.edu/fact-sheets/equine-purchase-examinations.html'),
+ 'kerstiff': ('EQUUS — What to Do About Age-Related Stiffness', 'https://equusmagazine.com/horse-care/agerelated-stiffness-30813'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-a-pre-purchase-exam-includes', ids=['VET-QA-0498'], urgent=False,
+  q='What should a pre-purchase veterinary examination include?',
+  title='What a Pre-Purchase Horse Exam Includes',
+  meta='The MSD Veterinary Manual and Oklahoma State describe a pre-purchase exam: physical, soundness and optional imaging or labs. It is not a pass/fail test.',
+  short='The MSD Veterinary Manual says a basic pre-purchase exam includes identification and age verification, a resting physical exam with an eye exam, and a soundness exam with flexion tests. Radiographs, bloodwork, endoscopy and other tests are add-ons. The exam informs your decision and does not guarantee future soundness.',
+  body='''<h2>Minimum and optional parts</h2>
+<ul>
+<li><strong>Minimum (MSD Veterinary Manual, June 2025):</strong> identification and age verification, a resting physical exam including the eyes, and a soundness exam at the walk and trot with flexion tests unless age or temperament rules them out.</li>
+<li><strong>Add-ons:</strong> radiography, neurologic evaluation, ultrasound, upper airway endoscopy, laboratory testing, and breeding soundness exams for breeding stock.</li>
+<li>Oklahoma State Extension adds health and vaccination history, vital signs, body condition, conformation, hoof testers, a Coggins test and drug screening when indicated.</li>
+</ul>
+<h2>How to prepare</h2>
+<ul>
+<li>Define the horse's intended use and set a budget for extra tests (Oklahoma State).</li>
+<li>Ask the seller for written health, vaccination, deworming and farrier records and any prior imaging.</li>
+<li>Attend the exam and discuss findings privately with the veterinarian.</li>
+</ul>
+<h2>Limits</h2>
+<p>The exam is not a pass/fail test and does not guarantee future soundness. Some conditions, such as myopathy and subclinical neurologic disease, may not be detectable, and a comprehensive exam will find some abnormal findings in almost every horse. The MSD page says the buyer makes the purchase decision.</p>
+<h2>What the sources do not cover</h2>
+<p>Oklahoma State shows no publication date, and the MSD page does not say who arranges the exam. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a>.</p>''',
+  src=['msdppe','okppe'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
+
+ dict(slug='when-stiffness-in-a-horse-needs-a-vet-exam', ids=['VET-QA-0527'], urgent=False,
+  q='How can I tell whether stiffness needs a veterinary examination?',
+  title='When Horse Stiffness Needs a Vet Exam',
+  meta='EQUUS: stiffness that fades within about 15 minutes of work is usually not a concern, but stiffness that lingers or worsens calls for a veterinary exam.',
+  short='EQUUS says older horses often seem stiff when leaving the stall or starting a ride, and stiffness that fades within about 15 minutes of work and does not return is usually not a concern. See your veterinarian if the horse takes longer to loosen up with each ride or never fully loosens up.',
+  body='''<h2>What EQUUS says</h2>
+<ul>
+<li>Inactivity tightens tissues, and inflammatory chemicals can build up in aging joints, so some warm-up stiffness is common in older horses.</li>
+<li>Stiffness that fades within about 15 minutes of work and does not return is usually not a concern.</li>
+<li><strong>See a veterinarian if</strong> the horse takes longer to loosen up with each ride, or the stiffness never fully resolves, even when mild.</li>
+</ul>
+<h2>Management mentioned</h2>
+<p>A veterinarian-developed plan, supplements or medications, more turnout with a friendly herd, and gradual warm-ups. Persistent stiffness most likely points to arthritis, according to the article.</p>
+<h2>When to act sooner</h2>
+<p>Sudden severe stiffness after exercise, sweating, trembling or reluctance to move can be tying-up. See <a href="/qa/exercise/tying-up-immediate-steps-and-recovery/">tying-up: immediate steps</a>.</p>
+<h2>What the source does not cover</h2>
+<p>The article lists no author or date and does not describe diagnostic methods. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes, treatment and outlook</a>.</p>''',
+  src=['kerstiff'], rel=['arthritis-causes-treatment-and-outlook','joint-supplements-for-arthritis']),
+])

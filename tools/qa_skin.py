@@ -550,3 +550,35 @@ PAGES.extend([
 <p>The Horse article was partly paywalled, so its coverage of diagnosis and treatment is not reflected here. Neither page lists products to use.</p>''',
   src=['thehorsetail','ufibh','stabletail'], rel=['common-causes-of-skin-conditions-in-horses','when-to-call-the-vet-for-skin-problems','allergy-testing-for-horses']),
 ])
+
+
+S.update({
+ 'ugasheath': ('University of Georgia Extension Equine Program — Sheath Cleaning for Geldings (A. Best; July 6, 2026)', 'https://equine.caes.uga.edu/?p=470'),
+})
+
+PAGES.extend([
+
+ dict(slug='when-sheath-cleaning-or-a-sheath-problem-needs-a-vet', ids=['VET-QA-0596'], urgent=False,
+  q='When should sheath cleaning or a sheath problem be discussed with a vet?',
+  title='Sheath Cleaning: When to Involve a Vet',
+  meta='University of Georgia Extension: inspect a gelding\'s sheath yearly, and call your vet for swelling, foul odor, difficulty urinating, masses or severe pain.',
+  short='University of Georgia Extension says to inspect a gelding\'s sheath at least once a year and clean every 6 to 12 months if buildup is significant. Call your veterinarian for strong foul odor, swelling or bleeding, unusual discharge, difficulty urinating, masses or lesions, severe pain, or a horse that will not cooperate.',
+  body='''<h2>Why it matters (University of Georgia Extension, July 2026)</h2>
+<ul>
+<li>Smegma and debris build up in the sheath folds, can irritate tissue and cause swelling, and can form a firm "bean" in the urethral fossa near the tip of the penis. A large bean can press on the urethra and interfere with urination.</li>
+<li>Checking lets owners spot problems early, including masses. Early detection of squamous cell carcinoma improves treatment outcomes.</li>
+</ul>
+<h2>How often</h2>
+<p>Inspect at least once a year and clean every 6 to 12 months if significant buildup is present. Some horses produce little, so inspection matters more than frequent cleaning.</p>
+<h2>Call your veterinarian for</h2>
+<ul>
+<li>Strong foul odor, swelling or bleeding, or unusual discharge.</li>
+<li>Difficulty or straining to urinate.</li>
+<li>Masses or lesions, or severe pain during cleaning.</li>
+<li>A horse that will not cooperate. A veterinarian may sedate him.</li>
+</ul>
+<h2>Cautions on the page</h2>
+<p>Wear disposable gloves, use warm water and a soft cloth, avoid harsh soaps, keep your body close to the horse and do not stand directly behind him.</p>
+<p>If straining to urinate is the main sign, see <a href="/qa/exercise/preventing-urinary-problems-in-horses/">urinary problems</a> and call your veterinarian. See also <a href="/qa/skin/when-to-call-the-vet-for-skin-problems/">when to call the vet for skin problems</a>.</p>''',
+  src=['ugasheath'], rel=['when-to-call-the-vet-for-skin-problems','when-a-skin-lump-needs-a-vet-exam']),
+])

@@ -122,3 +122,30 @@ PAGES = [
 <p>The article gives no guidance on when to exercise relative to feeding, and no exercise schedule. Ask your vet what suits a horse with ulcers. See <a href="/conditions/ulcers/">ulcers</a>.</p>''',
   src=['horseulcer'], rel=['signs-a-horse-needs-urgent-veterinary-care','preventing-tying-up-exercise-and-diet']),
 ]
+
+
+S.update({
+ 'rutgersvitals': ('Rutgers Equine Science Center — Taking Your Horse\'s Vital Signs, FS1262 (N. Liburt, K. Malinowski, C. Williams; Nov 2016)', 'https://esc.rutgers.edu/?p=5533'),
+})
+
+PAGES.extend([
+
+ dict(slug='monitoring-a-horses-recovery-after-exercise', ids=['VET-QA-0542'], urgent=False,
+  q='How can I monitor recovery after exercise?',
+  title='Monitoring a Horse\'s Recovery After Exercise',
+  meta='Rutgers: normal temperature is 99-101°F, heart rate 28-48 and resting breathing 8-14 per minute. All should settle quickly after work; call your vet if not.',
+  short='Rutgers Equine Science Center says normal rectal temperature is 99 to 101°F, resting heart rate 28 to 48 beats per minute and resting respiration about 8 to 14 breaths per minute. These rise during exercise and should drop back toward normal fairly quickly afterward. Know your horse\'s resting numbers and call your veterinarian if recovery is slow.',
+  body='''<h2>Normal values (Rutgers fact sheet FS1262, 2016)</h2>
+<ul>
+<li><strong>Temperature:</strong> 99 to 101°F, taken rectally. It rises during and just after exercise and should come back down fairly quickly.</li>
+<li><strong>Heart rate:</strong> 28 to 48 beats per minute for adults. Count for 15 seconds and multiply by 4.</li>
+<li><strong>Respiration:</strong> about 8 to 14 breaths per minute at rest, up to about 120 during intense exercise, slowing toward normal once work stops.</li>
+</ul>
+<h2>What to track</h2>
+<p>Record your horse's resting numbers when he is calm, then compare after work. About four heartbeats per breath is normal, and a changed or reversed ratio may need veterinary attention. A change in these values can signal infection, pain or distress.</p>
+<h2>Call your veterinarian</h2>
+<p>if temperature is abnormal in a resting horse, or if heart rate or breathing stays high long after work. Signs of heat stress, dehydration, colic or tying-up need prompt care. See <a href="/qa/exercise/signs-of-dehydration-in-horses/">signs of dehydration</a> and <a href="/qa/exercise/signs-a-horse-needs-urgent-veterinary-care/">signs of urgent need</a>.</p>
+<h2>What the source does not cover</h2>
+<p>It does not give a specific recovery time after exercise, so ask your veterinarian what to expect for your horse's fitness and workload.</p>''',
+  src=['rutgersvitals'], rel=['signs-of-dehydration-in-horses','signs-a-horse-needs-urgent-veterinary-care','tying-up-immediate-steps-and-recovery']),
+])

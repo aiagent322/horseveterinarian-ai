@@ -425,6 +425,12 @@
   ],
   "navicular-syndrome-diagnosis-and-management": [
    "VET-QA-0579"
+  ],
+  "what-a-pre-purchase-exam-includes": [
+   "VET-QA-0498"
+  ],
+  "when-stiffness-in-a-horse-needs-a-vet-exam": [
+   "VET-QA-0527"
   ]
  },
  "infectious": {
@@ -522,6 +528,9 @@
   ],
   "what-to-do-while-a-horse-is-tested-for-salmonella": [
    "VET-QA-0587"
+  ],
+  "preparing-for-a-new-horse-arrival-and-quarantine": [
+   "VET-QA-0546"
   ]
  },
  "skin": {
@@ -625,6 +634,9 @@
   ],
   "persistent-tail-rubbing-in-horses": [
    "VET-QA-0532"
+  ],
+  "when-sheath-cleaning-or-a-sheath-problem-needs-a-vet": [
+   "VET-QA-0596"
   ]
  },
  "respiratory": {
@@ -939,6 +951,15 @@
   "preparing-to-evacuate-horses-for-fire-or-flood": [
    "VET-QA-0553",
    "VET-QA-0554"
+  ],
+  "introducing-a-new-horse-to-turnout-companions": [
+   "VET-QA-0547"
+  ],
+  "caring-for-a-horse-after-gelding": [
+   "VET-QA-0598"
+  ],
+  "checking-a-leg-bandage-for-tightness-and-problems": [
+   "VET-QA-0601"
   ]
  },
  "neurologic": {
@@ -996,6 +1017,9 @@
   ],
   "exercise-and-routine-for-horses-with-ulcers": [
    "VET-QA-0145"
+  ],
+  "monitoring-a-horses-recovery-after-exercise": [
+   "VET-QA-0542"
   ]
  },
  "parasites": {
@@ -1049,6 +1073,9 @@
   ],
   "health-papers-for-horse-travel-cvi-and-coggins": [
    "VET-QA-0548"
+  ],
+  "how-often-should-a-horse-have-a-wellness-exam": [
+   "VET-QA-0496"
   ]
  },
  "toxic-plants": {
@@ -1186,6 +1213,12 @@
   ],
   "why-is-my-horse-losing-weight-despite-eating": [
    "VET-QA-0511"
+  ],
+  "feeding-and-weight-checks-for-a-miniature-horse": [
+   "VET-QA-0604"
+  ],
+  "can-a-horse-be-fed-without-grain": [
+   "VET-QA-0503"
   ]
  }
 }

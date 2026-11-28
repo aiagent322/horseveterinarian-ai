@@ -485,3 +485,34 @@ PAGES.extend([
 <p>The UC Davis page does not address dedicated equipment specifically or give specific human precautions. Ask your veterinarian for a barn plan. See <a href="/qa/infectious/signs-of-dehydration-in-horses/">signs of dehydration</a>.</p>''',
   src=['cehsalm','msdsalm'], rel=['signs-of-dehydration-in-horses','fever-treatment-and-when-to-call-the-vet','preventing-and-containing-strangles']),
 ])
+
+
+S.update({
+ 'csunewhorse': ('Colorado State University Animal Biosecurity — Selecting a Farm, Arrival, and Quarantine Procedures for Owners', 'https://animalbiosecurity.colostate.edu/horse-selecting-owner/'),
+})
+
+PAGES.extend([
+
+ dict(slug='preparing-for-a-new-horse-arrival-and-quarantine', ids=['VET-QA-0546'], urgent=False,
+  q='How should I prepare before bringing a new horse home?',
+  title='Bringing a New Horse Home: Arrival and Quarantine',
+  meta='Colorado State advises a vaccinated horse with a negative Coggins and a CVI, then a separate quarantine stall and temperature checks every 12 hours.',
+  short='Colorado State University advises that a horse be healthy, vaccinated, have a negative Coggins test and a certificate of veterinary inspection before travel, then go straight to a clean quarantine stall. Take its temperature soon after arrival and every 12 hours, and quarantine for 7 to 30 days depending on risk.',
+  body='''<h2>Before travel (Colorado State University)</h2>
+<ul>
+<li>The horse should be healthy, vaccinated, with a negative Coggins test and a certificate of veterinary inspection (CVI). A CVI only confirms health at the time of the exam.</li>
+<li>Vaccinate at least two to four weeks before the move.</li>
+</ul>
+<h2>On arrival</h2>
+<ul>
+<li>Take the horse directly to a quarantine area: a stall cleaned and disinfected first, 35 to 200 meters from other horses, with no possible direct contact.</li>
+<li>Take the temperature soon after arrival, then every 12 hours.</li>
+<li>Quarantine lasts 7 to 30 days depending on perceived risk.</li>
+<li>Wash hands before touching other horses after handling the newcomer, and use shared exercise areas when others are least likely to be there.</li>
+</ul>
+<h2>Moving to the general population</h2>
+<p>Use a thoroughly cleaned and disinfected stall, and keep disinfecting shared items the horse uses for several days.</p>
+<h2>What the source does not cover</h2>
+<p>The page lists no authors or date, and does not specifically address separate equipment. Call your veterinarian for fever, nasal discharge, cough or diarrhea. See <a href="/qa/infectious/how-to-take-a-horses-temperature/">how to take a temperature</a> and <a href="/qa/vaccination/health-papers-for-horse-travel-cvi-and-coggins/">health papers for travel</a>.</p>''',
+  src=['csunewhorse'], rel=['how-to-take-a-horses-temperature','fever-causes-and-signs','preventing-and-containing-strangles']),
+])

@@ -335,3 +335,51 @@ PAGES.extend([
 <p>It does not give a target weight or a feeding plan. See <a href="/qa/gi/signs-of-malnutrition-in-horses/">signs of malnutrition</a> and <a href="/qa/senior-care/why-is-my-older-horse-losing-weight/">why an older horse loses weight</a>.</p>''',
   src=['petmdweightloss'], rel=['how-to-estimate-your-horses-weight-and-body-condition','how-much-hay-should-a-horse-eat-each-day']),
 ])
+
+
+S.update({
+ 'msumini': ('Michigan State University Extension — Feeding the Miniature Horse, Bulletin E3068 (K. Waite; Oct 19, 2015)', 'https://www.canr.msu.edu/resources/feeding_the_miniature_horse_e3068'),
+ 'horsemini': ('The Horse — Caring for Minis, Donkeys, and Mules (D. Powell, PhD; Sept 3, 2026)', 'https://thehorse.com/1139079/caring-for-minis-donkeys-and-mules/'),
+ 'horseforage': ('The Horse — Do Horses Need Forage in Their Diet? (K. Davison, PhD; July 31, 2023)', 'https://thehorse.com/1122405/do-horses-need-forage-in-their-diet/'),
+})
+
+PAGES.extend([
+
+ dict(slug='feeding-and-weight-checks-for-a-miniature-horse', ids=['VET-QA-0604'], urgent=False,
+  q='How should I plan feeding and weight checks for a miniature horse?',
+  title='Feeding and Weight Checks for a Miniature Horse',
+  meta='Minis are prone to obesity. Michigan State and The Horse advise weighed forage, a target body condition score, regular weight checks and a grazing muzzle.',
+  short='Michigan State University Extension says forage should be the base of a mini\'s diet at no less than 1% of body weight, with a target body condition score of 5 to 6. The Horse notes minis are prone to obesity, which raises the risk of hyperlipemia. Weigh the hay, check weight regularly and use a grazing muzzle if overweight.',
+  body='''<h2>Planning the ration</h2>
+<ul>
+<li><strong>Forage:</strong> at least 1% of body weight (Michigan State, Waite, 2015); an average 200-pound mini needs about 2 to 4 pounds daily. The Horse (Sept 2026) cites 1.5% to 2.0% of body weight, about 3 pounds for a 200-pound mini, and says to weigh the hay.</li>
+<li>Choose fine, soft, leafy hay, and do not feed on the ground, because sand or dirt can cause colic.</li>
+<li>Use grain only if forage does not meet needs, weigh rather than scoop it, and split it into small feedings. A ration balancer adds nutrients with few calories.</li>
+<li>Overweight minis on pasture should wear a grazing muzzle, and access to early spring pasture should be limited to reduce laminitis risk.</li>
+</ul>
+<h2>Weight checks</h2>
+<ul>
+<li>Target a body condition score of 5 to 6 (Michigan State) or 5 (The Horse). Feel for the ribs weekly, especially under a heavy winter coat.</li>
+<li>The Horse says weight tapes can be unreliable and cites a formula from Kentucky Equine Research using girth and body length.</li>
+<li>Keep minis lean from the start, because losing weight is harder than preventing gain.</li>
+</ul>
+<h2>Call your veterinarian</h2>
+<p>if appetite drops or the mini seems stressed or ill, because obesity raises the risk of hyperlipemia, which can be fatal without prompt treatment.</p>
+<p>See <a href="/qa/feeding/how-to-estimate-your-horses-weight-and-body-condition/">weight and body condition</a>.</p>''',
+  src=['msumini','horsemini'], rel=['how-to-estimate-your-horses-weight-and-body-condition','ration-balancers-and-supplements-for-horses','how-much-hay-should-a-horse-eat-each-day']),
+
+ dict(slug='can-a-horse-be-fed-without-grain', ids=['VET-QA-0503'], urgent=False,
+  q='Can my horse meet its nutritional needs without grain?',
+  title='Can a Horse Do Well Without Grain?',
+  meta='The Horse: forage should supply at least 1 lb of dry matter per 100 lb of body weight daily. Ask your vet or nutritionist whether your horse needs grain.',
+  short='The Horse (Karen Davison, PhD, 2023) says forage should supply at least 1 pound of dry matter per 100 pounds of body weight daily, typically 1.5 to 2.5 pounds. The article does not say whether grain is needed. Ask your veterinarian or an equine nutritionist whether forage alone covers your horse.',
+  body='''<h2>What the article says (The Horse, July 2023)</h2>
+<ul>
+<li>Minimum forage: at least 1 lb of dry matter per 100 lb of body weight daily, or 10 lb for a 1,000-lb horse.</li>
+<li>Typical intake: 1.5 to 2.5 lb per 100 lb, or 15 to 25 lb for a 1,000-lb horse.</li>
+<li>Pasture, long-stemmed hay, chopped hay, cubes, pellets and complete pelleted feed all count as forage, and horses can do fine on pelleted hay or a complete pelleted ration that supplies appropriate fiber.</li>
+</ul>
+<h2>What the article does not cover</h2>
+<p>It does not say whether grain or concentrates are needed and does not discuss ration balancers. The author works for a feed manufacturer. Whether forage alone meets a particular horse's needs depends on its hay analysis, workload and condition. See <a href="/qa/feeding/how-to-read-a-hay-analysis/">how to read a hay analysis</a> and <a href="/qa/feeding/ration-balancers-and-supplements-for-horses/">ration balancers</a>.</p>''',
+  src=['horseforage'], rel=['how-to-read-a-hay-analysis','ration-balancers-and-supplements-for-horses','how-much-hay-should-a-horse-eat-each-day']),
+])
