@@ -408,6 +408,9 @@
   ],
   "swollen-joint-or-wound-over-a-joint": [
    "VET-QA-0526"
+  ],
+  "navicular-syndrome-diagnosis-and-management": [
+   "VET-QA-0579"
   ]
  },
  "infectious": {
@@ -717,6 +720,25 @@
   ],
   "what-to-do-if-a-horse-loses-a-shoe": [
    "VET-QA-0522"
+  ],
+  "best-practices-for-horse-hoof-care": [
+   "VET-QA-0326"
+  ],
+  "how-to-choose-a-farrier-and-prepare-for-a-visit": [
+   "VET-QA-0519",
+   "VET-QA-0520"
+  ],
+  "shoes-or-barefoot-for-a-horse": [
+   "VET-QA-0518"
+  ],
+  "thrush-in-horse-hooves": [
+   "VET-QA-0577"
+  ],
+  "white-line-disease-in-horses": [
+   "VET-QA-0578"
+  ],
+  "hoof-wall-cracks-when-to-call": [
+   "VET-QA-0580"
   ]
  },
  "dental": {

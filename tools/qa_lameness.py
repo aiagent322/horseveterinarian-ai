@@ -616,3 +616,36 @@ PAGES.extend([
 <p>The page is about joint infection. It does not list other causes of a swollen joint, such as arthritis or injury, and does not give home care. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a> and the <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">wound guide</a>.</p>''',
   src=['umnjoint'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
 ])
+
+
+S.update({
+ 'merecknav': ('Merck Veterinary Manual — Navicular Syndrome in Horses (V. Moorman, DVM, PhD; full review Jun 2024)', 'https://www.merckvetmanual.com/musculoskeletal-system/disorders-of-the-foot-in-horses/navicular-syndrome-in-horses'),
+})
+
+PAGES.extend([
+
+ dict(slug='navicular-syndrome-diagnosis-and-management', ids=['VET-QA-0579'], urgent=False,
+  q='What does a diagnosis of navicular syndrome mean for my horse?',
+  title='Navicular Syndrome: What a Diagnosis Means',
+  meta='Merck Veterinary Manual: navicular syndrome is a progressive degenerative foot condition. Treatment is palliative with shoeing changes, rest and medication.',
+  short='The Merck Veterinary Manual describes navicular syndrome as a degenerative condition of the structures in the back of the foot, usually causing lameness in both front limbs. Treatment is palliative and lifelong care is often needed. The condition is progressive and the prognosis is guarded to fair.',
+  body='''<h2>What it is</h2>
+<p>Navicular syndrome is a degenerative condition that can affect the navicular bone, the navicular bursa, supporting ligaments and the deep digital flexor tendon. The Merck Veterinary Manual says middle-aged horses are commonly affected, especially American Quarter Horses, Thoroughbreds and warmbloods, and that horses with narrow, upright feet, contracted heels and small frogs are at highest risk. It is almost always in both front feet.</p>
+<h2>Typical signs</h2>
+<ul>
+<li>Front-limb lameness in both limbs, with one usually worse, ranging from mild to severe.</li>
+<li>A shortened stride, shuffling gait or stumbling.</li>
+<li>Heel or frog sensitivity to hoof testers. Owners often mistake it for shoulder pain.</li>
+</ul>
+<h2>How it is diagnosed</h2>
+<p>Diagnosis rests on clinical signs plus imaging. Radiographs may show changes in the navicular bone, but some horses have soft-tissue injuries without visible changes, and MRI gives the most comprehensive view.</p>
+<h2>Management and outlook</h2>
+<ul>
+<li>Treatment is palliative. Conservative options include shoeing changes such as rolling the toe, rest, anti-inflammatory drugs, and joint or bursa injections, sometimes with other therapies.</li>
+<li>Surgical options exist, such as bursoscopy, or nerve removal for horses that fail medical management; lameness often returns within one to two years after nerve removal.</li>
+<li>The condition is progressive, and the manual says prognosis is guarded to fair. Many horses respond but some do not improve over time.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>This is the professional-version page, so the plan for your horse should come from your veterinarian and farrier. See <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a> and <a href="/qa/lameness/when-to-call-the-vet-for-hoof-problems/">when to call the vet for hoof problems</a>.</p>''',
+  src=['merecknav'], rel=['arthritis-causes-treatment-and-outlook','when-to-call-the-vet-for-hoof-problems']),
+])
