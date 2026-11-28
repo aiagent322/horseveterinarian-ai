@@ -950,3 +950,96 @@ HELD.update({
  'VET-QA-0844':'massage prices: not publishing',
  'VET-QA-0840':'chiropractic prices: not publishing',
 })
+
+S.update({
+ 'lhamblin': ('Dose-Response 2011;9(4):602-618 — Biphasic Dose Response in Low Level Light Therapy: An Update (Hamblin)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3315174'),
+ 'lhamblin09': ('Dose-Response 2009;7(4):358-383 — Biphasic Dose Response in Low Level Light Therapy (Huang, Hamblin et al.)', 'https://pmc.ncbi.nlm.nih.gov/articles/2790317/'),
+ 'lmsd': ('MSD Veterinary Manual — Photomedicine Parameters (table)', 'https://www.msdvetmanual.com/multimedia/table/photomedicine-parameters'),
+ 'lmerck': ('Merck Veterinary Manual — Photomedicine Parameters (table)', 'https://www.merckvetmanual.com/multimedia/table/photomedicine-parameters'),
+ 'lmech': ('IEEE J Sel Top Quantum Electron 2016 — Proposed Mechanisms of Photobiomodulation or Low-Level Light Therapy (Hamblin)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5215870/'),
+ 'lledvslaser': ('Photobiomodulation: Lasers vs. light emitting diodes? (review abstract, University of Johannesburg record)', 'https://pure.uj.ac.za/en/publications/photobiomodulation-lasers-vs-light-emitting-diodes/'),
+ 'lledhome': ('Dentistry Journal 2025;13(2):76 — Photobiomodulation LED devices for home use: design, function and potential, a pilot study', 'https://www.mdpi.com/2304-6767/13/2/76/html'),
+ 'llawrence': ('Photobiomodulation as Medicine: Low-Level Laser Therapy for Acute Tissue Injury or Sport Performance Recovery (Lawrence and Sorra)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11503318/'),
+ 'ldrexel': ('Drexel University — Laser Safety: Protective Eyewear', 'https://drexel.edu/facilities/healthsafety/clinical-safety/radsafety/non-ionizing%20radiation/laser%20safety/eyeprotection'),
+ 'liowa': ('University of Iowa Environmental Health and Safety — Laser Safety Glasses, Not just for Looks', 'https://ehs.research.uiowa.edu/safetymatters-laser-safety-glasses-not-just-looks'),
+ 'luri': ('University of Rhode Island Radiation Safety — Laser classification and eyewear selection', 'https://web.uri.edu/radiation/wp-content/uploads/sites/2263/Laser-classification-and-eyewear-selection.pdf'),
+ 'aucd': ('UC Davis Center for Equine Health — Acupuncture in Horses', 'https://ceh.vetmed.ucdavis.edu/node/2936'),
+ 'ausyd': ('University of Sydney Equine Centre Camden — Equine acupuncture', 'https://www.sydney.edu.au/vet-hospital/equine/routine-health/acupuncture.html'),
+ 'avt': ('Virginia-Maryland College of Veterinary Medicine — Equine acupuncture', 'https://vth.vetmed.vt.edu/large-animal-services/equine-services/equine-acupuncture.html'),
+ 'avca': ('VCA clinic page (Delmarva) — Acupuncture', 'https://prd101-cm.vcacanada.com/delmarva/services/alternative-medicine/acupuncture'),
+ 'acivt': ('Essentials of Veterinary Acupuncture (civtedu.org owner guidance page)', 'https://civtedu.org/veterinary-acupuncture'),
+ 'amerck': ('Merck Veterinary Manual — Acupuncture in Veterinary Patients (N. Robinson; contraindications)', 'https://www.merckvetmanual.com/therapeutics/integrative-complementary-and-alternative-veterinary-medicine/acupuncture-in-veterinary-patients'),
+ 'alam': ('Iranian Journal of Veterinary Research 2019;20(1):9-12 — Comparison of first and second acupuncture treatments in horses with chronic laminitis', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6509908'),
+ 'adn': ('PMC12345582 — controlled study of dry needling on trigger points in 98 horses (algometer pressure thresholds, owner scores)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12345582'),
+ 'sdaaep': ('AAEP — Position Statement on the Use of Extracorporeal Shockwave Therapy (ESWT)', 'https://aaep.org/resource/position-statement-on-the-use-of-extracorporeal-shockwave-therapy-eswt/'),
+ 'sdfront': ('Frontiers in Veterinary Science 2025 — Extracorporeal shock wave therapy for equine musculoskeletal disorders: from biological mechanisms to clinical applications', 'https://www.frontiersin.org/articles/10.3389/fvets.2025.1719123/full'),
+ 'sdreview': ('Equine ESWT review (PubMed abstract) — current technology, evidence and clinical applications in horses', 'https://www.pubmed.gov/36210719/'),
+ 'sdsr': ('Animals 2022;12(22):3124 — Systematic review of extracorporeal shockwave therapy in sport and companion animals (Boström et al.)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9686741'),
+ 'sdhorse': ('The Horse — Shock Wave Therapy: uses and benefits', 'https://thehorse.com/1112885/shock-wave-uses-and-benefits/'),
+})
+PAGES.extend([
+ dict(slug='laser-and-led-light-therapy-for-horses-dose-and-safety', ids=['VET-QA-0702','VET-QA-0703','VET-QA-0704','VET-QA-0707','VET-QA-0715','VET-QA-0716','VET-QA-0717','VET-QA-0719','VET-QA-0720'], urgent=False,
+  q='What is photobiomodulation for horses, how do laser and LED devices differ, and what dose and eye-safety issues apply?',
+  title='Laser vs LED Light Therapy for Horses: Dose and Safety',
+  meta='Photobiomodulation uses red or near-infrared light. Watts alone do not define dose, more light is not always better, and eyewear must match the wavelength.',
+  short='Photobiomodulation uses red or near-infrared light from lasers or LEDs. Watts alone do not define dose, more light is not necessarily better, and a device’s wavelength, irradiance and area matter. Class 3B and 4 lasers need wavelength-matched eye protection, and ordinary sunglasses are not a substitute.',
+  body='''<h2>What photobiomodulation is</h2>
+<p>Reviews describe low level light therapy, now called photobiomodulation (PBM), as visible (generally red) or near-infrared light from a laser or LED system, typically between 600 and 1000 nm. The MSD Veterinary Manual says “low level” means light far below the levels that destroy tissue, and that newer high-powered therapy devices delivering power similar to surgical lasers no longer count as low level laser therapy. Therapeutic devices typically use red (630 to 680 nm) or near-infrared (700 to 1100 nm) light. “Cold laser” is another common name for the same approach. A product being labeled PBM does not show it works; for what horse studies found, see <a href="/qa/therapies/laser-and-light-therapy-for-horses-what-studies-show/">laser and light therapy: what studies show</a>.</p>
+<h2>Red versus near-infrared</h2>
+<p>Visible light spans roughly 400 to 700 nm, so red light can be seen and near-infrared light cannot. Tissue absorbs and scatters different wavelengths differently, and a review describes an optical window from about 650 to 1200 nm where light penetrates best. An invisible beam is not harmless: laser safety guidance covers invisible radiation as well as visible, so you cannot tell by looking whether a device is off or safe.</p>
+<h2>Laser versus LED</h2>
+<p>Sources disagree on how much the light source matters. One review argues non-coherent LEDs have proved as efficient as lasers at promoting PBM, and another lists LED advantages such as no laser safety considerations and the ability to light a large area at once. A pilot study of five consumer LED devices found a wide range of wavelengths, output power and irradiance. So an LED blanket cannot be assumed equal to a veterinary laser, or inferior to one: you need the exact wavelength, irradiance, area covered and energy delivered, and I read no equine study comparing an LED blanket with a laser.</p>
+<h2>Watts are not dose</h2>
+<p>Photobiomodulation papers define energy in joules as power in watts multiplied by time in seconds, and irradiance as power per area. The MSD manual says a laser’s power combined with spot size determines power density, and that the specific dose needed to heal tissue and treat pain remains unclear. Delivering a large amount of light to a tiny area increases the risk of excessive heating and tissue burn. Two devices with the same advertised wattage can therefore deliver very different exposures.</p>
+<h2>More light is not necessarily better</h2>
+<p>A frequently cited review describes a biphasic dose response in which low levels of light stimulate tissue repair better than higher levels. That review found it in cell cultures and some animal experiments, and reported no clinical reports of it. Failures in studies have been attributed in part to too little or too much energy or irradiance, so a longer session or a more powerful beam is not automatically better.</p>
+<h2>Eye safety</h2>
+<p>University laser safety guidance requires eye protection with Class 3B and Class 4 lasers. Eyewear must be rated for the laser’s wavelength and have adequate optical density, and the rating is printed on the frame. Glasses that look the right color may not stop the beam, so ordinary sunglasses are not a substitute. I did not read equine-specific guidance on protecting the horse or others in the room.</p>
+<h2>Regulation and providers</h2>
+<p>FDA does not require a 510(k) or premarket approval for animal devices (see <a href="/qa/therapies/pemf-devices-for-horses-fda-status-claims-and-practitioners/">PEMF devices: FDA status</a>), and a cited study supports only the intervention and outcomes it studied. Under the AAEP position, the attending veterinarian decides whether a provider is competent before delegating tasks. Ask about training on the exact device, the laser hazards and the eye protection used.</p>
+<h2>What the sources do not cover</h2>
+<p>I found no source comparing a red heat lamp with photobiomodulation, and no equine laser provider qualification standard, so this page makes no claims on them. It gives no prices.</p>''',
+  src=['lhamblin','lhamblin09','lmsd','lmerck','lmech','lledvslaser','lledhome','llawrence','ldrexel','liowa','luri','pdfda','pdaaep'], rel=['laser-light-therapy-safety-heat-and-device-classes']),
+ dict(slug='acupuncture-and-dry-needling-for-horses-sessions-and-soreness', ids=['VET-QA-0618','VET-QA-0619','VET-QA-0621','VET-QA-0623','VET-QA-0841','VET-QA-0801','VET-QA-0802'], urgent=False,
+  q='Does acupuncture hurt horses, how long and how many sessions are typical, and what do studies say about soreness and twitches in dry needling?',
+  title='Acupuncture and Dry Needling for Horses: Sessions, Soreness',
+  meta='Most horses tolerate acupuncture, sessions run about 20 to 60 minutes, and no visit count is fixed. In a 98-horse study, dry needling caused temporary soreness.',
+  short='Most horses tolerate acupuncture and sessions run about 20 to 60 minutes, but pain relief does not show healing and no number of visits is universal. In a 98-horse dry needling study, pressure tolerance dropped for up to a day or so before improving, and a twitch response was not shown to prove treatment worked.',
+  body='''<h2>Pain relief is not healing</h2>
+<p>An acupuncture education page says acupuncture diminishes pain and that owners should follow advice about rest and activity, because pain is the body’s way of slowing an animal down so it can heal. Less pain after a session therefore does not show the injury has repaired or that the horse is cleared for work. I could not read the International Veterinary Acupuncture Society wording behind this question, so I rely on that page.</p>
+<h2>Does it hurt?</h2>
+<p>UC Davis says acupuncture is well tolerated by most horses. The University of Sydney says the needles are extremely fine, most horses tolerate it very well, and many become relaxed or drowsy. A VCA clinic page says gentle restraint may be needed at the first treatment to minimize discomfort. So most horses accept it, but sources do not say it is always painless.</p>
+<h2>When needling may not suit a horse</h2>
+<p>The Merck Veterinary Manual says acupuncture is generally regarded as safe when done correctly and with appropriate training, but may be contraindicated if the patient cannot stay still enough for needling to be done safely. It says clotting disorders or immune compromise might be contraindications, and that although pregnancy is often considered a contraindication, evidence of serious adverse effects is lacking, even in late pregnancy. I did not read its guidance on infected skin or tumor sites, so this page makes no claim about them. See <a href="/qa/therapies/acupuncture-safety-and-qualifications/">acupuncture safety and qualifications</a>.</p>
+<h2>Session length and number of treatments</h2>
+<p>UC Davis says a session may take 20 to 60 minutes, with 5 to 30 needles left in place for 5 to 30 minutes depending on the condition; Sydney gives the same 20 to 60 minute range. UC Davis says the number of treatments depends on the nature, severity and duration of the problem, that one treatment may be enough for a very acute condition, and that generally three to five are needed for chronic conditions. A small study in horses with chronic laminitis reported more pain relief with continued treatments, while noting the required number is still controversial for lack of objective evidence. A prepaid package of visits does not show its schedule suits your horse.</p>
+<h2>Dry needling: soreness and twitch responses</h2>
+<p>A controlled study enrolled 98 horses with trigger points: 66 were needled once a week for three weeks and 32 were left untreated. Treated horses’ pressure thresholds rose over the three weeks, and owner-rated pain and function scores improved, while controls stayed stable. Immediately after needling, thresholds fell, which the authors read as increased sensitivity; it peaked at 24 hours and was back to baseline by 72 hours. The authors called this post-needling soreness but could not reliably separate it from existing pain, because horses cannot report symptoms and no equine equivalent of the human tools exists.</p>
+<p>The team deliberately triggered local twitch responses in each session. Their number fell over the three weeks, which the authors linked to the pain reduction, and they note it remains debated whether eliciting them is necessary. A twitch therefore does not prove the treatment worked. See also <a href="/qa/therapies/acupressure-and-dry-needling-for-horses-what-studies-show/">acupressure and dry needling studies</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find a readable source on nerve, vessel or organ injury from needling, so this page makes no claim about complication rates. It gives no prices.</p>''',
+  src=['acivt','aucd','ausyd','avca','amerck','alam','adn'], rel=['acupuncture-safety-and-qualifications']),
+ dict(slug='shockwave-for-horses-sedation-side-effects-and-pulse-counts', ids=['VET-QA-0761','VET-QA-0770','VET-QA-0771','VET-QA-0773'], urgent=False,
+  q='Is shockwave therapy the same as PEMF or ultrasound, can it cause pain or bruising, why are horses sedated, and does a higher pulse count mean better treatment?',
+  title='Shockwave for Horses: Sedation, Side Effects, Pulse Counts',
+  meta='Shockwave uses acoustic waves, not electromagnetic fields. Side effects are usually mild, horses are often lightly sedated, and more pulses are unproven.',
+  short='Shockwave uses acoustic waves, unlike PEMF devices that use electromagnetic fields. The AAEP lists pain, reddening and bruising as usually mild side effects. Horses are often lightly sedated to stay still, and no source I read shows that a higher pulse count gives a better treatment.',
+  body='''<h2>Not the same as BEMER, MagnaWave or ultrasound</h2>
+<p>The AAEP position statement describes shockwave therapy as a non-invasive treatment that uses acoustic waves to deliver mechanical energy to musculoskeletal tissues. BEMER and MagnaWave are pulsed electromagnetic field products, covered under <a href="/qa/therapies/pemf-devices-for-horses-fda-status-claims-and-practitioners/">PEMF devices</a>, and therapeutic ultrasound has its own page: <a href="/qa/therapies/therapeutic-ultrasound-for-horses-what-studies-show/">ultrasound for horses</a>. These are different modalities, so evidence for one does not transfer to another.</p>
+<h2>Pain and bruising</h2>
+<p>Yes, they can occur. The AAEP says typical side effects are usually mild and short-lived, including pain, reddening or bruising of the skin, and discomfort during treatment. Serious complications are rare but should be monitored, and the statement describes shockwave as generally considered safe when given by licensed veterinarians. See <a href="/qa/therapies/shockwave-safety-contraindications-and-masking-pain/">shockwave safety and masking pain</a>.</p>
+<h2>Why horses are sedated</h2>
+<p>A Frontiers in Veterinary Science review says horses are typically given mild sedation in clinical practice to prevent excessive movement. An equine ESWT review lists light sedation and restraint, along with hearing protection for people and horses, among measures for safe use. Sedation is a veterinary decision and is not proof that the treatment is painless, since pain is a listed side effect. I read no source setting one sedation plan for every horse.</p>
+<h2>Does a higher pulse count mean a better treatment?</h2>
+<p>No source I read shows that. The Horse reports there is a lack of science-based evidence supporting exact protocols, so veterinarians adjust schedules to the patient and the response. A 2022 systematic review found 27 equine studies and described typical treatment as one to three sessions at one- to three-week intervals, and it concluded that the scientific evidence for clinical effects in horses, dogs and cats is limited, with some promising results for short-term pain relief, ligament problems and osteoarthritis. Comparing packages by pulse count alone ignores the device type, energy and target location.</p>
+<h2>What the sources do not cover</h2>
+<p>I could not read the HISA rule text, so this page makes no claim about racing or workout restrictions after shockwave. It gives no prices.</p>''',
+  src=['sdaaep','sdfront','sdreview','sdsr','sdhorse'], rel=['how-shockwave-therapy-works-and-what-evidence-shows']),
+])
+for k in ['VET-QA-0702','VET-QA-0703','VET-QA-0704','VET-QA-0707','VET-QA-0715','VET-QA-0716','VET-QA-0717','VET-QA-0719','VET-QA-0720','VET-QA-0618','VET-QA-0619','VET-QA-0621','VET-QA-0623','VET-QA-0841','VET-QA-0801','VET-QA-0802','VET-QA-0761','VET-QA-0770','VET-QA-0771','VET-QA-0773']:
+    HELD.pop(k,None)
+HELD.update({
+ 'VET-QA-0705':'laser: red heat lamp vs PBM: no source found',
+ 'VET-QA-0620':'acupuncture: nerve/vessel/organ injury complications: source not readable',
+ 'VET-QA-0775':'shockwave: HISA 30/14-day rule: HISA text not located',
+})

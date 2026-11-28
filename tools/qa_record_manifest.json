@@ -1458,6 +1458,32 @@
    "VET-QA-0658",
    "VET-QA-0659",
    "VET-QA-0661"
+  ],
+  "laser-and-led-light-therapy-for-horses-dose-and-safety": [
+   "VET-QA-0702",
+   "VET-QA-0703",
+   "VET-QA-0704",
+   "VET-QA-0707",
+   "VET-QA-0715",
+   "VET-QA-0716",
+   "VET-QA-0717",
+   "VET-QA-0719",
+   "VET-QA-0720"
+  ],
+  "acupuncture-and-dry-needling-for-horses-sessions-and-soreness": [
+   "VET-QA-0618",
+   "VET-QA-0619",
+   "VET-QA-0621",
+   "VET-QA-0623",
+   "VET-QA-0841",
+   "VET-QA-0801",
+   "VET-QA-0802"
+  ],
+  "shockwave-for-horses-sedation-side-effects-and-pulse-counts": [
+   "VET-QA-0761",
+   "VET-QA-0770",
+   "VET-QA-0771",
+   "VET-QA-0773"
   ]
  }
 }
