@@ -405,3 +405,83 @@ PAGES.extend([
 <p>It does not describe other test methods or give costs. See <a href="/qa/vaccination/health-papers-for-horse-travel-cvi-and-coggins/">health papers for horse travel</a>.</p>''',
   src=['psucoggins'], rel=['fever-causes-and-signs','ehv-1-prevention-and-isolation']),
 ])
+
+
+S.update({
+ 'ufpigeon': ('University of Florida IFAS — Pigeon Fever in Horses, VM185 (S. DeNotta, A. House; Feb 14, 2023)', 'https://ask.ifas.ufl.edu/publication/VM185'),
+ 'aaepphf': ('AAEP — Potomac Horse Fever (Oct 1, 2025)', 'https://aaep.org/resource/potomac-horse-fever/'),
+ 'aaepphfvacc': ('AAEP — Potomac Horse Fever Vaccination Guidelines', 'https://aaep.org/resource/potomac-horse-fever-vaccination-guidelines/'),
+ 'cehsalm': ('UC Davis Center for Equine Health — Salmonellosis', 'https://ceh.vetmed.ucdavis.edu/node/3166'),
+ 'msdsalm': ('MSD Veterinary Manual — Controlling Salmonellosis', 'https://www.msdvetmanual.com/multimedia/table/controlling-salmonellosis'),
+})
+
+PAGES.extend([
+
+ dict(slug='what-is-pigeon-fever-in-horses', ids=['VET-QA-0585'], urgent=False,
+  q='What is pigeon fever, and can an abscess\'s appearance alone identify it?',
+  title='What Is Pigeon Fever in Horses?',
+  meta='University of Florida IFAS: pigeon fever is a bacterial infection causing chest or belly abscesses. Culture confirms it, so have a vet check any new swelling.',
+  short='The University of Florida says pigeon fever is a bacterial infection (Corynebacterium pseudotuberculosis) that most often causes large painful abscesses in the chest or belly. Definitive diagnosis requires culturing the bacteria from an abscess or draining wound, so appearance alone is not enough. Have a veterinarian assess any new swelling.',
+  body='''<h2>What it is (University of Florida IFAS, February 2023)</h2>
+<ul>
+<li>An infection with a soil bacterium that enters through skin wounds, and flies and other insects may also spread it. Birds are not involved.</li>
+<li>Early signs: poor appetite, fever, lethargy, swelling along the chest or belly, and lameness.</li>
+<li>Three forms: external abscesses (the most common, about 90%, usually in the pectoral muscles), internal abscesses (about 8%, with a generally poor prognosis and months of treatment) and ulcerative lymphangitis (least common, with severe limb swelling and lameness).</li>
+</ul>
+<h2>Why a vet should confirm it</h2>
+<p>Definitive diagnosis requires culturing the bacteria from an abscess or draining wound. A blood test helps confirm internal abscesses, and ultrasound can locate abscesses. Veterinary treatment commonly includes antibiotics and lancing and flushing external abscesses, and your veterinarian decides what fits.</p>
+<h2>What to do to limit spread</h2>
+<ul>
+<li>Pus is highly infectious. Collect as much as possible in a waste bag and dispose of it carefully, and collect and dispose of bedding from infected horses.</li>
+<li>Isolate affected horses, ideally on concrete or rubber flooring that can be disinfected, and use fly control.</li>
+<li>Wear gloves. The page says no horse-to-human infections are reported, but human infections have occurred from the sheep strain through wounds exposed to infected material.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It focuses on Florida and gives no dosing. See <a href="/qa/skin/when-to-call-the-vet-for-skin-problems/">when to call the vet for skin problems</a> and <a href="/qa/infectious/fever-causes-and-signs/">fever causes and signs</a>.</p>''',
+  src=['ufpigeon'], rel=['fever-causes-and-signs','fever-treatment-and-when-to-call-the-vet']),
+
+ dict(slug='potomac-horse-fever-signs-and-regional-risk', ids=['VET-QA-0586'], urgent=True,
+  q='What is Potomac horse fever and how should I discuss regional risk with my vet?',
+  title='Potomac Horse Fever: Signs and Regional Risk',
+  meta='AAEP: Potomac horse fever causes fever, diarrhea, colic and laminitis, mostly summer and fall in endemic areas. Ask your vet about local risk and vaccination.',
+  short='The AAEP says Potomac horse fever is a non-contagious infectious disease of horses in endemic areas, usually in summer and fall, with signs that can include high fever, diarrhea, colic and laminitis. A fever may begin 7 to 14 days before colitis. Ask your veterinarian about local risk and whether vaccination makes sense.',
+  body='''<h2>What it is and the signs (AAEP, October 2025)</h2>
+<ul>
+<li>A non-contagious infectious disease caused by Neorickettsia bacteria, affecting horses of all ages and breeds in endemic areas, usually in summer and fall, though cases can occur in any season.</li>
+<li>Highly variable signs: fever up to 107°F that may start 7 to 14 days before colitis, toxic mucous membranes, diarrhea (absent to severe), poor appetite, lethargy, laminitis with or without diarrhea, mild to moderate colic, and swelling of the limbs and belly.</li>
+<li>Pregnant mares can abort from transplacental infection.</li>
+</ul>
+<h2>Talking about regional risk with your vet</h2>
+<ul>
+<li>The AAEP vaccination page says the vaccine is labeled as an aid in prevention and is not labeled to prevent abortion, and reports mortality of 5% to 30%.</li>
+<li>Ask your veterinarian whether Potomac horse fever occurs near you, whether your horse's turnout or travel increases exposure, and whether and when to vaccinate.</li>
+</ul>
+<h2>When to call</h2>
+<p>Call your veterinarian promptly for a horse with fever, diarrhea, colic or signs of laminitis. See <a href="/qa/infectious/how-to-take-a-horses-temperature/">how to take a temperature</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>The AAEP page does not describe transmission, diagnosis or prevention, so we do not state them here. See <a href="/qa/infectious/fever-causes-and-signs/">fever causes and signs</a>.</p>''',
+  src=['aaepphf','aaepphfvacc'], rel=['fever-causes-and-signs','fever-treatment-and-when-to-call-the-vet','how-to-take-a-horses-temperature']),
+
+ dict(slug='what-to-do-while-a-horse-is-tested-for-salmonella', ids=['VET-QA-0587'], urgent=True,
+  q='What should a barn do while a horse is being assessed for possible salmonellosis?',
+  title='Possible Salmonella in a Horse: Barn Steps While Testing',
+  meta='UC Davis and MSD: isolate a horse with diarrhea, have the vet test it, and disinfect shared equipment. Salmonella can also affect people. Call your vet now.',
+  short='UC Davis Center for Equine Health advises isolating affected horses and following biosecurity protocols, and the MSD Veterinary Manual advises isolating an ill horse and having your veterinarian examine and test it. UC Davis lists disinfecting shoes and equipment and says the bacteria can cause diarrhea in people as well as horses.',
+  body='''<h2>What to do now</h2>
+<ul>
+<li>Call your veterinarian and isolate the horse while the cause is investigated (UC Davis; MSD Veterinary Manual).</li>
+<li>Disinfect shoes and equipment that were shared. UC Davis names accelerated hydrogen peroxide products and 2% Virkon-S as effective against Salmonella.</li>
+<li>Do not let horses eat off the ground at shows and events, and keep new horses on the premises for at least 3 weeks before they interact with residents.</li>
+</ul>
+<h2>Why it matters</h2>
+<ul>
+<li>Salmonella spreads through contaminated feed or water, direct contact with infected horses, and surfaces contaminated with manure. Mice, chickens, pigeons and wildlife can also be sources.</li>
+<li>Some horses shed the bacteria without signs, and stress can trigger illness in them.</li>
+<li>Adults may have diarrhea, fever, lethargy, poor appetite and colic. The disease can cause diarrhea in people as well as horses.</li>
+</ul>
+<h2>Testing</h2>
+<p>UC Davis says diagnosis is based on clinical signs, low white blood cell counts and fecal culture, with PCR identifying the bacteria more quickly. Multiple fecal samples may be needed because shedding is intermittent.</p>
+<h2>What the sources do not cover</h2>
+<p>The UC Davis page does not address dedicated equipment specifically or give specific human precautions. Ask your veterinarian for a barn plan. See <a href="/qa/infectious/signs-of-dehydration-in-horses/">signs of dehydration</a>.</p>''',
+  src=['cehsalm','msdsalm'], rel=['signs-of-dehydration-in-horses','fever-treatment-and-when-to-call-the-vet','preventing-and-containing-strangles']),
+])

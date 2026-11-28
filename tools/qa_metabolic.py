@@ -352,3 +352,108 @@ PAGES = [
 <p>Ask your veterinarian which test fits your horse and when to repeat it, and call if laminitis signs appear. Horses can have EMS at a healthy body condition, so a normal weight does not remove the need to monitor. See <a href="/qa/metabolic/long-term-management-of-ems/">long-term EMS management</a> and <a href="/qa/metabolic/is-endocrine-treatment-working-or-worsening/">is treatment working</a>.</p>''',
   src=['horseems'], rel=['long-term-management-of-ems','how-ems-is-diagnosed','is-endocrine-treatment-working-or-worsening']),
 ]
+
+
+S.update({
+ 'umngraze': ('University of Minnesota Extension — Grazing horses prone to laminitis (K. Martinson; reviewed 2023)', 'https://extension.umn.edu/horse-nutrition/grazing-horses-prone-laminitis'),
+ 'msulam': ('Michigan State University Veterinary Medical Center — Laminitis: Symptoms and Prevention', 'https://cvm.msu.edu/hospital/services/equine-services/for-owners/general-conditions-and-seeing-your-vet/laminitis/symptoms-and-prevention'),
+ 'umnemscush': ('University of Minnesota Equine Genetics and Genomics Laboratory — EMS vs. PPID (Cushing\'s)', 'https://vetmed.umn.edu/equine/research/equine-genetics-and-genomics-laboratory/projects/equine-metabolic-syndrome/ems-vs-cushings'),
+ 'horsemetabolic': ('The Horse — Understanding the Different Types of Equine Metabolic Problems (C. Lowndes, DVM; April 2, 2026)', 'https://thehorse.com/1143220/understanding-the-different-types-of-equine-metabolic-problems/'),
+ 'vglhypp': ('UC Davis Veterinary Genetics Laboratory — HYPP test', 'https://vgl.ucdavis.edu/test/hypp'),
+ 'vglpssm1': ('UC Davis Veterinary Genetics Laboratory — PSSM1 test', 'https://vgl.ucdavis.edu/test/pssm1'),
+ 'cehpssm': ('UC Davis Center for Equine Health — Polysaccharide Storage Myopathy (PSSM)', 'https://ceh.vetmed.ucdavis.edu/node/3041'),
+})
+
+PAGES.extend([
+
+ dict(slug='can-a-horse-with-a-laminitis-history-go-back-on-pasture', ids=['VET-QA-0524'], urgent=False,
+  q='Can a horse with a history of laminitis return to pasture?',
+  title='Can a Horse With a Laminitis History Return to Pasture?',
+  meta='University of Minnesota: horses that have foundered before should have limited or no grazing and need veterinary approval before returning to pasture.',
+  short='University of Minnesota Extension lists horses that have foundered before as prone to laminitis and says they should have limited or no grazing, with veterinary approval before grazing. Michigan State University says to restrict horses with a laminitis history from grass pastures to prevent recurrence. Work out a grazing plan with your veterinarian.',
+  body='''<h2>What the sources say</h2>
+<ul>
+<li><strong>University of Minnesota Extension (reviewed 2023):</strong> susceptible horses, including those that have foundered before, should have limited grazing or none. For extremely sensitive horses there is no completely safe time to graze. Veterinary approval is needed before grazing a horse with prior laminitis.</li>
+<li><strong>Michigan State University:</strong> restrict horses with a previous history of laminitis from grass pastures to prevent recurrence.</li>
+</ul>
+<h2>If grazing is allowed</h2>
+<ul>
+<li>Minnesota suggests grazing between 3 a.m. and 10 a.m., when plant sugars are lowest, and avoiding grazing during plant stress such as drought or temperatures below 40°F.</li>
+<li>Cool spring and fall weather can cause plants to store sugar, and sugar tends to peak after a hard freeze and during drought.</li>
+<li>Use a grazing muzzle if grazing is the horse's main exercise, and control weeds in dry lots.</li>
+<li>Work with a veterinarian and a nutritionist to manage susceptible horses.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>They do not say how to judge whether your horse's hooves are ready or how long to wait after an episode, which is a veterinary decision. See <a href="/qa/lameness/preventing-laminitis-and-founder/">preventing laminitis and founder</a> and <a href="/qa/metabolic/long-term-management-of-ems/">long-term EMS management</a>.</p>''',
+  src=['umngraze','msulam'], rel=['signs-of-laminitis-in-endocrine-disease','long-term-management-of-ems','diet-for-ems-and-insulin-resistance']),
+
+ dict(slug='ppid-vs-insulin-dysregulation-and-ems', ids=['VET-QA-0536'], urgent=False,
+  q='How do PPID and insulin dysregulation differ?',
+  title='PPID vs Insulin Dysregulation and EMS',
+  meta='PPID is a pituitary hormone disease of older horses; insulin dysregulation is abnormal insulin response central to EMS. A horse can have both. Ask your vet.',
+  short='PPID is a hormonal disease of the pituitary gland, usually in older horses. Insulin dysregulation is an abnormal insulin response that raises laminitis risk and can occur alone or alongside EMS or PPID. The University of Minnesota says both can occur together, so horses with regional fat and laminitis should be tested for both.',
+  body='''<h2>Definitions (The Horse, April 2026; University of Minnesota)</h2>
+<ul>
+<li><strong>PPID:</strong> a hormonal disease of the pituitary gland, usually seen in older horses. Signs pointing to PPID include late-winter coat shedding, increased thirst and urination, and muscle wasting.</li>
+<li><strong>Insulin dysregulation (ID):</strong> abnormal insulin responses that raise the horse's risk of laminitis. It can occur on its own or alongside EMS or PPID.</li>
+<li><strong>Equine metabolic syndrome (EMS):</strong> a metabolic disorder linked to obesity and insulin problems, usually appearing in horses younger than about 15.</li>
+</ul>
+<h2>Why the difference matters</h2>
+<ul>
+<li>Both PPID and EMS can involve regional fat deposits, insulin resistance and laminitis.</li>
+<li>Minnesota says horses with regional fat and laminitis should be tested for PPID as well as EMS, especially those over 15. If PPID is ruled out, the insulin resistance can be attributed to EMS.</li>
+<li>Both conditions can occur together, and some horses with EMS later develop PPID.</li>
+<li>Minnesota notes tests should avoid August through November, when healthy horses can give false positives for PPID.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>Neither page gives specific testing steps or treatment doses. See <a href="/qa/metabolic/how-ppid-is-diagnosed/">how PPID is diagnosed</a> and <a href="/qa/metabolic/how-ems-is-diagnosed/">how EMS is diagnosed</a>.</p>''',
+  src=['horsemetabolic','umnemscush'], rel=['how-ppid-is-diagnosed','how-ems-is-diagnosed','signs-of-ppid-cushings','signs-of-ems-and-insulin-resistance']),
+
+ dict(slug='hypp-test-results-and-what-they-mean', ids=['VET-QA-0591'], urgent=False,
+  q='What does an HYPP test result mean for care of a Quarter Horse or related breed?',
+  title='HYPP Test Results: What N/N, N/H and H/H Mean',
+  meta='UC Davis VGL: N/N is unaffected, N/H can show episodes and H/H is usually more severe. Diet, routine and your vet matter. Know the signs and plan ahead.',
+  short='The UC Davis Veterinary Genetics Laboratory says N/N horses are unaffected, N/H horses can show episodes of muscle tremors, weakness or collapse, and H/H horses are typically more severely affected. Management centers on limiting high-potassium feeds, consistent feeding and exercise, and working with your veterinarian.',
+  body='''<h2>What the results mean (UC Davis Veterinary Genetics Laboratory)</h2>
+<ul>
+<li><strong>N/N:</strong> unaffected, and cannot pass the variant to offspring.</li>
+<li><strong>N/H:</strong> can show episodes, and passes the variant to about 50% of offspring.</li>
+<li><strong>H/H:</strong> typically more severely affected, and passes the variant to all offspring.</li>
+<li>The variant is autosomal dominant and is traced to descendants of the Quarter Horse sire Impressive. Signs may first appear at about three to seven years of age or later.</li>
+</ul>
+<h2>Signs of an episode</h2>
+<p>Muscle tremors, weakness or collapse, loud breathing from upper airway muscle paralysis, and rarely sudden death after a severe attack. Triggers include stress, diet changes, fasting, anesthesia, illness and transport. Horses stay alert during attacks and usually appear normal afterward, and episodes are often mistaken for colic, seizures or tying-up.</p>
+<h2>Management points on the page</h2>
+<ul>
+<li>Limit high-potassium feeds such as alfalfa, molasses and soybean products, and feed timothy or Bermuda hay, grains or beet pulp instead.</li>
+<li>Feed several smaller meals on a consistent schedule, with regular exercise and access to a large paddock or pasture.</li>
+<li>The page suggests 0.6% to 1.5% total dietary potassium if problems continue. Ask your veterinarian before changing the diet.</li>
+<li>Medications such as acetazolamide or hydrochlorothiazide may help, but some breed registries restrict their use. Tell your veterinarian before anesthesia, and water horses frequently while hauling.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It shows no date and does not give registry rules. See <a href="/qa/metabolic/diet-for-ems-and-insulin-resistance/">diet for metabolic horses</a> and <a href="/qa/metabolic/common-causes-of-lethargy-in-horses/">causes of lethargy</a>.</p>''',
+  src=['vglhypp'], rel=['common-causes-of-lethargy-in-horses','when-to-call-the-vet-for-a-lethargic-horse']),
+
+ dict(slug='pssm1-test-and-tying-up', ids=['VET-QA-0592'], urgent=False,
+  q='What does PSSM1 testing establish, and how does it relate to tying-up?',
+  title='PSSM1 Test: What It Shows and How It Relates to Tying-Up',
+  meta='UC Davis: the PSSM1 test finds the GYS1 variant but does not explain every case of tying-up. Other causes must be ruled out with your veterinarian.',
+  short='UC Davis says the PSSM1 test shows whether a horse carries the GYS1 variant that causes a glycogen storage muscle disease. One copy can cause disease. A negative result does not rule out all tying-up, because PSSM2 has no validated DNA test and other causes such as malignant hyperthermia must be ruled out.',
+  body='''<h2>What the test establishes</h2>
+<ul>
+<li>Whether the horse carries the PSSM1 variant (GYS1 gene), which causes a glycogen storage muscle disease. It is autosomal dominant, so one copy can cause disease.</li>
+<li><strong>N/N:</strong> no PSSM1, and the variant cannot be passed on. <strong>N/PSSM1:</strong> carries the variant, may show signs, and passes it to about 50% of offspring. <strong>PSSM1/PSSM1:</strong> may be more severely affected and passes it to all offspring (UC Davis Veterinary Genetics Laboratory).</li>
+</ul>
+<h2>Signs and relation to tying-up</h2>
+<p>Signs include muscle soreness, weakness, skin twitching, sweating and reluctance to move, and can progress to muscle atrophy and acute muscle breakdown. The UC Davis Center for Equine Health describes episodes of "tying up" with muscle stiffness and tremors. Diet and exercise affect whether signs appear.</p>
+<h2>What the test does not show</h2>
+<ul>
+<li>PSSM1 does not explain all excess muscle glycogen. PSSM2 has no scientifically validated DNA test, and a muscle biopsy assesses it.</li>
+<li>Other tying-up causes such as malignant hyperthermia, glycogen branching enzyme deficiency and myosin heavy chain myopathy must be ruled out. Malignant hyperthermia may be associated with more severe PSSM1 signs, so results are interpreted together.</li>
+</ul>
+<h2>Management (UC Davis Center for Equine Health)</h2>
+<p>There is no cure. The page recommends keeping nonstructural carbohydrates below 12% of the diet, low-NSC grass hay and a ration balancer, and daily exercise. About 50% of PSSM1 horses improve with diet alone. Ask your veterinarian to build the plan.</p>
+<h2>What the sources do not cover</h2>
+<p>Neither page carries a date. See <a href="/qa/metabolic/diet-for-ems-and-insulin-resistance/">diet for insulin-resistant horses</a> and <a href="/qa/metabolic/exercise-for-insulin-resistant-horses/">exercise for metabolic horses</a>.</p>''',
+  src=['vglpssm1','cehpssm'], rel=['diet-for-ems-and-insulin-resistance','exercise-for-insulin-resistant-horses']),
+])

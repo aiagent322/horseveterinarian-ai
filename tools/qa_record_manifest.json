@@ -264,6 +264,18 @@
   "monitoring-insulin-in-horses-with-ems": [
    "VET-QA-0262",
    "VET-QA-0260"
+  ],
+  "can-a-horse-with-a-laminitis-history-go-back-on-pasture": [
+   "VET-QA-0524"
+  ],
+  "ppid-vs-insulin-dysregulation-and-ems": [
+   "VET-QA-0536"
+  ],
+  "hypp-test-results-and-what-they-mean": [
+   "VET-QA-0591"
+  ],
+  "pssm1-test-and-tying-up": [
+   "VET-QA-0592"
   ]
  },
  "lameness": {
@@ -499,6 +511,15 @@
   ],
   "what-is-a-coggins-test": [
    "VET-QA-0549"
+  ],
+  "what-is-pigeon-fever-in-horses": [
+   "VET-QA-0585"
+  ],
+  "potomac-horse-fever-signs-and-regional-risk": [
+   "VET-QA-0586"
+  ],
+  "what-to-do-while-a-horse-is-tested-for-salmonella": [
+   "VET-QA-0587"
   ]
  },
  "skin": {
@@ -873,6 +894,9 @@
    "VET-QA-0069",
    "VET-QA-0070",
    "VET-QA-0109"
+  ],
+  "managing-a-horse-with-reduced-vision": [
+   "VET-QA-0529"
   ]
  },
  "wounds": {
@@ -940,6 +964,12 @@
   ],
   "travel-comfort-and-stress-reduction": [
    "VET-QA-0238"
+  ],
+  "what-is-epm-and-why-an-abnormal-gait-is-not-a-diagnosis": [
+   "VET-QA-0590"
+  ],
+  "when-to-investigate-repeated-headshaking": [
+   "VET-QA-0593"
   ]
  },
  "exercise": {

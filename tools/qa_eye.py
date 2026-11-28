@@ -262,3 +262,30 @@ PAGES = [
 <p><strong>Call your veterinarian</strong> for any eye injury, even a minor-looking one; move the horse to a quiet, sheltered place, and do not remove an embedded object or use leftover medication (EQUUS). See the <a href="/emergency/eye-injury/">eye injury emergency guide</a> and <a href="/qa/eye/signs-of-serious-eye-problems/">signs of serious eye problems</a>.</p>''',
   src=['equusprev','liveye'], rel=['signs-of-serious-eye-problems','watery-eye-vet-exam-and-treatment','common-treatments-for-eye-problems']),
 ]
+
+
+S.update({
+ 'kerblind': ('Kentucky Equine Research — Keeping a Blind Horse', 'https://ker.com/?p=12754'),
+})
+
+PAGES.extend([
+
+ dict(slug='managing-a-horse-with-reduced-vision', ids=['VET-QA-0529'], urgent=False,
+  q='How can management be adapted for a horse with reduced vision?',
+  title='Managing a Horse With Reduced Vision or Blindness',
+  meta='Kentucky Equine Research: remove hazards, teach a new enclosure by leading the horse, use sound cues, and pair him with a quiet companion. Ask your vet first.',
+  short='Kentucky Equine Research says a horse that becomes blind can often be kept safe and healthy with a few changes: remove hazards, lead him around a new enclosure, keep key features close together near a fence line, use sound cues and a quiet buddy horse, and talk to him as you work. Have a veterinarian assess the cause and remaining vision first.',
+  body='''<h2>Start with the eye exam</h2>
+<p>Have a veterinarian assess the cause and comfort of the eyes and how much vision remains before changing management. Sudden vision loss or a painful eye needs prompt veterinary care. See <a href="/qa/eye/signs-of-serious-eye-problems/">signs of serious eye problems</a>.</p>
+<h2>Management tips (Kentucky Equine Research)</h2>
+<ul>
+<li><strong>Hazards:</strong> check fences and run-in sheds for sturdiness, remove loose wires and splintered wood, keep the ground clear, and trim tree branches.</li>
+<li><strong>New surroundings:</strong> lead him around to learn the size of the enclosure, the ground contour, and where water, shelter and the salt block are. Place key features close together near a fence line so he can use the fence as a guide, and use sound cues such as a wind chime near the water trough.</li>
+<li><strong>Companions:</strong> avoid large groups but do not isolate him. Pair him with a quiet buddy horse, with a bell on the buddy's halter or neck strap.</li>
+<li><strong>Handling:</strong> talk to him when leading, grooming and turning out, keep a hand on him when moving around him, and watch him pass through gates and doorways.</li>
+<li><strong>Face protection:</strong> leave the long whiskers around the ears, eyes and muzzle, and consider foam noodles or sheepskin shadow rolls on a fly mask if he bumps his face.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The page lists no author or date and does not discuss keeping feed and water in consistent places. See <a href="/qa/eye/cloudy-eye-causes-and-vision/">cloudy eye causes and vision</a>.</p>''',
+  src=['kerblind'], rel=['signs-of-serious-eye-problems','cloudy-eye-causes-and-vision','can-corneal-ulcers-cause-blindness']),
+])
