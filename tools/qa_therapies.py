@@ -272,3 +272,90 @@ for k in ['VET-QA-0628','VET-QA-0629','VET-QA-0631','VET-QA-0634','VET-QA-0820',
 for k in ['VET-QA-0721','VET-QA-0724','VET-QA-0725','VET-QA-0726','VET-QA-0727','VET-QA-0728','VET-QA-0826','VET-QA-0827','VET-QA-0828','VET-QA-0829','VET-QA-0830','VET-QA-0831','VET-QA-0832','VET-QA-0833','VET-QA-0834']:
     HELD[k]='MagnaWave: manufacturer guidance/FDA/absence-of-evidence claim; no source fetched'
 for k in ['VET-QA-0835','VET-QA-0836']: HELD[k]='MagnaWave prices/packages: not publishing'
+
+S.update({
+ 'merckmanual': ('Merck Veterinary Manual — Manual Therapy in Veterinary Patients (Massage, Chiropractic Therapy), N. Robinson; reviewed Sept 2022, modified Mar 2026', 'https://www.merckvetmanual.com/management-and-nutrition/complementary-and-alternative-veterinary-medicine/manual-therapy'),
+ 'sr2021manip': ('Animals 2021;11(10):2787 — A Systematic Review of Musculoskeletal Mobilization and Manipulation Techniques Used in Veterinary Medicine (K. Haussler et al.)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8532674'),
+ 'chirolorello': ('Equine Veterinary Journal — Chiropractic effects on stride parameters and heart rate during exercise in sport horses (O. Lorello et al.; 38 hunter-jumpers)', 'https://pubmed.ncbi.nlm.nih.gov/38176911'),
+ 'chirohaussler': ('Haussler et al. — Efficacy of spinal manipulation and mobilisation on trunk flexibility and stiffness in horses: a randomised clinical trial (24 ridden horses)', 'https://agris.fao.org/search/ru/records/65de4df9b766d82b18fd03ee'),
+ 'chiroaaep': ('AAEP Proceedings 2018 — chiropractic evaluation and treatment of horses, Contraindications section', 'https://pubs.aaep.org/0A4370h/64thAnnCon2018/html/331.html'),
+ 'sr2022soft': ('Animals 2022;12(11):1440 — Systematic Review of CAVM in Sport and Companion Animals: Soft Tissue Mobilization (A. Bergh et al.)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9179335'),
+ 'massprot': ('Equine Veterinary Journal Supplement 2011 — The relationship between massage to the equine caudal hindlimb muscles and hindlimb protraction (Royal Veterinary College; 8 horses)', 'https://pubmed.ncbi.nlm.nih.gov/21059081'),
+ 'masscort': ('Animals 2025;15(6):789 — Effect of Massage on Stress Indicators in Recreational Horses: A Pilot Study (E. Jastrzębska et al.)', 'https://pubmed.ncbi.nlm.nih.gov/40150318/'),
+})
+PAGES.extend([
+ dict(slug='chiropractic-for-horses-what-studies-show', ids=['VET-QA-0643','VET-QA-0645','VET-QA-0646','VET-QA-0647','VET-QA-0649'], urgent=False,
+  q='What is equine chiropractic and what do studies show about back pain, flexibility and ridden work?',
+  title='Chiropractic for Horses: What Studies Show',
+  meta='Equine chiropractic uses a quick, small thrust at a joint. Evidence quality varies; one trial found riders felt better work but stride measures did not change.',
+  short='Animal chiropractic usually means a high-velocity, low-amplitude thrust. A 2021 systematic review found large variability in the quality of evidence for pain, stiffness and muscle tightness in horses. A 24-horse trial found more passive trunk movement, and a 38-horse trial found riders perceived better work but stride measures did not change.',
+  body='''<h2>What an adjustment is</h2>
+<p>The Merck Veterinary Manual says terms like animal chiropractic and animal adjusting usually refer to a technique called high-velocity, low-amplitude thrusting. The 2021 systematic review defines manipulation as a non-repetitive, high-velocity, low-amplitude thrust at spinal or limb joints. Massage works on soft tissue and is a different method, so evidence for one does not carry over to the other.</p>
+<h2>Strength of the evidence</h2>
+<p>A 2021 systematic review (Haussler and colleagues, <em>Animals</em>) included 14 articles, 13 on horses and one on dogs, with seven cohort studies and seven randomized trials. It reported large variability in the quality of evidence for treating pain, stiffness and muscle hypertonicity in horses. Questions about indications and dosing remained open. This does not support a cure claim for back pain.</p>
+<h2>Flexibility (24 ridden horses)</h2>
+<p>A randomized trial from Colorado State University (Haussler and colleagues) assessed 24 actively ridden horses weekly for three weeks, with 12 treated and 12 controls. Spinal manipulation increased dorsoventral trunk displacement and applied force, which the authors read as greater passive spinal flexibility. They concluded that further research is needed on horses with objective measures of back pain, stiffness and poor performance.</p>
+<h2>Ridden work (38 hunter-jumpers)</h2>
+<p>In a blinded randomized crossover trial (Lorello and colleagues, <em>Equine Veterinary Journal</em>), 38 horses ridden in the hunter-jumper discipline were tested before and after chiropractic or sham treatment. Stride length, rate, symmetry and heart rate showed no significant change, but riders perceived a positive effect on the quality of the ridden work. A rider's impression and a measured stride difference are separate outcomes.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not show correction of kissing spines, cures for colic, ulcers or fertility, how often to treat, or when to resume riding. See <a href="/qa/therapies/chiropractic-for-horses-safety-and-limits/">chiropractic safety and limits</a> and <a href="/qa/therapies/laser-and-light-therapy-for-horses-what-studies-show/">the 61-horse laser and chiropractic back trial</a>.</p>''',
+  src=['merckmanual','sr2021manip','chirohaussler','chirolorello'], rel=['chiropractic-for-horses-safety-and-limits','massage-for-horses-what-studies-show']),
+
+ dict(slug='chiropractic-for-horses-safety-and-limits', ids=['VET-QA-0644','VET-QA-0652','VET-QA-0653','VET-QA-0654'], urgent=False,
+  q='Can a chiropractic adjustment injure a horse, does the spine go out of place, and when should it be avoided?',
+  title='Equine Chiropractic: Risks, Limits and When to Avoid It',
+  meta='Merck warns thrusts can injure weakened animals and calls out-of-place claims unsubstantiated. Avoid with fractures, infection or acute soft tissue injury.',
+  short='The Merck Veterinary Manual says chiropractic thrusts are not always harmless and even milder ones can injure animals weakened by age, joint disease, low bone density or cancer. It calls claims that spinal bones move out of place unsubstantiated. AAEP proceedings advise against chiropractic with fractures, infections and neoplasia.',
+  body='''<h2>Can an adjustment injure a horse?</h2>
+<p>Yes. The Merck Veterinary Manual says a heavy-handed individual can seriously harm an animal, and even milder thrusts can injure animals weakened by age, joint pathology, osteopenia or neoplasia. Injuries usually arise from trauma to the spinal cord or brain involving blood vessels, discs or nervous tissue. The manual does not give a complication rate for horses.</p>
+<h2>Does the spine go out of place?</h2>
+<p>Merck says claims that spinal joints or other bones move out of place remain unsubstantiated. It also notes that horse vertebrae are large and surrounded by thick layers of muscle, tendon and ligament, which suggests that thrusts cannot actually reposition bones. Restricted motion is not the same as a bone being displaced.</p>
+<h2>Mallets and blocks</h2>
+<p>The manual describes more violent and less sophisticated methods applied to horses, which may incorporate mallets and blocks of wood. It also says limited or no data from well-designed studies support chiropractic for conditions advocates have claimed it treats.</p>
+<h2>When not to use it</h2>
+<p>AAEP proceedings (2018) state that chiropractic is not a cure-all and is not suggested for horses with fractures, infections, neoplasia, metabolic disorders or non-mechanical joint disorders, and is usually contraindicated in acute soft tissue injury. Horses with neurological disease need full evaluation to assess risk and benefit first. Ask your veterinarian to examine the horse before any adjustment.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not cover practitioner credentials, state law, costs, sedation or return-to-work timing. See <a href="/qa/therapies/chiropractic-for-horses-what-studies-show/">what studies show</a>.</p>''',
+  src=['merckmanual','chiroaaep'], rel=['chiropractic-for-horses-what-studies-show','massage-for-horses-what-studies-show']),
+
+ dict(slug='massage-for-horses-what-studies-show', ids=['VET-QA-0729','VET-QA-0730','VET-QA-0731','VET-QA-0732','VET-QA-0734'], urgent=False,
+  q='What is equine massage, and what does research show about movement and relaxation?',
+  title='Massage for Horses: What Research Shows',
+  meta='A 2022 review found equine massage research too weak for clear conclusions. Small studies saw more hindlimb reach and lower cortisol after massage.',
+  short='Equine massage uses strokes, kneading, friction and percussion on soft tissue. A 2022 review found 11 massage or stretching studies, none at low risk of bias, and concluded the evidence is too weak for clear conclusions. A small crossover trial of eight horses found more hindlimb protraction after massage.',
+  body='''<h2>What it is</h2>
+<p>The Merck Veterinary Manual describes Swedish massage as including stroking and gliding, percussion, kneading and friction. Myofascial release is one of the soft-tissue techniques adapted from osteopathic manual medicine, in direct and indirect forms. A technique's name does not show that it removes adhesions or produces a clinical benefit.</p>
+<h2>Strength of the evidence</h2>
+<p>A 2022 systematic review (Bergh and colleagues) screened 1,189 publications and included 11, nine on massage and two on stretching, across cats, dogs and horses. Risk of bias was high in eight studies and moderate in three, so none was low risk. The authors concluded the documentation is not of sufficient quality to draw clear conclusions about clinical effect.</p>
+<h2>Hindlimb movement (eight horses)</h2>
+<p>A randomized crossover study from the Royal Veterinary College gave eight horses 30 minutes of massage to the caudal hindlimb muscles or sham treatment, a week apart. Massage significantly increased passive and active hindlimb protraction. This concerns those movement measures, not injury healing or performance.</p>
+<h2>Relaxation (five horses)</h2>
+<p>A 2025 pilot study (Jastrzębska and colleagues) compared five recreational horses without and with massage before riding. Saliva cortisol was significantly lower at key sampling intervals and conflict behaviors such as tail swishing fell from 121 to 85 occurrences. Five horses is too few to show that massage reliably calms horses.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not show that massage flushes toxins, relieves clinical back pain, works the same as a massage gun, or needs a monthly schedule. See <a href="/qa/therapies/when-not-to-massage-a-horse/">when not to massage</a>.</p>''',
+  src=['merckmanual','sr2022soft','massprot','masscort'], rel=['when-not-to-massage-a-horse','chiropractic-for-horses-what-studies-show']),
+
+ dict(slug='when-not-to-massage-a-horse', ids=['VET-QA-0741','VET-QA-0742','VET-QA-0743'], urgent=False,
+  q='When should massage be avoided on a horse (infection, swelling, surgical sites, fragile horses)?',
+  title='When Not to Massage a Horse: Merck Contraindications',
+  meta='Merck says never apply soft-tissue massage directly over infection, acute inflammation, tumors, recent surgical sites or thromboses. Ask your vet first.',
+  short='The Merck Veterinary Manual says soft-tissue techniques should never be applied directly over infection, acute inflammation, tumors, recent surgical sites or incisions, or thromboses. Fragile or ill patients generally need briefer, gentler treatment with less pressure. A newly hot, swollen area needs a veterinarian first.',
+  body='''<h2>Do not work directly over</h2>
+<ul>
+<li>Infection or skin infection.</li>
+<li>Acute inflammation, such as a newly hot, swollen area.</li>
+<li>Tumors.</li>
+<li>Recent surgical sites and incisions.</li>
+<li>Thromboses.</li>
+</ul>
+<p>This is the Merck Veterinary Manual's wording for soft-tissue techniques. It adds that massage may also not be ideal with bone fractures, burns, deep vein thromboses or cancer.</p>
+<h2>Pressure and fragile horses</h2>
+<p>For massage, patients who are especially fragile or ill generally require briefer and gentler treatments with less digital pressure and compression. The manual does not say that harder pressure works better. Deeper work is not automatically better.</p>
+<h2>A hot, swollen area or new lameness</h2>
+<p>A new hot, swollen area is not a case for massage until the cause is known. Call your veterinarian to examine the horse first. Massage cannot tell you why a horse is lame.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not name specific pressure limits or state laws for massage providers. See <a href="/qa/therapies/massage-for-horses-what-studies-show/">what research shows</a>.</p>''',
+  src=['merckmanual'], rel=['massage-for-horses-what-studies-show','chiropractic-for-horses-safety-and-limits']),
+])
+_held=['VET-QA-0648','VET-QA-0650','VET-QA-0651','VET-QA-0655','VET-QA-0656','VET-QA-0657','VET-QA-0658','VET-QA-0659','VET-QA-0660','VET-QA-0661','VET-QA-0840','VET-QA-0733','VET-QA-0735','VET-QA-0736','VET-QA-0737','VET-QA-0738','VET-QA-0739','VET-QA-0740','VET-QA-0744','VET-QA-0745','VET-QA-0746','VET-QA-0843','VET-QA-0844']
+for k in _held: HELD[k]='chiro/massage: study, credential, law or price source not located/fetched'
