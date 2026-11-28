@@ -1437,6 +1437,27 @@
    "VET-QA-0829",
    "VET-QA-0833",
    "VET-QA-0834"
+  ],
+  "massage-for-horses-pressure-pupil-and-toxin-claims": [
+   "VET-QA-0733",
+   "VET-QA-0735",
+   "VET-QA-0736",
+   "VET-QA-0739",
+   "VET-QA-0740",
+   "VET-QA-0744",
+   "VET-QA-0745",
+   "VET-QA-0746"
+  ],
+  "chiropractic-for-horses-lameness-credentials-and-sedation": [
+   "VET-QA-0648",
+   "VET-QA-0650",
+   "VET-QA-0651",
+   "VET-QA-0655",
+   "VET-QA-0656",
+   "VET-QA-0657",
+   "VET-QA-0658",
+   "VET-QA-0659",
+   "VET-QA-0661"
   ]
  }
 }
