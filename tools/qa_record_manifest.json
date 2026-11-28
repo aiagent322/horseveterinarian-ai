@@ -1483,7 +1483,33 @@
    "VET-QA-0761",
    "VET-QA-0770",
    "VET-QA-0771",
-   "VET-QA-0773"
+   "VET-QA-0773",
+   "VET-QA-0775"
+  ],
+  "therapeutic-ultrasound-for-horses-modes-tendons-and-bone-healing": [
+   "VET-QA-0793",
+   "VET-QA-0795",
+   "VET-QA-0798"
+  ],
+  "vibration-plates-for-horses-bone-density-and-topline-on-stall-rest": [
+   "VET-QA-0814",
+   "VET-QA-0815"
+  ],
+  "cold-compression-and-heat-for-horse-legs-what-studies-and-vets-say": [
+   "VET-QA-0662",
+   "VET-QA-0664",
+   "VET-QA-0677"
+  ],
+  "kinesiology-tape-for-horses-poles-tension-and-core-claims": [
+   "VET-QA-0699",
+   "VET-QA-0700"
+  ],
+  "static-magnets-vs-pemf-for-horses-and-gauss-ratings": [
+   "VET-QA-0776",
+   "VET-QA-0780"
+  ],
+  "passive-stretches-vs-carrot-stretches-for-horses": [
+   "VET-QA-0782"
   ]
  }
 }

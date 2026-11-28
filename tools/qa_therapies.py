@@ -1019,10 +1019,10 @@ PAGES.extend([
 <h2>What the sources do not cover</h2>
 <p>I did not find a readable source on nerve, vessel or organ injury from needling, so this page makes no claim about complication rates. It gives no prices.</p>''',
   src=['acivt','aucd','ausyd','avca','amerck','alam','adn'], rel=['acupuncture-safety-and-qualifications']),
- dict(slug='shockwave-for-horses-sedation-side-effects-and-pulse-counts', ids=['VET-QA-0761','VET-QA-0770','VET-QA-0771','VET-QA-0773'], urgent=False,
+ dict(slug='shockwave-for-horses-sedation-side-effects-and-pulse-counts', ids=['VET-QA-0761','VET-QA-0770','VET-QA-0771','VET-QA-0773','VET-QA-0775'], urgent=False,
   q='Is shockwave therapy the same as PEMF or ultrasound, can it cause pain or bruising, why are horses sedated, and does a higher pulse count mean better treatment?',
-  title='Shockwave for Horses: Sedation, Side Effects, Pulse Counts',
-  meta='Shockwave uses acoustic waves, not electromagnetic fields. Side effects are usually mild, horses are often lightly sedated, and more pulses are unproven.',
+  title='Shockwave for Horses: Sedation, Side Effects, HISA Rules',
+  meta='Shockwave uses acoustic waves, not PEMF. Side effects are usually mild, horses are often sedated, more pulses are unproven, and HISA sets racing limits.',
   short='Shockwave uses acoustic waves, unlike PEMF devices that use electromagnetic fields. The AAEP lists pain, reddening and bruising as usually mild side effects. Horses are often lightly sedated to stay still, and no source I read shows that a higher pulse count gives a better treatment.',
   body='''<h2>Not the same as BEMER, MagnaWave or ultrasound</h2>
 <p>The AAEP position statement describes shockwave therapy as a non-invasive treatment that uses acoustic waves to deliver mechanical energy to musculoskeletal tissues. BEMER and MagnaWave are pulsed electromagnetic field products, covered under <a href="/qa/therapies/pemf-devices-for-horses-fda-status-claims-and-practitioners/">PEMF devices</a>, and therapeutic ultrasound has its own page: <a href="/qa/therapies/therapeutic-ultrasound-for-horses-what-studies-show/">ultrasound for horses</a>. These are different modalities, so evidence for one does not transfer to another.</p>
@@ -1032,14 +1032,126 @@ PAGES.extend([
 <p>A Frontiers in Veterinary Science review says horses are typically given mild sedation in clinical practice to prevent excessive movement. An equine ESWT review lists light sedation and restraint, along with hearing protection for people and horses, among measures for safe use. Sedation is a veterinary decision and is not proof that the treatment is painless, since pain is a listed side effect. I read no source setting one sedation plan for every horse.</p>
 <h2>Does a higher pulse count mean a better treatment?</h2>
 <p>No source I read shows that. The Horse reports there is a lack of science-based evidence supporting exact protocols, so veterinarians adjust schedules to the patient and the response. A 2022 systematic review found 27 equine studies and described typical treatment as one to three sessions at one- to three-week intervals, and it concluded that the scientific evidence for clinical effects in horses, dogs and cats is limited, with some promising results for short-term pain relief, ligament problems and osteoarthritis. Comparing packages by pulse count alone ignores the device type, energy and target location.</p>
+<h2>HISA racing and workout restrictions</h2>
+<p>The HISA FAQ says a treated Covered Horse may not race for 30 days after treatment and may not work out for 14 days. The horse goes on the Veterinarians’ List, comes off it automatically after 30 days (no Regulatory Veterinarian observation is needed for that), and all shockwave machines must be registered with HISA. This covers HISA racehorses only. The table of contents of the 2022 HISA Trainer Handbook lists a 30-day limit on racing or breezing, so check the current rule text with your veterinarian or HISA before relying on the workout figure. I did not read rules for other disciplines or tracks.</p>
 <h2>What the sources do not cover</h2>
-<p>I could not read the HISA rule text, so this page makes no claim about racing or workout restrictions after shockwave. It gives no prices.</p>''',
-  src=['sdaaep','sdfront','sdreview','sdsr','sdhorse'], rel=['how-shockwave-therapy-works-and-what-evidence-shows']),
+<p>I read the HISA FAQ, not the rule text itself. This page gives no prices.</p>''',
+  src=['sdaaep','sdfront','sdreview','sdsr','sdhorse','sdhisa','sdhandbook'], rel=['how-shockwave-therapy-works-and-what-evidence-shows']),
 ])
 for k in ['VET-QA-0702','VET-QA-0703','VET-QA-0704','VET-QA-0707','VET-QA-0715','VET-QA-0716','VET-QA-0717','VET-QA-0719','VET-QA-0720','VET-QA-0618','VET-QA-0619','VET-QA-0621','VET-QA-0623','VET-QA-0841','VET-QA-0801','VET-QA-0802','VET-QA-0761','VET-QA-0770','VET-QA-0771','VET-QA-0773']:
     HELD.pop(k,None)
 HELD.update({
  'VET-QA-0705':'laser: red heat lamp vs PBM: no source found',
  'VET-QA-0620':'acupuncture: nerve/vessel/organ injury complications: source not readable',
- 'VET-QA-0775':'shockwave: HISA 30/14-day rule: HISA text not located',
+ 
 })
+
+S.update({
+ 'sdhisa': ('HISA — Frequently Asked Questions (shockwave therapy)', 'https://hisaus.org/faqs'),
+ 'sdhandbook': ('HISA Trainer Handbook v1.01 (2022), table of contents', 'https://kyhbpa.org/wp-content/uploads/2022/07/HISA-Trainer-Handbook-062922-final.pdf'),
+ 'usr': ('Animals 2022;12(22):3144 — Systematic review of complementary and alternative veterinary medicine: therapeutic ultrasound (Boström et al.; abstract and search excerpts, full text blocked)', 'https://www.pubmed.gov/36428372/'),
+ 'usrslu': ('Therapeutic ultrasound systematic review, Swedish University of Agricultural Sciences record', 'https://pub.epsilon.slu.se/30039/'),
+ 'usrtab': ('Therapeutic ultrasound systematic review, Table 2 (equine studies)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9686477/table/animals-12-03144-t002'),
+ 'vmsu': ('Mississippi State University Extension — Does vibration stimulation offer an effective therapeutic advantage to performance horses?', 'https://extension.msstate.edu/publications/does-vibration-stimulation-offer-effective-therapeutic-advantage-performance-horses'),
+ 'vberger': ('Middle Tennessee State University thesis (Berger, 2018) — Whole body vibration, bone mineral content and bone metabolism in the stalled horse', 'https://jewlscholar.mtsu.edu/handle/mtsu/5706'),
+ 'vhulak': ('Middle Tennessee State University thesis (Hulak, 2015) — Whole body vibration and bone density in the stalled horse', 'https://jewlscholar.mtsu.edu/handle/mtsu/4489'),
+ 'cvetsurg': ('Vet Surg 2025;54(3):470-477 — In vivo effects of cold therapy and bandaging on core temperatures of equine SDFT and DDFT (PubMed abstract)', 'https://pubmed.ncbi.nlm.nih.gov/39996479/'),
+ 'cvetsurgmb': ('Mad Barn research summary of the 2025 Vet Surg tendon cooling study', 'https://madbarn.com/research/in-vivo-effects-of-cold-therapy-and-bandaging-on-core-temperatures-of-equine-superficial-and-deep-digital-flexor-tendons'),
+ 'cgameready': ('PMC9796254 — commercial cryotherapy system with intermittent compression, cooling of metacarpal tissue and SDFT in horses', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9796254'),
+ 'cajvr': ('PubMed 12856767 — rate and degree of SDFT cooling during standard cryotherapy in horses', 'https://pubmed.ncbi.nlm.nih.gov/12856767/'),
+ 'cpractical': ('Practical Horseman — hot or cold therapy (A. Kaneps, DVM)', 'https://practicalhorseman.com/health/should-i-use-hot-or-cold-therapy/'),
+ 'cpractical2': ('Practical Horseman — cold treatment or heat treatment question (A. Kaneps, DVM)', 'https://practicalhorsemanmag.com/?p=5255'),
+ 'cvin': ('VIN news item summarizing K. Haussler comments on heat and cold in The Horse', 'https://WWW.vin.com/doc/?id=9330408'),
+ 'chi': ('Horse Illustrated — Hot or cold? The methodology behind heat and ice therapy explained (SmartPak veterinarian)', 'https://horseillustrated.com/horse-experts-horse-vet-advice-hot-and-cold-therapy/amp'),
+ 'cequus': ('Equus — When to use hot vs. cold therapy on equine injuries', 'https://equusmagazine.com/horse-care/when-to-use-hot-vs-cold-therapy-on-equine-injuries-8518'),
+ 'tbiau': ('Equine Vet J 2022;54(5):973-978 — kinesiology taping of equine abdominal muscles in a tension frame (PubMed abstract)', 'https://pubmed.ncbi.nlm.nih.gov/34719053/'),
+ 'tbiaufarr': ('American Farriers Journal — Equine abdominal taping can improve a horse’s trot', 'https://www.americanfarriers.com/articles/13454-equine-abdominal-taping-can-improve-a-horses-trot'),
+ 'tpoles': ('Vet Comp Orthop Traumatol 2025;38(05):A1-A12 — poles and kinesiology tape, rectus abdominis and longissimus dorsi activity (conference abstract, publisher page blocked; read through search excerpt)', 'https://www.thieme-connect.de/products/ejournals/html/10.1055/s-0045-1811998?lang=en'),
+ 'tpolesdata': ('Mendeley Data record — immediate effect of pole work and kinesiotape on rectus abdominis and longissimus dorsi activity (2026)', 'https://data.mendeley.com/datasets/4z7xxh9jhm'),
+ 'mjavma': ('JAVMA 2000;217:874-877 — Effect of a static magnetic field on blood flow to the metacarpus in horses (Steyn et al.)', 'https://web.gps.caltech.edu/~jkirschvink/pdfs/HorseMagnet.pdf'),
+ 'msmartpak': ('SmartPak — Magnetic Therapy and PEMF for Horses', 'https://www.smartpakequine.com/learn-products/magnetic-therapy-and-pemf-for-horses'),
+ 'mequisearch': ('EquiSearch — Hooves Resist Magnetic Therapies', 'https://equisearch.com/?p=28490'),
+ 'stequimed': ('EquiMed — Passive stretching in the horse', 'https://www.equimed.com/health-centers/fitness-and-conditioning/articles/passive-stretching-in-the-horse'),
+ 'stdme': ('EquiMed — Dynamic mobilization exercises for horses', 'https://equimed.com/health-centers/fitness-and-conditioning/articles/dynamic-mobilization-exercises-for-horses'),
+ 'stdmejevs': ('J Equine Vet Sci 2015;35:888-893 — Gymnastic training and dynamic mobilization exercises', 'https://repositorio.unesp.br/bitstreams/2c2fdb51-a4cf-4a00-a036-06e6e12c25c0/download'),
+})
+PAGES.extend([
+ dict(slug='therapeutic-ultrasound-for-horses-modes-tendons-and-bone-healing', ids=['VET-QA-0793','VET-QA-0795','VET-QA-0798'], urgent=False,
+  q='Is therapeutic ultrasound proven for bowed tendons, how do continuous and pulsed modes differ, and do dog bone-healing results apply to horses?',
+  title='Therapeutic Ultrasound for Horses: Modes and Evidence',
+  meta='A 2022 review found insufficient evidence for tendon and ligament effects. Continuous mode heats more than pulsed, and dog bone results do not carry over.',
+  short='A 2022 systematic review found insufficient evidence that therapeutic ultrasound has clinical effects on tendons, ligaments, muscles or joints in horses, dogs, donkeys and cats. Continuous mode heats tissue more than pulsed. Moderate evidence for bone healing came from experimental lesions in dogs, not horses.',
+  body='''<h2>Is it proven for a bowed tendon?</h2>
+<p>No. A 2022 systematic review in Animals searched studies from 1980 to 2020 and found 24 on dogs, nine on horses, two on donkeys and one on cats. Its authors concluded there is insufficient scientific evidence for favourable effects in conditions affecting tendons, ligaments, muscles and joints in these species, noting that studies were few, most involved small numbers of animals, and many had methodological problems. A table of the equine studies includes a randomized trial in 18 horses with collagen-induced injuries of the superficial digital flexor tendon, so tendon work exists, but the review did not find it sufficient. I read the abstract and search excerpts; the full text was blocked by a browser check.</p>
+<h2>Continuous versus pulsed</h2>
+<p>The review says therapy may be given in continuous or pulsed mode, with frequency from low (around 40 kHz) to high (up to 3.5 MHz). It reports substantial evidence that continuous ultrasound raises muscle and tendon temperature by up to 5 °C in healthy animals. In one dog crossover study listed in its tables, continuous mode at 1.5 W/cm2 raised tendon temperature by a mean of 3.5 °C and pulsed mode by a mean of 1.5 °C. In horses, a ten-horse before-and-after study listed in its tables measured temperature rises at 3.3 MHz in continuous mode, but I did not read its results. So pulsed mode delivers much less heat than continuous in the one dog comparison I read, and I found no equine mode comparison.</p>
+<h2>Do dog bone-healing results apply to horses?</h2>
+<p>No. The review reports moderate scientific evidence for enhanced healing in experimental bone lesions in dogs, and says the bone-healing effect needs confirmation in high-quality clinical trials. The abstract lists bone healing among the topics identified but attaches the moderate evidence to dogs, and I did not find an equine fracture study among the sources I read. Experimental lesions made in healthy dogs are also not the same as a fracture in a horse, so a dog result does not show ultrasound will heal a horse’s fracture. See also <a href="/qa/therapies/therapeutic-ultrasound-for-horses-what-studies-show/">therapeutic ultrasound: what studies show</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>I found no source on ultrasound heating under heavy sedation, so this page makes no claim about it. It gives no prices.</p>''',
+  src=['usr','usrslu','usrtab'], rel=['therapeutic-ultrasound-for-horses-what-studies-show']),
+ dict(slug='vibration-plates-for-horses-bone-density-and-topline-on-stall-rest', ids=['VET-QA-0814','VET-QA-0815'], urgent=False,
+  q='Does a vibration plate build bone density or help a horse keep its topline during stall rest?',
+  title='Vibration Plates for Horses: Bone and Topline on Stall Rest',
+  meta='Two stalled-horse thesis studies found no bone mineral change from vibration. A small four-vs-four study reported back muscle gains, but it is preliminary.',
+  short='Two thesis studies of stalled horses (six per group) found no effect of whole body vibration on bone mineral content. A four-versus-four stall-rest study reported thicker back muscles in vibrated horses, but its authors call it preliminary, and it does not show a vibration plate builds bone density.',
+  body='''<h2>Bone density</h2>
+<p>Two Middle Tennessee State University theses tested whole body vibration in stalled horses, with 12 horses split six and six. The 2015 thesis (Hulak) compared a vibrated group with stalled controls given light exercise and found no difference in bone mineral content in any of four cortices of the third metacarpal over the study. The 2018 thesis (Berger) reported no treatment effect on bone mineral content or on a bone resorption marker, and its summary concludes there was no influence of vibration if no stalling-related decrease in bone mineral content was seen. A Mississippi State University Extension summary of a separate eight-horse study (four per group, 56 days, TheraPlate 15 minutes twice a day, five days a week) found no difference in dorsal cortical thickness, but reported a larger nutrient foramen (a vessel channel in the bone) in vibrated horses, with the control horses losing about 30 percent of foramen area by days 28 to 56. That summary also mentions another study in which vibration had little impact on bone mineral content. So the evidence I read does not show that a vibration plate builds bone density, and it is small and mixed. See also <a href="/qa/therapies/vibration-plates-hoof-growth-and-bone-opening-studies/">vibration plates: hoof growth and bone studies</a>.</p>
+<h2>Topline during stall rest</h2>
+<p>In the Mississippi State study, vibrated horses had thicker back muscle measures than controls: longissimus thoracis rose about 8.9 percent while control horses fell about 8.4 percent, and longissimus lumborum rose about 7.7 percent versus about 2.9 percent in controls. The authors concluded the plate may be a viable option for limiting, and possibly reversing, muscle loss during stall rest. With four horses per group, the summary itself says the findings are preliminary. The same summary says an earlier study found no effect on gaskin and forearm circumference. Topline in this context means muscle thickness measured by the researchers, not a visual judgment.</p>
+<h2>What the sources do not cover</h2>
+<p>The Mississippi State study was read as an extension summary, not the full paper, and the theses as abstracts. I found no comparison of a vibration plate with hand-walking or controlled exercise during rehabilitation. This page gives no dosing or protocol advice; ask the veterinarian managing the stall rest.</p>''',
+  src=['vmsu','vberger','vhulak'], rel=['vibration-plates-hoof-growth-and-bone-opening-studies']),
+ dict(slug='cold-compression-and-heat-for-horse-legs-what-studies-and-vets-say', ids=['VET-QA-0662','VET-QA-0664','VET-QA-0677'], urgent=False,
+  q='Do cold-compression systems cool tendons more than ice boots, are pneumatic compression boots the same as ice boots, and is heat always right for a swollen leg?',
+  title='Cold, Compression and Heat for Horse Legs: What Is Known',
+  meta='In six sedated horses a compression cooling system cooled tendon cores more than ice boots. Heat is generally described for later stages, not fresh swelling.',
+  short='In a six-horse study a compression cooling system lowered tendon core temperature more than ice boots. Cold plus compression is not the same as compression alone. Veterinarians quoted in horse magazines describe cold for fresh injuries and heat later, and heat is not always the right choice for a swollen leg.',
+  body='''<h2>Cold-compression systems versus ice boots</h2>
+<p>A 2025 study in Veterinary Surgery put thermocouples in the core of the superficial and deep digital flexor tendons of both front limbs in six sedated horses. One limb got a compression cooling system and the other an ice boot, each for 60 minutes. According to a Mad Barn summary of the results, the compression system produced a greater drop in tendon core temperature (p = .04), about 10.8 °C in the superficial flexor tendon versus about 7.5 °C with ice boots, and 9.8 °C in the deep tendon for the compression system. With only six horses, sedated, and healthy tendons measured, this shows more cooling, not better healing or better outcomes. Earlier work found an even larger drop with a prototype system, and a study of a commercial system reported that cryotherapy with intermittent compression lowered subcutaneous tissue and tendon temperature further than cryotherapy alone.</p>
+<h2>Pneumatic compression boots versus ice boots</h2>
+<p>They are not the same device. The studies I read compared systems that combine cold with intermittent compression against cold alone, so compression is one ingredient, not the whole effect. I did not read any study of pneumatic compression without cooling, so I cannot say what such boots do to tendon temperature. A compression boot with no cold source should not be assumed to cool a limb like an ice boot.</p>
+<h2>Is heat always right for a swollen leg?</h2>
+<p>No source I read says so. A veterinarian writing in Practical Horseman says cold is generally used within roughly two to seven days of an injury, and that heat is more commonly used for chronic issues and, in most cases, should not be applied until acute inflammation has subsided, about seven days after an injury or surgery. Equus advises cold for injuries less than 36 hours old. A VIN item summarizing a Colorado State veterinarian’s comments says heat incorrectly applied can cause inflammation instead of decreasing it, and that some horses do not tolerate cold well. A Horse Illustrated column by a SmartPak veterinarian gives the rule of thumb of using only heat you can comfortably tolerate with your bare hand. These are magazine and news summaries, not controlled trials, and a hot, swollen or painful leg needs a veterinarian’s diagnosis first.</p>
+<h2>What the sources do not cover</h2>
+<p>I could not read the 2025 abstract directly (PubMed returned an error), so the figures come from the Mad Barn summary. I did not find the standing-bandage results from that study. The page gives no application times or temperatures to use on a horse.</p>''',
+  src=['cvetsurg','cvetsurgmb','cgameready','cajvr','cpractical','cpractical2','cequus','cvin','chi'], rel=['ice-boots-contrast-and-compression-for-horses-studies']),
+ dict(slug='kinesiology-tape-for-horses-poles-tension-and-core-claims', ids=['VET-QA-0699','VET-QA-0700'], urgent=False,
+  q='Does kinesiology tape plus pole work prove the tape strengthens a horse’s core, and does tighter tape give more pain relief?',
+  title='Kinesiology Tape for Horses: Poles, Tension, Core Claims',
+  meta='Studies of taped horses measured muscle activity and stride in healthy horses, not strength or pain. Tape tension was compared only with untensioned tape.',
+  short='Studies of kinesiology tape on horses measured muscle activity or stride in healthy horses, not strength or pain. A French study compared tape applied with tension to the same tape without tension. I did not find a study comparing several tape tensions or measuring pain relief.',
+  body='''<h2>Does tape plus poles prove it strengthens the core?</h2>
+<p>No. A 2025 conference abstract in Veterinary and Comparative Orthopaedics and Traumatology studied eleven horses trotted in a straight line in four conditions (control, poles, tape, tape and poles) with surface electromyography on the rectus abdominis and longissimus dorsi. Its conclusion says the results indicate poles support abdominal engagement, that pole set-up may restrict hindlimb protraction, and that taping methods need further exploration. Muscle activity measured in one trot session is not strength, and the abstract’s conclusion credits the poles, not the tape, with abdominal engagement. I read this through a search excerpt because the publisher page was blocked, so I did not see the tape-only results.</p>
+<h2>Does tighter tape give more pain relief?</h2>
+<p>I did not find evidence for that. A 2022 Equine Veterinary Journal crossover study in eleven horses compared tape applied with a facilitation tension on the abdominal muscles to the same tape applied without tension, and measured trunk accelerometry at walk and trot before and after lungeing. A trade report of the study gives the tensions as 25 percent on the rectus abdominis and 100 percent on the obliquus externus. The reported result concerned longitudinal activity at trot, not pain. That is a comparison of tension versus none in sound horses, so it does not show that a tighter stretch is better than a lighter one, and none of the studies I read measured pain relief. See also <a href="/qa/therapies/kinesiology-tape-for-horses-what-studies-show/">kinesiology tape: what studies show</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>I found no study that compared several tension levels, and no study of taped horses with pain as an outcome. This page gives no taping instructions.</p>''',
+  src=['tbiau','tbiaufarr','tpoles','tpolesdata'], rel=['kinesiology-tape-for-horses-what-studies-show']),
+ dict(slug='static-magnets-vs-pemf-for-horses-and-gauss-ratings', ids=['VET-QA-0776','VET-QA-0780'], urgent=False,
+  q='Are static magnetic blankets and boots the same as PEMF, and does a higher gauss rating mean they work better?',
+  title='Static Magnets vs PEMF for Horses and Gauss Ratings',
+  meta='Static magnet wraps and PEMF devices differ. In a six-horse study, magnet wraps did not change blood flow, and no source shows more gauss works better.',
+  short='Static magnet products and pulsed electromagnetic field (PEMF) devices are different technologies. In a six-horse JAVMA study, commercial static magnet wraps did not change blood flow, and the field fell to about Earth’s level within 7 mm. I found no study showing a higher gauss rating works better.',
+  body='''<h2>Static magnets are not PEMF</h2>
+<p>An EquiSearch article describes two distinct types of magnetic therapy: pulsed electromagnetic field units, which run off a battery pack or electricity, and static magnets like household magnets. SmartPak describes static products as blankets, pads, wraps and boots with magnets sewn in and worn over the area, whereas PEMF devices produce a pulsed field. A magnetic blanket therefore has to be judged by its own evidence, not by PEMF studies; see <a href="/qa/therapies/magnetic-blankets-and-wraps-for-horses-what-studies-show/">magnetic blankets and wraps</a> and <a href="/qa/therapies/pemf-devices-for-horses-fda-status-claims-and-practitioners/">PEMF devices</a>.</p>
+<h2>Does a higher gauss rating work better?</h2>
+<p>I found no study showing that. SmartPak says many standard magnetic therapy devices for horses emit 300 to 500 gauss, some professional-grade static products reach up to 2,800 gauss, and Earth’s field is about 0.5 gauss. A 2000 JAVMA study put commercial static magnet wraps on one forelimb of six healthy horses, with a control wrap on the other. The magnet strength was about 270 gauss at the surface, falling to 0.5 gauss or less at 7 mm. Over 48 hours, blood-flow changes under the treated wrap did not differ significantly from the control limb, and the authors suggested any benefit probably does not come from increased local blood flow. The study tested one product, so it does not rank devices by gauss. A rating also describes the magnet at its surface, and the study found the field dropped to roughly Earth’s level within 7 mm.</p>
+<h2>What the sources do not cover</h2>
+<p>I read the JAVMA study through a text summary of the PDF. Company brochures that claim more gauss or cumulative energy is better were not used, because they are manufacturer claims. This page gives no prices.</p>''',
+  src=['mjavma','msmartpak','mequisearch'], rel=['magnetic-blankets-and-wraps-for-horses-what-studies-show']),
+ dict(slug='passive-stretches-vs-carrot-stretches-for-horses', ids=['VET-QA-0782'], urgent=False,
+  q='Are passive leg stretches and carrot stretches the same exercise for a horse?',
+  title='Passive Stretches vs Carrot Stretches for Horses',
+  meta='Carrot stretches are active, baited exercises the horse performs itself. Passive stretches are controlled by a person and carry different cautions.',
+  short='They are different. A carrot stretch, also called a baited stretch or dynamic mobilization exercise, is something the horse does itself. A passive stretch is one a person controls, and sources describe cautions that do not apply to the active kind.',
+  body='''<h2>What each one is</h2>
+<p>EquiMed describes dynamic mobilization exercises as also known as baited stretches or carrot stretches, in which the horse moves its neck and back voluntarily. When a horse reaches out for a carrot, EquiMed says, he is doing an active stretch, and the odds of hurting himself that way are very low. In a passive stretch someone else controls the stretch, such as lifting and extending a limb. EquiMed notes that on a normal horse a passive stretch is not likely to cause injury but it is possible, many are not natural for a horse, and he may tighten up against you or resent the unusual posture. It advises good footing and a partner to help control the horse.</p>
+<h2>What studies tested</h2>
+<p>A 2015 Journal of Equine Veterinary Science paper evaluated gymnastic training and dynamic mobilization exercises on stride length and epaxial muscle size, and describes the dynamic exercises as voluntary movements of the horse’s cervical region and beyond; its text cites baited stretches shown to activate a deep spinal-stabilizing muscle. I read only the abstract and an excerpt. That research is on the active exercises, so it does not support claims about passive limb stretches. See also <a href="/qa/therapies/stretching-and-dynamic-mobilization-for-horses-studies/">stretching and dynamic mobilization studies</a>.</p>
+<h2>What the sources do not cover</h2>
+<p>The EquiMed items are educational articles, not trials. I did not find a study comparing passive and active stretching in the same horses, and I found no injury-specific guidance, so this page makes no claim about stretching a horse recovering from injury.</p>''',
+  src=['stequimed','stdme','stdmejevs'], rel=['stretching-and-dynamic-mobilization-for-horses-studies']),
+])
+for k in ['VET-QA-0793','VET-QA-0795','VET-QA-0798','VET-QA-0814','VET-QA-0815','VET-QA-0662','VET-QA-0664','VET-QA-0677','VET-QA-0699','VET-QA-0700','VET-QA-0776','VET-QA-0780','VET-QA-0782']:
+    HELD.pop(k,None)
