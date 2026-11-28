@@ -1331,6 +1331,29 @@
    "VET-QA-0607",
    "VET-QA-0799",
    "VET-QA-0800"
+  ],
+  "whole-body-vibration-for-horses-what-studies-show": [
+   "VET-QA-0808",
+   "VET-QA-0809",
+   "VET-QA-0813",
+   "VET-QA-0817"
+  ],
+  "vibration-plates-hoof-growth-and-bone-opening-studies": [
+   "VET-QA-0811",
+   "VET-QA-0816"
+  ],
+  "kinesiology-tape-for-horses-what-studies-show": [
+   "VET-QA-0694",
+   "VET-QA-0695",
+   "VET-QA-0696",
+   "VET-QA-0697",
+   "VET-QA-0698",
+   "VET-QA-0701"
+  ],
+  "therapeutic-ultrasound-for-horses-what-studies-show": [
+   "VET-QA-0792",
+   "VET-QA-0794",
+   "VET-QA-0796"
   ]
  }
 }

@@ -424,3 +424,112 @@ PAGES.extend([
 ])
 for k in ['VET-QA-0618','VET-QA-0619','VET-QA-0620','VET-QA-0621','VET-QA-0623','VET-QA-0801','VET-QA-0802','VET-QA-0841','VET-QA-0842']:
     HELD[k]='acupuncture: IVAS/Merck/UC Davis specifics, study, duration or price source not located/fetched'
+
+S.update({
+ 'wbvlame': ('Practical Horseman — Whole-body vibration treatment for lameness (summary of the Halsberghe eight-horse study)', 'https://practicalhorseman.com/whole-body-vibration-treatment-for-lameness/'),
+ 'wbvlactate': ('Frontiers in Veterinary Science 2025 — Acute whole-body vibration as a recovery strategy did not alter gluteus medius monocarboxylate-transporters, lactatemia, and acidosis induced by intense exercise in horses (Costa et al.)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11925038/'),
+ 'wbvplate': ('Effects of Whole Body Vibration on the Horse: Actual Vibration, Muscle Activity, and Warm-up Effect (2017; record listing)', 'https://lida.sport-iat.de/ta/Record/4044051?lng=en'),
+ 'wbvtheraplate': ('Quantification of frequency, amplitude, and transmission from equine whole body vibration platform (Read et al.; abstract listing)', 'https://katalog.lib.cas.cz/KNAV/EdsRecord/edo,163890867'),
+ 'wbvhumanplat': ('Journal of Rehabilitation Medicine 2014;46 — Variability of vibrations produced by commercial whole-body vibration platforms (human-use devices)', 'https://www.medicaljournals.se/jrm/content/abstract/10.2340/16501977-1868'),
+ 'wbvback': ('Otterbein University honors thesis — whole body vibration and back soreness in horses measured by pressure algometry (five horses)', 'https://digitalcommons.otterbein.edu/stu_honor/166'),
+ 'wbvmtsu': ('Middle Tennessee State University thesis abstract — Effects of whole body vibration on lameness, stride length, cortisol, and other parameters in healthy horses', 'https://jewlscholar.mtsu.edu/handle/mtsu/5709'),
+ 'wbvcarst': ('Polish Journal of Veterinary Sciences 2013 — Short-term whole body vibration exercise in adult healthy horses (Carstanjen et al.)', 'https://journals.pan.pl//Content/99167/PDF/29.pdf'),
+ 'wbvsmartpak': ('SmartPak Equine — Vibration Therapy for Horses (A. Kaneps, updated March 2024)', 'https://smartpakequine.com/learn-products/vibration-therapy-for-horses'),
+ 'wbvhoof': ('Research in Veterinary Science 2018 — Effect of two months whole body vibration on hoof growth rate in the horse: a pilot study (B. Halsberghe; PMID 29793151)', 'https://naturalequineessentials.squarespace.com/news/effect-of-two-months-whole-body-vibration-on-hoof-growth-rate-in-the-horse-a-pilot-study'),
+ 'wbvhoofcan': ('Horse Canada — summary of Equine Science Society abstracts on whole-body vibration (hoof growth, muscle metabolism, stride length)', 'https://horse-canada.com/?p=72862'),
+ 'wbvmsu': ('Mississippi State University Extension — Does vibration stimulation offer an effective therapeutic advantage to performance horses? (C. Cavinder)', 'https://extension.msstate.edu/publications/does-vibration-stimulation-offer-effective-therapeutic-advantage-performance-horses'),
+ 'ktvpn': ('Veterinary Practice News — Kinesiology taping: does it work? If so, how? (N. Robinson)', 'https://www.veterinarypracticenews.ca/?p=48412'),
+ 'ktfore': ('The effects of Kinesio Taping on the trajectory of the forelimb and the muscle activity of the M. brachiocephalicus and M. extensor carpi radialis in horses (PMC5699842)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5699842/'),
+ 'ktback': ('Animals 2020 — The effect of kinesiotape on flexion-extension of the thoracolumbar back in horses at trot (PMC7071056)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7071056/'),
+ 'ktabd': ('Equine Veterinary Journal 2022;54(5):973-978 — Application of kinesiology taping to equine abdominal musculature in a tension frame for muscle facilitation increases longitudinal activity at the trot (Biau and Burgaud)', 'https://pubmed.ncbi.nlm.nih.gov/34719053/'),
+ 'ktmnt': ('Journal of Veterinary Medical Research 2021-2022 — Evaluation of Kinesio taping applied to the equine thoracolumbar spine: clinical response and mechanical nociceptive threshold (Garcia Piqueres and Fores Jackson)', 'https://agris.fao.org/search/en/records/675adafb0ce2cede71d3763f'),
+ 'ktstifle': ('Journal of Equine Veterinary Science 2017;54:87-92 — Treatment with therapeutic bandages to control equine postarthroscopic tibio-patellofemoral swelling (Mattos et al.)', 'https://repositorio.unesp.br/handle/11449/174449'),
+ 'usmont': ('Veterinary Surgery 2013;42(3):243-249 — Muscle and tendon heating rates with therapeutic ultrasound in horses (Montgomery et al.; abstract record)', 'https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_1496897110'),
+ 'usadair': ('Frontiers in Veterinary Science 2019;6:177 — Effects of 1-MHz ultrasound on epaxial muscle temperature in horses (Adair and Levine)', 'https://www.frontiersin.org/articles/10.3389/fvets.2019.00177'),
+ 'ussusp': ('Case study of low-frequency therapeutic ultrasound (EQ Pro) for suspensory ligament injury in 23 sport horses, Clinica Equina San Biagio', 'https://core.ac.uk/download/289096939.pdf'),
+ 'usthehorse': ('The Horse — Therapeutic ultrasound settings for horses identified', 'https://thehorse.com/?p=15791'),
+})
+PAGES.extend([
+ dict(slug='whole-body-vibration-for-horses-what-studies-show', ids=['VET-QA-0808','VET-QA-0809','VET-QA-0813','VET-QA-0817'], urgent=False,
+  q='What is whole-body vibration for horses and do studies show benefits for lameness or recovery?',
+  title='Whole-Body Vibration for Horses: What Studies Show',
+  meta='Vibration plate studies in horses are small. Eight lame horses showed no average lameness change, and one session did not speed lactate recovery.',
+  short='Whole-body vibration means a horse stands on a vibrating plate. In an eight-horse study of chronic lameness, average lameness did not change significantly after 30 or 60 days. One session after intense treadmill exercise did not improve lactate or acid-base recovery. Plates differ in the vibration they actually deliver.',
+  body='''<h2>What it is</h2>
+<p>Whole-body vibration is done with the horse standing on a vibrating plate. Plates range from single-horse units to whole stall floors, and a veterinary article on the topic notes that many horses tolerate the buzzing noise well.</p>
+<h2>Plates are not interchangeable</h2>
+<p>A 2017 study of one commercial plate reported that it delivered mainly forward-backward vibration, with an actual frequency of 7 or 11 Hz and a maximum peak-to-peak displacement of 9 mm. A separate study with accelerometers on a TheraPlate reported a maximum frequency of 64.2 Hz. A study of seven commercial plates made for people found that in most of them the actual frequency differed from the intended one. That study did not involve horses, but it shows why a setting number alone does not describe the dose. Ask which device and measured settings a study used before applying its result to another plate.</p>
+<h2>Chronic lameness (8 horses)</h2>
+<p>A pilot by Bart Halsberghe, as summarized by Practical Horseman, used eight client horses (four dressage, four eventing) with chronic or recurrent lameness. Each had two 30-minute sessions a day, five days a week, on top of normal exercise, and was assessed at the start and after 30 and 60 days. Averaged results showed no statistically significant change in lameness at either point. The report also described a statistically significant worsening in front-limb lameness, driven by one horse, and no significant hind-limb difference. Individually, some horses improved, some worsened and the rest did not change. With eight horses and no control group, this pilot cannot show that the plate helps or harms lameness.</p>
+<h2>Recovery after hard exercise</h2>
+<p>A 2025 study by Costa and colleagues concluded that a single whole-body vibration session did not enhance recovery of blood lactate or acid-base balance after intense treadmill exercise in horses.</p>
+<h2>Back sensitivity, calm and tolerance</h2>
+<p>A pilot in five horses without back pain gave 30-minute sessions five times a week for four weeks. Average back pressure thresholds did not differ significantly from baseline, though some individual measuring sites changed slightly. Middle Tennessee State University researchers reported an acute relaxation effect in stalled, healthy horses, and a study of seven adult sound horses given a 10-minute session found it well tolerated with no measured discomfort. None of these studied horses with painful backs or lameness.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find the results of studies in horses with thoracolumbar pain, the bone density result in exercising horses, or whether vibration can replace an active warm-up, so this page makes no claims on those. See <a href="/qa/therapies/vibration-plates-hoof-growth-and-bone-opening-studies/">hoof growth and bone studies</a>.</p>''',
+  src=['wbvsmartpak','wbvplate','wbvtheraplate','wbvhumanplat','wbvlame','wbvlactate','wbvback','wbvmtsu','wbvcarst'], rel=['vibration-plates-hoof-growth-and-bone-opening-studies']),
+
+ dict(slug='vibration-plates-hoof-growth-and-bone-opening-studies', ids=['VET-QA-0811','VET-QA-0816'], urgent=False,
+  q='Do vibration plates speed hoof growth, and did TheraPlate research prove better lower-leg circulation or faster healing?',
+  title='Vibration Plates: Hoof Growth and Bone Studies',
+  meta='A ten-horse pilot found faster hoof growth during vibration, mostly in month one. The TheraPlate bone study did not measure blood flow or healing.',
+  short='A ten-horse pilot reported faster front hoof growth during 60 days of vibration, mostly in the first 30 days, with no lasting effect after it stopped. Another group found no effect on hoof growth. A Mississippi State TheraPlate study measured bone openings in the metacarpal, not blood flow or healing time.',
+  body='''<h2>Hoof growth</h2>
+<p>In a pilot by Halsberghe, ten horses stood on a vibration plate for 30 minutes twice daily, five days a week, for 60 days on top of their usual exercise. Growth of both front hooves was measured at 30-day intervals from 30 days before treatment until 60 days after it ended. Mean hoof growth was significantly higher after 30 days (p &lt; 0.001) and after 60 days (p = 0.001) of vibration, with the increase mainly in the first 30 days. No lasting effect on growth was seen after vibration stopped. There was no separate control group, so each horse was compared with its own earlier growth.</p>
+<p>A summary of Equine Science Society abstracts in Horse Canada reported a different result: 20 minutes a day, five days a week at 50-55 Hz for 12 weeks had no effect on hoof growth. The two results differ in protocol, and neither shows what a given owner will see.</p>
+<h2>TheraPlate and the lower leg</h2>
+<p>Mississippi State researchers studied TheraPlate in stall-rested horses and measured the nutrient foramen (a small opening in the bone that carries blood vessels) and dorsal cortical thickness in the metacarpal. Treated horses had a greater nutrient foramen area at days 28, 42 and 56; no difference was seen in dorsal cortical thickness. The extension article says this could imply improved blood flow and could help healing of injured lower-limb areas. That is the authors' suggestion: the study measured bone openings, not blood flow or healing time, so no measured healing benefit has been shown.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find results for muscle thickness during stall rest or bone density in exercising horses. See <a href="/qa/therapies/whole-body-vibration-for-horses-what-studies-show/">vibration studies on lameness and recovery</a>.</p>''',
+  src=['wbvhoof','wbvhoofcan','wbvmsu'], rel=['whole-body-vibration-for-horses-what-studies-show']),
+
+ dict(slug='kinesiology-tape-for-horses-what-studies-show', ids=['VET-QA-0694','VET-QA-0695','VET-QA-0696','VET-QA-0697','VET-QA-0698','VET-QA-0701'], urgent=False,
+  q='What is kinesiology tape for horses and what do studies show about strides, the back, swelling and pain sensitivity?',
+  title='Kinesiology Tape for Horses: What Studies Show',
+  meta='Kinesiology tape studies in horses are small and mixed: no change in forelimb or back motion, more trot activity with abdominal tape, less swelling.',
+  short='Kinesiology tape is thin elastic tape that stretches to allow movement, unlike rigid athletic tape. Studies in horses are small. One found no significant change in forelimb movement or muscle activity, one found no group change in back motion, one found more longitudinal activity at trot, and a 12-horse study found less swelling after arthroscopy.',
+  body='''<h2>What it is</h2>
+<p>A veterinary article describes kinesiology tape as thin, flexible, breathable tape that stretches to allow movement and provides sensory stimulation, unlike rigid athletic tape that limits motion. Tape on a horse sits over hair rather than skin, which makes it harder to keep in place.</p>
+<h2>Forelimb and neck muscles</h2>
+<p>A study of 19 horses and ponies applied tape in a muscle-facilitation pattern and measured forelimb trajectory and activity of the brachiocephalicus and extensor carpi radialis muscles. It found no significant differences between no tape, tape and after tape.</p>
+<h2>Back movement (8 horses)</h2>
+<p>Eight horses trotted in hand with and without tape on the abdominal muscles, with the aim of activating them as back flexors. Thoracolumbar flexion-extension showed no statistical difference. Some horses changed individually, but that does not show a reliable effect across horses.</p>
+<h2>Abdominal tape and trot (11 horses)</h2>
+<p>In a crossover study by Biau and Burgaud, 11 horses were tested with abdominal tape applied without tension and with a facilitation application. A trunk accelerometer showed greater longitudinal activity at trot in hand with the facilitation application, and the benefit was still present after a lunging session. Speed was not measured, so this is a specific movement finding, not proof of better performance.</p>
+<h2>Back sensitivity (15 horses)</h2>
+<p>A study applied tape over five spinous processes in 15 horses, once with 50% tension and once with none. Pressure thresholds rose significantly 60 minutes after taping in both tests, but the rise was not maintained 24 hours later after the tape was removed. A temporary change in sensitivity does not show that a back problem has healed.</p>
+<h2>Swelling after arthroscopy (12 horses)</h2>
+<p>Twelve horses underwent experimental arthroscopy of the stifle joint (tibio-patellofemoral), six taped and six untaped. The taped group had significantly less swelling at 24 hours, and the difference was recorded up to 72 hours, though thermography showed no temperature difference. The authors called the therapy potentially beneficial, which supports further study, not a general use of tape.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find studies of tape combined with pole work, an answer on whether tighter tape gives more relief, or how long tape can safely stay on.</p>''',
+  src=['ktvpn','ktfore','ktback','ktabd','ktmnt','ktstifle'], rel=['massage-for-horses-what-studies-show']),
+
+ dict(slug='therapeutic-ultrasound-for-horses-what-studies-show', ids=['VET-QA-0792','VET-QA-0794','VET-QA-0796'], urgent=False,
+  q='What is therapeutic ultrasound for horses, how much does it heat tendons and back muscles, and what is known about suspensory injuries?',
+  title='Therapeutic Ultrasound for Horses: What Studies Show',
+  meta='Therapeutic ultrasound is a treatment, not the scan. A 3.3 MHz study heated tendons but not back muscles; a 23-horse suspensory series had no control group.',
+  short='Therapeutic ultrasound delivers sound energy to tissue to produce thermal and non-thermal effects. It is not the imaging scan used to examine tendons. A 3.3 MHz study heated tendons to a therapeutic level but not back muscles, and a 1.0 MHz study raised back-muscle temperature by about 1 to 2.5 C.',
+  body='''<h2>What it is</h2>
+<p>Therapeutic ultrasound is described as a commonly used treatment for its thermal and non-thermal effects. It is a different use of the technology from the diagnostic scan used to look at tendon and ligament injuries. The Horse notes that heat from therapeutic ultrasound is meant to improve the stretchiness of collagen fibers and reduce pain, inflammation and spasm, and that the exact settings needed to heat horse tissue to therapeutic levels were not known when that article was written.</p>
+<h2>Tendon heating (10 horses, 3.3 MHz)</h2>
+<p>In a 2013 study (Montgomery and colleagues), temperature probes were placed in the superficial and deep digital flexor tendons of 10 horses. Continuous 3.3 MHz ultrasound for 10 minutes at 1.0 W/cm2 heated both tendons to a therapeutic temperature. The same frequency and intensity did not heat the back (epaxial) muscles to a therapeutic temperature, with a mean rise of 1.3 C at 1.0 cm and 0.7 C at 4 and 8 cm.</p>
+<h2>Back-muscle heating (10 mares, 1.0 MHz)</h2>
+<p>Adair and Levine (2019) treated the epaxial region of 10 mares with 1.0 MHz ultrasound for 10 minutes. At 1.0 W/cm2 the temperature rose 1.55 C at 1 cm, 1.18 C at 3 cm and 1.29 C at 5 cm. At 2.0 W/cm2 the rises were 2.48, 1.24 and 1.95 C at the same depths. The authors reported the greatest heating at 1.0 cm. Their introduction cites a 2 to 4 C increase as effective for flexibility, so heating varies with depth, frequency and intensity, and a temperature rise is not a treatment result.</p>
+<h2>Suspensory ligament case series (23 horses)</h2>
+<p>A case study at Clinica Equina San Biagio treated 23 client-owned sport horses with suspensory ligament injury using a low-frequency device (EQ Pro). Twenty returned to competition after a routine rehabilitation program, which the authors reported as an 87% success rate, with treatment averaging 3.3 weeks. Because there was no comparison group, it cannot separate the device from the rehabilitation or from natural healing, so 87% is not an expected success rate for other horses.</p>
+<h2>What the sources do not cover</h2>
+<p>I could not read the full text of the 2022 systematic review, so this page makes no claim about overall clinical evidence for tendon injuries. It does not cover continuous versus pulsed modes, sedation and overheating, or bone healing.</p>''',
+  src=['usthehorse','usmont','usadair','ussusp'], rel=['shockwave-results-for-specific-conditions-in-horses','laser-and-light-therapy-for-horses-what-studies-show']),
+])
+HELD.update({
+ 'VET-QA-0810':'vibration: warm-up study found only as title/highlights; muscle-activity and temperature results not seen',
+ 'VET-QA-0812':'vibration: thoracolumbar pain study located by title only; results not seen',
+ 'VET-QA-0814':'vibration: 2020 bone mineral/turnover result not located',
+ 'VET-QA-0815':'vibration: 4-vs-4 back-muscle thickness result not seen',
+ 'VET-QA-0699':'tape: 2026 eleven-horse pole study not located',
+ 'VET-QA-0700':'tape: between-tension comparison and lack of untreated control not seen',
+ 'VET-QA-0793':'ultrasound: 2022 systematic review conclusion not readable (page blocked)',
+ 'VET-QA-0795':'ultrasound: continuous vs pulsed source not located',
+ 'VET-QA-0797':'ultrasound: sedation caution not seen in source text',
+ 'VET-QA-0798':'ultrasound: dog bone-healing evidence not located',
+})
