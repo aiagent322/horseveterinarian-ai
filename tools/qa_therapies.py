@@ -76,3 +76,93 @@ PAGES = [
 <p>The Phytozen source was read as a PubMed abstract excerpt, and the survey paper's evidence table for these two plants was not read. See <a href="/qa/therapies/what-research-shows-about-cbd-for-horses/">CBD research</a> and <a href="/qa/neurologic/anxiety-causes-and-management/">anxiety causes and management</a>.</p>''',
   src=['phytozen','lans','usefcalm'], rel=['what-research-shows-about-cbd-for-horses','cbd-fda-status-thc-and-competition-rules']),
 ]
+
+S.update({
+ 'eswtbostrom': ('Animals 2022;12(22):3124 — Systematic Review of Complementary and Alternative Veterinary Medicine in Sport and Companion Animals: Extracorporeal Shockwave Therapy (A. Boström, A. Bergh, H. Hyytiäinen, K. Asplund; Nov 12, 2022)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9686741'),
+ 'eswtaaep': ('AAEP — Position Statement on the Use of Extracorporeal Shockwave Therapy (ESWT)', 'https://aaep.org/resource/position-statement-on-the-use-of-extracorporeal-shockwave-therapy-eswt/'),
+ 'eswtmcclure': ('AAEP — Extracorporeal Shock Wave Therapy in Horses: What We Know (S. McClure, DVM, PhD, DACVS, DACVSMR)', 'https://old.aaep.org/horsehealth/extracorporeal-shock-wave-therapy-horses-what-we-know'),
+ 'eswtfrisbie': ('American Journal of Veterinary Research 2009;70(4):449-454 — Effect of ESWT on experimentally induced osteoarthritis in middle carpal joints of horses (D. Frisbie, C. Kawcak, C. McIlwraith)', 'https://pubmed.ncbi.nlm.nih.gov/19335099/'),
+ 'eswtfrisbiehorse': ('The Horse — Shock Wave a Valid Treatment for Osteoarthritis, Study Finds', 'https://thehorse.com/?p=52799'),
+ 'eswtlischer': ('Schweizer Archiv für Tierheilkunde 2006;148(10):561-568 — Treatment of chronic proximal suspensory desmitis in horses using focused electrohydraulic shockwave therapy (C. Lischer et al.)', 'https://pubmed.ncbi.nlm.nih.gov/17076464/'),
+ 'eswtnavic': ('Veterinary Surgery 2005;34(6):554-558 — Investigation of the immediate analgesic effects of ESWT for navicular disease in horses (abstract as reproduced by Madbarn)', 'https://madbarn.com/research/investigation-of-the-immediate-analgesic-effects-of-extracorporeal-shock-wave-therapy-for-treatment-of-navicular-disease-in-horses'),
+ 'eswtback': ('Equine Veterinary Journal 2020;52(2):250-257 — ESWT raises mechanical nociceptive threshold in horses with thoracolumbar pain (L. Trager et al.)', 'https://pubmed.ncbi.nlm.nih.gov/31393628'),
+ 'eswtwound': ('Journal of the American Veterinary Medical Association 2009;234(9):1154-1161 — Effects of ESWT on wounds of the distal portion of the limbs in horses (D. Morgan et al.)', 'https://www.pubmed.gov/19405886/'),
+ 'eswtwound2': ('American Journal of Veterinary Research 2010 — Effects of unfocused ESWT on healing of wounds of the distal forelimb in horses (A. Silveira et al.)', 'https://read.qxmd.com/read/20113232/effects-of-unfocused-extracorporeal-shock-wave-therapy-on-healing-of-wounds-of-the-distal-portion-of-the-forelimb-in-horses'),
+ 'eswtbosch': ('Equine Veterinary Journal 2009;41(4):335-341 — Effect of focused ESWT on collagen matrix and gene expression in normal tendons and ligaments (G. Bosch et al.)', 'https://repub.eur.nl/pub/17619'),
+ 'eswtproc': ('AAEP / Equine Veterinary Education, May 2019 — review of ESWT in horses (rules and tendon findings)', 'https://pubs.aaep.org/0A4370h/EVEMay2019/html/73.html'),
+})
+PAGES.extend([
+ dict(slug='how-shockwave-therapy-works-and-what-evidence-shows', ids=['VET-QA-0759','VET-QA-0760','VET-QA-0762','VET-QA-0772','VET-QA-0774'], urgent=False,
+  q='What is shockwave therapy for horses, how strong is the evidence, and who should perform it?',
+  title='Shockwave Therapy for Horses: What It Is and the Evidence',
+  meta='Shockwave uses acoustic pressure waves, not electricity. A 2022 review found the evidence limited. The AAEP says licensed vets should treat.',
+  short='Extracorporeal shockwave therapy sends acoustic pressure waves into tissue; it is not an electric shock. A 2022 systematic review found the evidence for horses limited, with promising results for some ligament problems, osteoarthritis and short-term pain relief. The AAEP says it is generally considered safe when given by licensed veterinarians.',
+  body='''<h2>What it is</h2>
+<p>The AAEP describes shockwave therapy as a non-invasive treatment that uses acoustic waves to deliver mechanical energy to musculoskeletal tissue. Dr. Scott McClure (AAEP) explains that a shock wave is an acoustic pressure wave, and that true extracorporeal shock waves differ from radial pressure waves, which are created by a pneumatically driven device striking a surface. A result obtained with one type does not establish the same result for the other.</p>
+<h2>How strong is the evidence?</h2>
+<p>A 2022 systematic review (Boström and colleagues, <em>Animals</em>) found 27 relevant horse articles. It concluded that the evidence for clinical effects in horses, dogs and cats is limited: studies were few, most were small, many had methodological problems, and favorable results were often not replicated independently. Some results for short-term pain relief, ligament problems and osteoarthritis appear promising and deserve higher-quality studies. The AAEP position statement says shockwave has demonstrated efficacy for certain chronic soft tissue conditions such as suspensory ligament desmitis, tendonitis and osteoarthritis.</p>
+<h2>How many sessions?</h2>
+<p>The review found that treatment typically involved one to three sessions at one- to three-week intervals. No single course is established for every condition, so a protocol from one study is not a prescription for another injury or device.</p>
+<h2>Who should perform it</h2>
+<p>The AAEP says shockwave is generally considered safe when administered by licensed veterinarians. Ask your veterinarian which conditions and device suit your horse.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not give costs, sedation practices or energy settings for a specific injury. See <a href="/qa/therapies/shockwave-results-for-specific-conditions-in-horses/">results for specific conditions</a> and <a href="/qa/therapies/shockwave-safety-contraindications-and-masking-pain/">safety and masking pain</a>.</p>''',
+  src=['eswtaaep','eswtmcclure','eswtbostrom'], rel=['shockwave-results-for-specific-conditions-in-horses','shockwave-safety-contraindications-and-masking-pain']),
+
+ dict(slug='shockwave-results-for-specific-conditions-in-horses', ids=['VET-QA-0765','VET-QA-0763','VET-QA-0766','VET-QA-0767','VET-QA-0768'], urgent=False,
+  q='What do studies show for shockwave therapy on arthritis, suspensory injuries, navicular pain, back pain and wounds?',
+  title='Shockwave Therapy for Horses: Results by Condition',
+  meta='Studies show possible short-term pain relief but no proof of cartilage repair or cure. Results differ for arthritis, suspensory, navicular, back and wounds.',
+  short='Study results are mixed and small. In induced carpal arthritis shockwave reduced lameness without changing the disease course. In chronic suspensory desmitis, forelimbs did better than hindlimbs. A single treatment did not change lameness in navicular disease. Back-pain thresholds rose in 12 horses without a control group, and lower-leg wound results were mixed.',
+  body='''<h2>Arthritis</h2>
+<p>In a controlled experiment at Colorado State University (Frisbie and colleagues, 2009), 24 horses had osteoarthritis induced in one carpal joint and received sham treatment, a comparison drug or shockwave. A report in The Horse says shockwave significantly reduced lameness but did not alter the course of the disease. The model was induced arthritis, not every naturally occurring joint problem, and the result does not support a cartilage-rebuilding or cure claim.</p>
+<h2>Suspensory ligament</h2>
+<p>A Swiss clinical report (Lischer and colleagues, 2006) treated 52 horses with chronic proximal suspensory desmitis, 34 in a forelimb and 22 in a hindlimb. Of the hindlimb horses, 40.9% were back in full work at six months and 18.2% at one year. The authors reported a high recurrence rate in the hindlimb. Because there was no control group, the study cannot show that shockwave caused recovery or predict an individual horse's outcome.</p>
+<h2>Navicular disease</h2>
+<p>A prospective study of nine horses with navicular disease (<em>Veterinary Surgery</em>, 2005) measured ground reaction forces after one shockwave treatment and concluded that a single treatment applied that way did not influence lameness. It addressed the immediate effect of one session, not a full course or another device.</p>
+<h2>Back pain</h2>
+<p>Trager and colleagues (<em>Equine Veterinary Journal</em>, 2020) gave 12 horses with thoracolumbar pain three treatments two weeks apart. Pressure-pain thresholds rose in 10 of the 12 horses over 56 days, but multifidus muscle size did not change. The study was non-randomized, had no control group and was small, so it does not show correction of the underlying problem or a lasting cure.</p>
+<h2>Lower-leg wounds</h2>
+<ul>
+<li>A randomized controlled trial in six horses (Morgan and colleagues, 2009) found treated wounds healed faster on average than the 90 days for untreated wounds, but bacterial culture results did not differ.</li>
+<li>A six-horse trial of unfocused shockwave (Silveira and colleagues, 2010) found no effect on wound size or epithelialization, though treated wounds had less exuberant granulation tissue.</li>
+<li>Both used experimentally created wounds, so neither shows that shockwave clears infection or replaces veterinary wound care.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>Several sources were read as abstracts, one through Madbarn's reproduction. See <a href="/qa/therapies/how-shockwave-therapy-works-and-what-evidence-shows/">what shockwave is and the evidence</a> and <a href="/qa/lameness/arthritis-causes-treatment-and-outlook/">arthritis causes and outlook</a>.</p>''',
+  src=['eswtfrisbie','eswtfrisbiehorse','eswtlischer','eswtnavic','eswtback','eswtwound','eswtwound2'], rel=['how-shockwave-therapy-works-and-what-evidence-shows','shockwave-safety-contraindications-and-masking-pain']),
+
+ dict(slug='shockwave-safety-contraindications-and-masking-pain', ids=['VET-QA-0764','VET-QA-0769','VET-QA-0839'], urgent=False,
+  q='What are the risks and contraindications of shockwave therapy, and does a sound-looking horse mean it healed?',
+  title='Shockwave Therapy Safety, Contraindications and Masked Pain',
+  meta='The AAEP lists tumors, bleeding disorders, pregnancy and growth plates as contraindications and warns shockwave can mask pain. Do not rush back to work.',
+  short='The AAEP lists malignant tumors in the treatment area, bleeding disorders or anticoagulant use, pregnant mares and epiphyseal growth plates as contraindications. It warns that pain masking can lead to reinjury, so looking sound is not proof of healing. A pony study found collagen disorganization after treating normal tendons, and the authors urged caution.',
+  body='''<h2>Contraindications (AAEP position statement)</h2>
+<ul>
+<li>Malignant tumors in the treatment area.</li>
+<li>Bleeding disorders or anticoagulant therapy.</li>
+<li>Pregnant mares.</li>
+<li>Areas over epiphyseal growth plates.</li>
+</ul>
+<h2>Masked pain</h2>
+<p>The AAEP says an ethical concern with shockwave is the risk of masking pain, which could lead to reinjury of compromised tissue and endanger horse and rider. A horse that looks sound after treatment has not necessarily healed, and only your veterinarian can clear a return to work.</p>
+<h2>Normal tissue and side effects</h2>
+<ul>
+<li>In six sound Shetland ponies (Bosch and colleagues, 2009), treated normal tendons and ligaments showed disorganized collagen three hours later, with remnants still visible after six weeks. The authors advised caution, and the study does not show that every treatment of an injured tendon is harmful or that treating healthy tissue prevents injury.</li>
+<li>A review of the pony work reported mild swelling and pain on palpation in the treated tendon region for two to three days afterward, though none of the ponies became lame.</li>
+</ul>
+<h2>Competition rules</h2>
+<p>The AAEP-published review notes that FEI regulations (2016) do not permit shockwave during an event or in the five days before it, and that US Equestrian guidelines had separate limits. Rules change, so confirm the current ones with your governing body.</p>
+<h2>What the sources do not cover</h2>
+<p>They do not describe redness, bruising, sedation practice or costs. See <a href="/qa/therapies/how-shockwave-therapy-works-and-what-evidence-shows/">what shockwave is</a>.</p>''',
+  src=['eswtaaep','eswtbosch','eswtproc'], rel=['how-shockwave-therapy-works-and-what-evidence-shows','shockwave-results-for-specific-conditions-in-horses']),
+])
+
+HELD.update({
+ 'VET-QA-0761': 'BEMER/MagnaWave/ultrasound comparison: no source fetched yet; revisit with PEMF and ultrasound pages',
+ 'VET-QA-0770': 'redness/bruising as side effects not found in sources read',
+ 'VET-QA-0771': 'sedation practice: equine review not located',
+ 'VET-QA-0773': 'pulse count vs energy: no source fetched',
+ 'VET-QA-0775': 'HISA 30/14-day shockwave rule: HISA text not located; searches returned only state and older rules',
+ 'VET-QA-0838': 'provider price quotes: named-provider pages not fetched; not publishing prices',
+})
