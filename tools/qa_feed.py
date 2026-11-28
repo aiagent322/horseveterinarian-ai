@@ -248,3 +248,90 @@ PAGES.extend([
 <p>The AAEP page does not say how much grain is dangerous, how to treat colic from overeating, or what to do about feed intended for other species. Your veterinarian will ask what and how much was eaten and when. See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a> and <a href="/qa/lameness/preventing-laminitis-and-founder/">preventing laminitis</a>.</p>''',
   src=['aaeplam'], rel=[]),
 ])
+
+
+S.update({
+ 'umnsoak': ('University of Minnesota Extension — Soaking your horse\'s hay', 'https://extension.umn.edu/horse-nutrition/soaking-your-horses-hay'),
+ 'psuhayfeed': ('Penn State Extension — Hay Feeders and the Potential to Reduce Hay Waste (updated June 16, 2025)', 'https://extension.psu.edu/hay-feeders-and-the-potential-to-reduce-hay-waste'),
+ 'petmdweightloss': ('PetMD — Weight Loss in Horses (A. King, DVM; reviewed by C. Morton, DVM; updated Nov 1, 2024)', 'https://petmd.com/horse/conditions/digestive/weight-loss-horses'),
+})
+
+PAGES.extend([
+
+ dict(slug='should-you-soak-your-horses-hay', ids=['VET-QA-0509'], urgent=False,
+  q="What should I consider before soaking hay for my horse?",
+  title='Should You Soak Your Horse\'s Hay?',
+  meta='University of Minnesota Extension: soaking hay 15 to 60 minutes lowers sugar, potassium and dust but also removes nutrients. Feed it right away.',
+  short='The University of Minnesota says soaking lowers water-soluble carbohydrates, potassium and dust, and is used for horses with laminitis, PSSM, HYPP or COPD. The authors suggest 15 to 60 minutes, only when preferred hay is unavailable, feeding it right away, and adding extra hay to make up for lost dry matter.',
+  body='''<h2>What soaking does (University of Minnesota Extension)</h2>
+<ul>
+<li>Grass hays that started above 12% NSC (sugar and starch) dropped to about 10 to 12% after 15 to 30 minutes. Longer soaks cut NSC further, with orchardgrass falling to about 4 to 5% after 12 hours.</li>
+<li>Alfalfa was already under 10% NSC before soaking, so it generally does not need soaking for PSSM or laminitis.</li>
+<li>One study found 30 minutes of soaking reduced respiratory problems in horses with COPD.</li>
+</ul>
+<h2>What it costs the diet</h2>
+<ul>
+<li>Dry matter loss was similar at 15, 30 and 60 minutes but greater at 12 hours. Add extra hay to make up the difference, or horses may lose weight or chew wood.</li>
+<li>Magnesium and phosphorus decreased, more with longer soaking, and calcium loss depended on hay maturity. Crude protein did not change.</li>
+<li>Potassium fell enough for horses with HYPP only after about 60 minutes, and alfalfa and orchardgrass remain high in potassium overall.</li>
+</ul>
+<h2>What the authors recommend</h2>
+<ul>
+<li>Soak 15 to 60 minutes, only when the preferred hay is not available.</li>
+<li>Test the forage before and after soaking, with attention to NSC, potassium and mold.</li>
+<li>Feed soaked hay immediately, because it limits mold growth, and pour the soaking water out in grassy areas horses cannot reach.</li>
+<li>They do not recommend soaking longer than about an hour, because extended soaking lowers palatability and removes nutrients.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>It does not say whether your horse needs soaked hay. Ask your veterinarian or nutritionist, especially for a horse with laminitis or insulin resistance. See <a href="/qa/feeding/how-to-read-a-hay-analysis/">how to read a hay analysis</a> and <a href="/qa/feeding/how-much-hay-should-a-horse-eat-each-day/">how much hay a horse should eat</a>.</p>''',
+  src=['umnsoak'], rel=['how-to-read-a-hay-analysis','how-much-hay-should-a-horse-eat-each-day']),
+
+ dict(slug='how-to-reduce-hay-waste', ids=['VET-QA-0508'], urgent=False,
+  q='How can I reduce hay waste without restricting my horse too much?',
+  title='How to Reduce Hay Waste Without Restricting Forage',
+  meta='Penn State Extension: hay feeders cut waste from about 57% for round bales on the ground to 5 to 33%. Keep forage available and check feeder safety.',
+  short='Penn State Extension says feeders reduce hay waste: round bales on the ground wasted about 57% in one study, against 5 to 33% in feeders, and small square bales 13% on the ground against 1 to 5% in feeders. It advises that horses generally have forage available 24/7, so slow feeders should still provide enough hay.',
+  body='''<h2>What the page reports (Penn State Extension, updated June 16, 2025)</h2>
+<ul>
+<li>Round bales on the ground: about 57% wasted (University of Minnesota). In feeders: 5 to 33%, depending on feeder type. A ring feeder cut waste to 5.5% against about 35% without (Sam Houston State University).</li>
+<li>Small square bales: 1 to 5% wasted in feeders, against 13% on the ground.</li>
+<li>Feeders paid for themselves in 1 to 20 months for round bales and 9 to 12 months for small bales.</li>
+<li>Combining a hay net with a free-choice feeder slows eating and reduces waste.</li>
+</ul>
+<h2>Cautions for the horse</h2>
+<ul>
+<li><strong>Safety:</strong> nets or feeders at ground level can catch legs or shoes. Maintain feeders to remove sharp edges.</li>
+<li><strong>Posture:</strong> nets tied above head height change back posture. Lower or ground-level feeders better mimic natural feeding.</li>
+<li><strong>Teeth:</strong> avoid feeders where teeth contact metal grating, and choose soft mesh for slow feeders.</li>
+<li><strong>Hay quality:</strong> covered feeders limit rain exposure and mold, and feeders should be cleaned regularly.</li>
+<li><strong>Forage access:</strong> horses are generally suggested to have forage available 24/7, so slow feeders should still provide enough hay.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The article does not address horse temperament or how to choose a feeder for a horse on a weight-loss plan. See <a href="/qa/feeding/how-much-hay-should-a-horse-eat-each-day/">how much hay a horse should eat</a>.</p>''',
+  src=['psuhayfeed'], rel=['how-much-hay-should-a-horse-eat-each-day','how-to-tell-if-hay-is-unsafe-to-feed']),
+
+ dict(slug='why-is-my-horse-losing-weight-despite-eating', ids=['VET-QA-0511'], urgent=False,
+  q='Why is my horse losing weight despite eating normally?',
+  title='Why a Horse Loses Weight Despite Eating Normally',
+  meta='PetMD, written and reviewed by veterinarians: causes include dental problems, parasites, poor absorption, sand, metabolic disease and infection. See your vet.',
+  short='PetMD lists poor absorption (common in seniors), parasites, sand colic, dental problems, kidney or liver disease, metabolic disease such as Cushing\'s, infections and cancer. It suggests checking body condition, teeth, herd behavior at feeding time and parasite history, and it says weight loss often needs a veterinary workup.',
+  body='''<h2>Causes listed (PetMD)</h2>
+<ul>
+<li>Poor absorption of nutrients in the digestive tract, common in senior horses.</li>
+<li>Parasites, sand colic, and dental problems that prevent proper chewing.</li>
+<li>Kidney or liver disease, and metabolic disease such as Cushing's disease.</li>
+<li>Infections, including bacterial digestive infections, internal abscesses, equine infectious anemia, Lyme disease or EPM, and cancer.</li>
+</ul>
+<h2>What to check first</h2>
+<ul>
+<li>Body condition score and weight trends.</li>
+<li>Dental condition, since pain or poor chewing can cause dropped feed.</li>
+<li>Herd behavior at feeding time, in case other horses are taking its food.</li>
+<li>Parasite control history and fecal egg counts.</li>
+</ul>
+<h2>When to call the vet</h2>
+<p>PetMD sets no specific thresholds. It says weight loss is often a subtle sign of an underlying disease that may need a thorough workup, and that accompanying signs such as colic, diarrhea, lameness, poor appetite or low energy warrant a vet visit. A workup may include an exam with rectal palpation, fecal analysis, bloodwork and urinalysis, endocrine tests, ultrasound or endoscopy.</p>
+<h2>What the source does not cover</h2>
+<p>It does not give a target weight or a feeding plan. See <a href="/qa/gi/signs-of-malnutrition-in-horses/">signs of malnutrition</a> and <a href="/qa/senior-care/why-is-my-older-horse-losing-weight/">why an older horse loses weight</a>.</p>''',
+  src=['petmdweightloss'], rel=['how-to-estimate-your-horses-weight-and-body-condition','how-much-hay-should-a-horse-eat-each-day']),
+])
