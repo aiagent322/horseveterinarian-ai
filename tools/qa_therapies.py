@@ -620,3 +620,81 @@ HELD.update({
  'VET-QA-0776':'magnets: no source found distinguishing static magnets from PEMF',
  'VET-QA-0780':'magnets: magnet-strength comparison/gauss claim not verified',
 })
+
+S.update({
+ 'strrose': ('University of Central Lancashire MSc thesis — The effect of stretching regimes on stride length and range of motion of the equine trot (N. Rose, 2008)', 'https://clok.uclan.ac.uk/8696'),
+ 'strrosehi': ('Horse Illustrated — Overuse of stretches could be harmful to horses (summary of the Veterinary Journal 2009 study)', 'https://www.horseillustrated.com/horse-news-2010-04-15-horse-stretching-research'),
+ 'strroseabs': ('The Veterinary Journal 2009;181(1):53-55 — Effects of a stretching regime on stride length and range of motion in equine trot (Rose et al.; abstract record)', 'https://manuscript.isc.ac/Inventory/10/1393357.htm'),
+ 'strdme': ('Equine Veterinary Journal 2011 — Dynamic mobilisation exercises increase cross sectional area of musculus multifidus (abstract record)', 'https://madbarn.com/research/dynamic-mobilisation-exercises-increase-cross-sectional-area-of-musculus-multifidus'),
+ 'strtabor': ('University of Plymouth thesis — The effect of dynamic mobilisation exercises on the equine multifidus muscle and thoracic profile (G. Tabor)', 'https://pearl.plymouth.ac.uk/fose-theses-other/145'),
+ 'strsaitua': ('Animals 2025 — Dynamic mobilization exercises improve activity and stride parameters measured with accelerometry in sedentary horses (Saitua et al.)', 'https://www.mdpi.com/2076-2615/15/20/2943'),
+ 'wtgreco': ('BMC Veterinary Research 2017 — Workload of horses on a water treadmill: effect of speed and water height on oxygen consumption and cardiorespiratory parameters (Greco-Otto et al.)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5704633/'),
+ 'wtvo2': ('Veterinary Record 2020;186(8):250 — Conditioning equine athletes on water treadmills significantly improves peak oxygen consumption', 'https://pubmed.ncbi.nlm.nih.gov/31511399/'),
+ 'wtnank': ('Equine Veterinary Journal 2016 — Water depth modifies back kinematics of horses during water treadmill exercise (Nankervis, Finney, Launder)', 'https://core.ac.uk/download/225896807.pdf'),
+ 'wttranq': ('Journal of Equine Veterinary Science 2022;115:104025 — Effect of water depth on limb and back kinematics in horses walking on a water treadmill (Tranquille et al.; PubMed record)', 'https://www.pubmed.gov/35649493/'),
+ 'wtconsensus': ('Animals 2021;11(2):305 — Consensus for the general use of equine water treadmills for healthy horses (Nankervis et al.)', 'https://mdpi.com/2076-2615/11/2/305'),
+ 'wthorse': ('The Horse — Healing waters? Equine underwater treadmills, swimming pools, and spas', 'https://thehorse.com/?p=115487'),
+ 'wtucd': ('UC Davis Center for Equine Health Horse Report — Healing waters?', 'https://cehhorsereport.vetmed.ucdavis.edu/node/1191'),
+ 'wtspa': ('Journal of Equine Veterinary Science 2001;21(4):188-193 — Response of twenty-seven horses with lower leg injuries to cold spa bath hydrotherapy (E. Hunt; abstract record)', 'https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/82314425'),
+ 'swleg': ('BMC Veterinary Research 2024;20:327 — Workload and spirometry associated with untethered swimming in horses (Leguillette et al.)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11264580/'),
+ 'swsanto': ('Frontiers in Veterinary Science 2021;8:752375 — Kinematic analysis during straight line free swimming in horses: Part 1, forelimbs (Santosuosso et al.)', 'https://www.pubmed.gov/34722709/'),
+})
+PAGES.extend([
+ dict(slug='stretching-and-dynamic-mobilization-for-horses-studies', ids=['VET-QA-0783','VET-QA-0784','VET-QA-0785'], urgent=False,
+  q='Does stretching lengthen a horses stride, is six days a week better than three, and can dynamic mobilization build the multifidus?',
+  title='Stretching and Dynamic Mobilization for Horses: Studies',
+  meta='In 18 horses, passive stretching did not lengthen the trot stride, and six days a week gave lower joint motion than three. Dynamic exercises grew the multifidus',
+  short='In an 18-horse study, eight weeks of passive stretching did not significantly change trot stride length, and six days a week produced some lower joint ranges of motion than three days. Studies of dynamic mobilization exercises reported a larger multifidus muscle in horses on box rest and in racehorses in training.',
+  body='''<h2>Passive stretching and stride length (18 horses)</h2>
+<p>A study at Myerscough College in England (Rose and colleagues, The Veterinary Journal, 2009) divided 18 horses into three groups. One group got passive stretches six days a week, one three days a week for eight weeks, and a control group got ten minutes of human contact a day without stretches. All were trotted in hand and measured every two weeks. Stretching had no significant effect on stride length.</p>
+<h2>Six days versus three days</h2>
+<p>The authors found significant differences in range of motion between treatments in the shoulder, stifle and hock, which they said suggested some negative biomechanical effects of stretching six days a week. Horse Illustrated reported that the three-day group had higher range of movement than the other horses. The authors suggested daily stretching may be too intensive and cause delayed onset muscle soreness, and called for further study of frequency. Eighteen horses with one handler is a small study, so it shows more stretching is not automatically better, not what the best amount is.</p>
+<h2>Dynamic mobilization and the multifidus</h2>
+<p>Dynamic mobilization exercises (DME) are guided movements such as neck flexions and lateral bends. In a study published in Equine Veterinary Journal in 2011, three months of DME increased cross-sectional area and left-right symmetry of the multifidus muscles in the caudal thoracic and lumbar spine, and the authors suggested DME may help horses whose multifidus has atrophied from back pain. A University of Plymouth thesis reported that DME significantly increased multifidus size in Thoroughbred racehorses in training, with no significant change in controls. A 2025 study in 14 sedentary horses reported that eight weeks of daily DME improved activity and stride parameters measured by accelerometry. Larger muscle size shows a change in the muscle, not that back pain has resolved.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find a source for a single stretching routine suiting every injury or for how a routine should vary by injury type, so ask your veterinarian before stretching an injured horse. I also did not confirm the horse count or riding status in the 2011 study. See <a href="/qa/therapies/massage-for-horses-what-studies-show/">massage studies</a>.</p>''',
+  src=['strrose','strrosehi','strroseabs','strdme','strtabor','strsaitua'], rel=['massage-for-horses-what-studies-show','water-treadmill-for-horses-what-studies-show']),
+
+ dict(slug='water-treadmill-for-horses-what-studies-show', ids=['VET-QA-0692','VET-QA-0803','VET-QA-0804','VET-QA-0805','VET-QA-0807'], urgent=False,
+  q='What do studies show about water treadmill depth, workload, back movement, fitness and session length for horses?',
+  title='Water Treadmill for Horses: What Studies Show',
+  meta='Water height changed workload more than speed in 15 horses. An 18-day trial raised peak oxygen use in six horses but not in three dry-treadmill controls.',
+  short='On a water treadmill workload depends on water height and speed, with height mattering more in a 15-horse study. Water depth also changed back and pelvic movement. In a small trial, six horses raised peak oxygen consumption after 18 days while three dry-treadmill controls did not. A consensus guide says sessions are tailored, not standard.',
+  body='''<h2>Depth and workload (15 horses)</h2>
+<p>Water treadmill workload is a function of water height and belt speed. In a randomized study of 15 Quarter Horses, water height and its interaction with speed significantly affected oxygen consumption, tidal volume and heart rate, all peaking at the highest level and speed tested (water at the stifle, 1.39 m/s). Water height had a greater effect than speed, and the conditions were low-intensity exercise overall. Buoyancy reduces weight-bearing, but muscles also work harder moving through water, so deeper water is not automatically easier. Estimates of weight reduction vary: the Greco-Otto paper cites 10 to 30 percent depending on depth, and The Horse reports about 75 percent at hip level.</p>
+<h2>Depth and back movement</h2>
+<p>Nankervis and colleagues used a within-subject crossover design in healthy horses and found water depth modified back kinematics. A 2022 study (Tranquille and colleagues) of horses walking at 1.6 m/s found that limb movement responded to increasing depth until a threshold, after which the response levelled off and pelvic roll increased. More movement is a measured response, not proof of pain relief, and no single best depth is established.</p>
+<h2>Fitness (9 Thoroughbreds)</h2>
+<p>In a randomized trial of nine unfit Thoroughbreds, six horses worked daily for 18 days in stifle-height water and three worked on the treadmill without water. Peak oxygen consumption on a racetrack test rose 16.1 percent in the water group (P = 0.03) and did not change in the dry group. With three controls, this is a small result for that protocol.</p>
+<h2>Session length</h2>
+<p>An international consensus paper says sessions are tailored to the individual horse and goals by altering frequency, duration, water depth and belt speed. It does not give one standard session length, so a provider package or a research schedule does not fit every horse.</p>
+<h2>Treadmill compared with pools</h2>
+<p>Pools used for swimming have a depth of at least 12 feet to ensure complete buoyancy, and horses use their front legs for balance and push with the hind legs, according to the UC Davis Horse Report. A water treadmill uses water depth to set how much weight is carried. See <a href="/qa/therapies/swimming-for-horses-what-studies-show/">swimming studies</a>.</p>
+<h2>Cold spa baths</h2>
+<p>A 2001 case series reported on 27 horses with lower leg injuries treated in hypertonic cold-water spa baths at 5 to 9 C. All but two that went back into training returned to compete within six months without re-injury. With no control group, it cannot show the baths caused the recovery.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find the working group user guide text on staff training and handler numbers, so this page makes no claim there.</p>''',
+  src=['wtgreco','wtvo2','wtnank','wttranq','wtconsensus','wthorse','wtucd','wtspa'], rel=['swimming-for-horses-what-studies-show','stretching-and-dynamic-mobilization-for-horses-studies']),
+
+ dict(slug='swimming-for-horses-what-studies-show', ids=['VET-QA-0787','VET-QA-0788','VET-QA-0789'], urgent=False,
+  q='Is swimming gentle exercise for horses, does it take joints through full range of motion, and is it suitable for back or neck problems?',
+  title='Swimming for Horses: What Studies Show',
+  meta='In five fit horses free swimming was submaximal but mainly aerobic effort. Swimming gave smaller carpus and fetlock motion than passive mobilization.',
+  short='A study of five fit Arabian endurance horses found free swimming was submaximal, primarily aerobic exercise, not inactivity. In 11 horses, carpus and fetlock ranges of motion were smaller during swimming than during passive mobilization, while elbow range did not differ. Some horses swim in an inverted posture, so neck, back or hip injuries call for caution.',
+  body='''<h2>Workload (5 horses)</h2>
+<p>Swimming has long been used empirically for rehabilitation and conditioning, but the effort was unknown. In a 2024 study of five fit Arabian endurance horses swimming untethered in a 100 m indoor pool, oxygen consumption averaged 43.2 ml/(kg.min) and heart rate 178 bpm, with post-exercise lactate about 1.5 mmol/L. The authors concluded free swimming is a submaximal, primarily aerobic exercise, with a distinctive breathing pattern that includes a short apnea on entering the water. Water support is not the same as easy work. The study does not give a safe duration or suit other horses.</p>
+<h2>Joint motion (11 horses)</h2>
+<p>A forelimb study of 11 elite endurance horses swimming in a 100 m pool compared joint angles with passive mobilization overground. Carpus and fetlock range of motion was significantly smaller during swimming, and elbow range did not differ. The carpus had the greatest range of the joints during swimming. The authors suggested swimming may suit horses where a large elbow range with moderate carpus and fetlock extension is wanted, so swimming is not a substitute for every stretch.</p>
+<h2>Neck, back and hip problems</h2>
+<p>The Horse reports that swimming can produce extreme ranges of motion in the hind end (hip, stifle, hock) and that many horses adopt an inverted posture, especially when entering the water, so caution should be used for horses with neck, back or hip injuries. Whether swimming suits a horse is a question for a veterinarian or rehabilitation professional.</p>
+<h2>What the sources do not cover</h2>
+<p>I did not find the swimming guide text on sedation or on water hygiene and skin, so this page makes no claim on those. See <a href="/qa/therapies/water-treadmill-for-horses-what-studies-show/">water treadmill studies</a>.</p>''',
+  src=['swleg','swsanto','wthorse'], rel=['water-treadmill-for-horses-what-studies-show']),
+])
+HELD.update({
+ 'VET-QA-0782':'stretching: passive vs dynamic definitions not directly sourced',
+ 'VET-QA-0786':'stretching: no source for routine-by-injury guidance',
+ 'VET-QA-0806':'water treadmill: working-group user-guide staffing text not seen',
+ 'VET-QA-0790':'swimming: Equine Hydrotherapy swimming guide text on sedation not seen',
+ 'VET-QA-0693':'hydrotherapy: swimming guide text on water microbes/skin not seen',
+})
