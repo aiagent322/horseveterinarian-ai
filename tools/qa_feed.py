@@ -176,3 +176,43 @@ PAGES = [
 <p>This page does not set a target weight for your horse. Make diet changes with your veterinarian or a nutritionist.</p>''',
   src=['osubcs'], rel=['how-much-hay-should-a-horse-eat-each-day','ration-balancers-and-supplements-for-horses']),
 ]
+
+
+S.update({
+ 'azblister': ('University of Arizona Cooperative Extension — Blister Beetles (AZ1796, 2019)', 'https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1796-2019.pdf'),
+})
+
+PAGES.extend([
+ dict(slug='blister-beetles-in-alfalfa-hay', ids=['VET-QA-0572'], urgent=True,
+  q='What should I know about blister beetles in alfalfa hay?',
+  title='Blister Beetles in Alfalfa Hay and Horses',
+  meta='University of Arizona: blister beetles in alfalfa hay carry cantharidin, which stays toxic when dead. If suspected, stop feeding the hay and call your vet.',
+  short='The University of Arizona says blister beetles in alfalfa hay, cubes or pellets carry cantharidin, a toxin that stays toxic in dead beetles and to which horses are especially susceptible. If poisoning is suspected, stop feeding the hay immediately and call your veterinarian.',
+  body='''<h2>What they are</h2>
+<p>The University of Arizona describes blister beetles as a beetle family with about 300 U.S. species, 0.5 to 1.5 inches long, usually black, brown or gray and sometimes with bright spots or stripes. They produce cantharidin, which is harmful to all livestock and especially to horses. It is released when a beetle is crushed or handled roughly, and it stays toxic in dead beetles in hay.</p>
+<h2>Which hay is at risk</h2>
+<ul>
+<li>Alfalfa in baled hay, cubes or pellets can carry blister beetles.</li>
+<li>Beetles are drawn to blooming alfalfa and flowering weeds, so hay cut late or near field edges is more likely to contain them.</li>
+<li>Hay cut with a mechanical conditioner is more likely to contain crushed beetles.</li>
+</ul>
+<h2>Signs listed</h2>
+<ul>
+<li>Blisters or sores on the lips, tongue and gums; heavy salivation; refusing food or water.</li>
+<li>Colic, diarrhea and possibly bloody feces; frequent urination, sometimes blood-tinged.</li>
+<li>Lethargy, stiff gait and "thumps," a rhythmic twitching of the diaphragm and abdominal muscles.</li>
+<li>In severe cases, rapid shock or sudden death.</li>
+</ul>
+<h2>If you suspect it</h2>
+<p>Stop feeding the hay immediately, watch other horses closely and call your veterinarian. The University of Arizona says there is no specific antidote, so treatment is supportive, and the outlook is poor for severe cases.</p>
+<h2>Prevention</h2>
+<ul>
+<li>Buy alfalfa from growers who scout fields and follow an integrated pest management plan.</li>
+<li>If you buy through a dealer, ask about the grower's practices.</li>
+<li>Inspect all hay and feed as you use it for beetles or beetle parts, which can be hard to spot.</li>
+<li>Be cautious with hay cut after bloom or harvested with conditioning or "all-in-one" methods.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The publication does not give a way to confirm a whole hay supply is free of beetles, or advice on sampling or disposing of suspect bales. See <a href="/qa/feeding/how-to-tell-if-hay-is-unsafe-to-feed/">how to tell if hay is unsafe</a> and <a href="/qa/feeding/grass-hay-or-alfalfa-for-horses/">grass hay or alfalfa</a>.</p>''',
+  src=['azblister'], rel=['how-to-tell-if-hay-is-unsafe-to-feed','grass-hay-or-alfalfa-for-horses']),
+])

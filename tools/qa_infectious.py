@@ -325,3 +325,50 @@ PAGES = [
 <p>Fevered horses may stop drinking (Kentucky), and prolonged fever can lead to dehydration (EQUUS). The Kentucky page does not cover the skin pinch test. Call your veterinarian for a horse that is not drinking, has diarrhea, or has other signs of illness; see <a href="/qa/infectious/fever-treatment-and-when-to-call-the-vet/">when to call the vet</a> and <a href="/qa/gi/how-to-increase-a-horses-water-intake/">water intake</a>.</p>''',
   src=['ukyhealth','equusfever'], rel=['fever-treatment-and-when-to-call-the-vet','how-to-take-a-horses-temperature','fever-causes-and-signs']),
 ]
+
+
+S.update({
+ 'ucdtetanus': ('UC Davis Center for Equine Health — Tetanus (health topics page)', 'https://ceh.vetmed.ucdavis.edu/health-topics/tetanus'),
+ 'aaeprabies': ('AAEP — Rabies Vaccination Guidelines', 'https://aaep.org/resource/rabies-vaccination-guidelines/'),
+})
+
+PAGES.extend([
+ dict(slug='signs-of-tetanus-in-horses', ids=['VET-QA-0589'], urgent=True,
+  q='What are the warning signs of tetanus in a horse?',
+  title='Signs of Tetanus in Horses',
+  meta='UC Davis lists tetanus signs in horses: stiffness, lockjaw, spasms, a sawhorse stance and sensitivity to touch or sound. Call your veterinarian right away.',
+  short='UC Davis lists stiffness, lameness or colic (usually after a wound in the prior month), abnormal gait, trembling, muscle spasms, lockjaw, heavy sweating and saliva, a sawhorse stance, and sensitivity to touch, sound and light. Call your veterinarian right away.',
+  body='''<h2>Signs listed by UC Davis</h2>
+<ul>
+<li>Stiffness, lameness or colic, usually with a wound in the prior month.</li>
+<li>Abnormal gait, trembling and muscle spasms.</li>
+<li>Lockjaw: the horse cannot open the mouth.</li>
+<li>Profuse sweating and saliva buildup, with possible feed aspiration.</li>
+<li>Sensitivity to touch, worse with loud sounds or bright light.</li>
+<li>A "sawhorse" stance from leg stiffness.</li>
+<li>Difficulty rising, urinating or defecating, and respiratory failure in severe cases.</li>
+</ul>
+<h2>Risk factors</h2>
+<p>UC Davis says spores enter open wounds, especially puncture wounds, and that wound size does not determine risk because superficial wounds have also been linked to cases. It adds that spores are present in soil and the horse's intestinal tract, and that risk rises when a wound occurs more than six months after the last vaccine.</p>
+<h2>Veterinary care and vaccination</h2>
+<p>UC Davis describes diagnosis from clinical signs and wound history, and treatment with penicillin, tetanus antitoxin and other medications plus a dark, quiet stall with deep bedding and, for severe cases, slinging. This is veterinary care, so call your veterinarian right away if you see these signs. UC Davis says tetanus toxoid is an AAEP core vaccine for all horses, with annual boosters, and that a horse wounded more than six months after vaccination should be revaccinated immediately.</p>
+<h2>What the source does not cover</h2>
+<p>The page does not say whether tetanus is contagious; it describes infection through wound contamination. It does not give first-aid steps for owners. See the <a href="/emergency/wound-care/">wound care guide</a> and <a href="/qa/infectious/fever-causes-and-signs/">fever causes and signs</a>.</p>''',
+  src=['ucdtetanus'], rel=['fever-causes-and-signs']),
+
+ dict(slug='rabies-exposure-in-horses', ids=['VET-QA-0588'], urgent=True,
+  q='What should I do if a horse may have been exposed to rabies?',
+  title='What to Do If a Horse May Be Exposed to Rabies',
+  meta='The AAEP says a vaccinated horse exposed to rabies gets an immediate booster, and state health authorities set monitoring. Call your veterinarian right away.',
+  short='Call your veterinarian right away. The AAEP says a vaccinated horse gets an immediate booster from a licensed veterinarian and is observed for the period state health authorities direct. For an unvaccinated horse, contact state health authorities immediately.',
+  body='''<h2>AAEP guidance after exposure</h2>
+<ul>
+<li><strong>Vaccinated horse:</strong> a licensed veterinarian gives an immediate booster, then the horse is observed for the number of days state health authorities direct. The horse must have proof of a USDA-approved rabies vaccine.</li>
+<li><strong>Unvaccinated horse:</strong> contact state health authorities right away. The AAEP says their options may include isolation for up to six months with immediate post-exposure vaccination, or immediate euthanasia.</li>
+<li><strong>Who decides:</strong> state public health officials determine the observation period for vaccinated horses and the monitoring or disposition for unvaccinated horses.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The AAEP guidelines do not address human safety around a possibly exposed horse, and they do not list signs of rabies. Call your veterinarian and local public health authorities, and keep your vaccination records ready.</p>
+<p>See <a href="/qa/infectious/signs-of-west-nile-virus/">signs of West Nile virus</a> for another disease that can affect the nervous system.</p>''',
+  src=['aaeprabies'], rel=['signs-of-west-nile-virus']),
+])

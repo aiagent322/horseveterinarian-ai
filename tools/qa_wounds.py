@@ -163,3 +163,32 @@ PAGES = [
 <p>The sources reviewed give no recovery timeline, recheck schedule or full list of recovery signs; EquiMed does not describe improvement signs at all. Keep your vet informed and follow their monitoring instructions; call right away if gums turn pale again, the horse becomes depressed, cold or sweaty, or breathing or pulse worsen. See <a href="/qa/wounds/shock-causes-signs-and-first-aid/">causes, signs and first aid</a>.</p>''',
   src=['equimedshock','hcshock'], rel=['shock-causes-signs-and-first-aid','when-to-call-the-vet-for-a-horse-wound','signs-of-wound-infection']),
 ]
+
+
+S.update({
+ 'equussnake': ('EQUUS — Snake bite article (equusmagazine.com, "snake_bite_081710")', 'https://equusmagazine.com/injuries-and-first-aid/snake_bite_081710'),
+})
+
+PAGES.extend([
+ dict(slug='what-to-do-if-a-snake-bites-your-horse', ids=['VET-QA-0573'], urgent=True,
+  q='What should I do after a suspected rattlesnake bite to my horse?',
+  title='What to Do If a Snake Bites Your Horse',
+  meta='EQUUS says to call your veterinarian right away after a snake bite, and not to trap the snake, suck out venom or apply a tourniquet.',
+  short='Call your veterinarian right away. EQUUS says not to try to trap the snake, not to suck out the venom, and not to apply a tourniquet. You do not need to identify the species before treatment starts.',
+  body='''<h2>Do (EQUUS)</h2>
+<ul>
+<li>Call your veterinarian right away for guidance.</li>
+<li>Keep dogs and cats away from the snake, since a bite could be fatal to them.</li>
+<li>If the snake is trapped in a structure, call a professional to remove it.</li>
+<li>Identifying the snake's species is not needed before treatment starts.</li>
+</ul>
+<h2>Do not (EQUUS)</h2>
+<ul>
+<li>Do not try to trap the snake. EQUUS calls this a dangerous waste of time.</li>
+<li>Do not try to suck out the venom. It does not help the horse, and venom entering a cut in your mouth could harm you.</li>
+<li>Do not apply a tourniquet. It can cause other problems and does not effectively stop toxins from spreading.</li>
+</ul>
+<h2>What the source does not cover</h2>
+<p>The article is about snake bites in general and does not single out rattlesnakes. It does not discuss breathing or bites to the face, or antivenom and other treatment. Your veterinarian decides treatment. See the <a href="/qa/wounds/when-to-call-the-vet-for-a-horse-wound/">wound guide</a> and <a href="/qa/wounds/shock-causes-signs-and-first-aid/">shock first aid</a>.</p>''',
+  src=['equussnake'], rel=['when-to-call-the-vet-for-a-horse-wound','shock-causes-signs-and-first-aid']),
+])

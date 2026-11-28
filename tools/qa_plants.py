@@ -11,7 +11,7 @@ S.update({
 })
 HELD = {}
 PAGES = [
- dict(slug='what-to-do-if-a-horse-eats-a-poisonous-plant', ids=[], urgent=True,
+ dict(slug='what-to-do-if-a-horse-eats-a-poisonous-plant', ids=['VET-QA-0569'], urgent=True,
   q='What should I do if my horse eats a poisonous plant?',
   title='What to Do If a Horse Eats a Poisonous Plant',
   meta='Call your veterinarian right away, remove the horse from the plant or hay, and save a sample or photos of the plant. Some poisonings cause permanent damage.',
@@ -76,7 +76,7 @@ PAGES = [
 <p>The University of Tennessee advises limiting access to red maple trees, checking pastures after storms or high winds, removing fallen leaves and providing enough forage. UConn Extension adds that dried or wilted maple leaves should be removed from pastures, especially after storms. See <a href="/qa/toxic-plants/what-to-do-if-a-horse-eats-a-poisonous-plant/">what to do</a>.</p>''',
   src=['utplants','usefp2','uconnplants'], rel=['what-to-do-if-a-horse-eats-a-poisonous-plant','most-common-poisonous-plants-for-horses','preventing-plant-poisoning-in-horses']),
 
- dict(slug='oleander-poisoning-in-horses', ids=[], urgent=True,
+ dict(slug='oleander-poisoning-in-horses', ids=['VET-QA-0570'], urgent=True,
   q='Is oleander poisonous to horses, and what are the signs?',
   title='Oleander Poisoning in Horses',
   meta='Oleander is toxic to horses, and dried leaves and clippings stay toxic. Colic, trouble standing or an irregular pulse need a vet at once. Keep it from pasture.',

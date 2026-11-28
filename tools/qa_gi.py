@@ -288,3 +288,53 @@ PAGES = [
 <p>This page gives no feed amounts or schedules, and the sources do not diagnose a specific horse. OSU shows no publication date. Weight loss can also come from dental disease, parasites or endocrine disease; see <a href="/qa/gi/pot-belly-in-horses-causes-and-tests/">pot belly causes and tests</a> and <a href="/qa/metabolic/signs-of-ppid-cushings/">signs of PPID</a>.</p>''',
   src=['osurefeed','lsumal'], rel=['pot-belly-in-horses-causes-and-tests','signs-of-gastric-ulcers','pot-belly-in-horses-diet']),
 ]
+
+
+S.update({
+ 'equuschoke': ('EQUUS — Choke response article (equusmagazine.com, "response-choke-53083")', 'https://equusmagazine.com/horse-care/response-choke-53083'),
+})
+
+PAGES.extend([
+ dict(slug='signs-of-choke-in-horses', ids=['VET-QA-0515'], urgent=True,
+  q='What are the signs of choke in a horse?',
+  title='Signs of Choke in Horses',
+  meta='EQUUS lists the signs of choke: a sudden stop eating, gagging, neck stretching, heavy drooling and food from the nose. Call your vet; it is an emergency.',
+  short='EQUUS lists a sudden stop in eating, coughing, gagging or retching with neck stretching or head shaking, heavy drooling with food-containing nasal discharge, and discomfort such as sweating or pawing. Call your veterinarian. EQUUS says choke lasting more than a few minutes is an emergency.',
+  body='''<h2>Signs listed by EQUUS</h2>
+<ul>
+<li>A sudden stop in eating, sometimes with an alarmed or confused look.</li>
+<li>Coughing, gagging or retching, often with neck stretching or head shaking.</li>
+<li>Heavy drooling and nasal discharge that contains bits of food.</li>
+<li>Discomfort such as sweating or pawing.</li>
+</ul>
+<h2>How serious it is</h2>
+<p>EQUUS says choke lasting more than a few minutes is an emergency, so call your veterinarian. It also says that, unlike choking in people, choke does not interfere with breathing and often resolves on its own, but that is not a reason to wait: watch for cough, fever or a runny nose in the days afterward and call right away if they appear, because aspiration pneumonia may have developed.</p>
+<h2>What the source does not cover</h2>
+<p>The article does not say how long to wait before a veterinarian must see the horse, and it does not describe veterinary treatment. See <a href="/qa/gi/what-not-to-do-if-a-horse-is-choking/">what to do and not do while you wait</a> and the <a href="/emergency/choke/">choke emergency guide</a>.</p>''',
+  src=['equuschoke'], rel=['what-not-to-do-if-a-horse-is-choking']),
+
+ dict(slug='what-not-to-do-if-a-horse-is-choking', ids=['VET-QA-0516'], urgent=True,
+  q='What should I avoid doing if my horse may be choking?',
+  title='What Not to Do If Your Horse Is Choking',
+  meta='EQUUS advice for choke: call your vet, remove feed and water, keep the horse calm, and do not squirt water, give remedies or rub the neck.',
+  short='Call your veterinarian. EQUUS says to remove all hay, feed and water, keep the horse calm with the head lowered, and not to squirt water into the mouth, give medications or home remedies, or rub the neck.',
+  body='''<h2>Do first (EQUUS)</h2>
+<ul>
+<li>Call the veterinarian. Choke lasting more than a few minutes is an emergency.</li>
+<li>Remove all hay, feed and water, and do not let the horse graze.</li>
+<li>Keep the horse calm and standing quietly with the head lowered. If he is in pasture, move him to a stall or dry lot; a nearby companion may help.</li>
+<li>Wipe food-containing nasal discharge away with a clean rag and note its color, volume and consistency. Photos can help.</li>
+<li>Tell the vet if blood, foreign objects or anything other than food comes from the nose or mouth, or if the discharge stops.</li>
+</ul>
+<h2>Do not (EQUUS)</h2>
+<ul>
+<li>Do not squirt water into the mouth. EQUUS says this raises the risk of aspiration pneumonia.</li>
+<li>Do not give medications or home remedies. EQUUS says they may worsen the esophageal lining.</li>
+<li>Do not rub the neck, which may cause injury.</li>
+</ul>
+<h2>Afterward</h2>
+<p>EQUUS says to watch for cough, fever or a runny nose within a few days after choke and to call the vet right away if they appear.</p>
+<h2>What the source does not cover</h2>
+<p>The article does not mention stomach tubes or other veterinary treatment. See <a href="/qa/gi/signs-of-choke-in-horses/">signs of choke</a> and the <a href="/emergency/choke/">choke emergency guide</a>.</p>''',
+  src=['equuschoke'], rel=['signs-of-choke-in-horses']),
+])
