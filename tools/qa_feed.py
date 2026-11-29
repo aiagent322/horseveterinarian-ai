@@ -227,12 +227,12 @@ PAGES.extend([
   q='What should I do if my horse breaks into the feed room and eats a large amount of grain?',
   title='Horse Broke Into the Feed Room: What to Do',
   meta='AAEP: if a horse breaks into the feed room and binges on grain, call your veterinarian immediately, before symptoms appear. Laminitis can follow.',
-  short='The AAEP says to call your veterinarian immediately after a grain binge, before symptoms appear, so corrective action can start early. Do not wait for signs of laminitis, and do not keep feeding grain or pasture; the AAEP says to feed only grass hay until your veterinarian advises otherwise.',
+  short='The AAEP says to call your veterinarian immediately after a grain binge, before symptoms appear, so corrective action can start early. Do not wait for signs of laminitis. For a horse being treated for laminitis, the AAEP says to stop all grain-based feeds and pasture and feed only grass hay until your veterinarian advises otherwise.',
   body='''<h2>What the AAEP says to do</h2>
 <ul>
 <li>Call your veterinarian immediately, before symptoms appear, so corrective action can start early.</li>
 <li>Treat suspected laminitis as a medical emergency and contact your veterinarian right away.</li>
-<li>Stop all grain-based feeds and pasture during an episode, and feed only grass hay until your veterinarian advises otherwise.</li>
+<li>For a horse being treated for laminitis, the AAEP says to stop all grain-based feeds and pasture and feed only grass hay until your veterinarian advises otherwise; ask your veterinarian what to feed after a binge.</li>
 <li>Store all grain securely out of the horse's reach.</li>
 </ul>
 <h2>Early signs of acute laminitis (AAEP)</h2>
@@ -243,7 +243,7 @@ PAGES.extend([
 <li>A "sawhorse stance," with the front feet stretched forward and the hind feet under the body.</li>
 </ul>
 <h2>What not to do</h2>
-<p>Do not wait for symptoms to develop before calling after a grain binge, and do not keep feeding grain-based feeds or pasture during an acute episode.</p>
+<p>Do not wait for symptoms to develop before calling after a grain binge.</p>
 <h2>What the source does not cover</h2>
 <p>The AAEP page does not say how much grain is dangerous, how to treat colic from overeating, or what to do about feed intended for other species. Your veterinarian will ask what and how much was eaten and when. See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a> and <a href="/qa/lameness/preventing-laminitis-and-founder/">preventing laminitis</a>.</p>''',
   src=['aaeplam'], rel=[]),
@@ -352,7 +352,7 @@ PAGES.extend([
   short='Michigan State University Extension says forage should be the base of a mini\'s diet at no less than 1% of body weight, with a target body condition score of 5 to 6. The Horse notes minis are prone to obesity, which raises the risk of hyperlipemia. Weigh the hay, check weight regularly and use a grazing muzzle if overweight.',
   body='''<h2>Planning the ration</h2>
 <ul>
-<li><strong>Forage:</strong> at least 1% of body weight (Michigan State, Waite, 2015); an average 200-pound mini needs about 2 to 4 pounds daily. The Horse (Sept 2026) cites 1.5% to 2.0% of body weight, about 3 pounds for a 200-pound mini, and says to weigh the hay.</li>
+<li><strong>Forage:</strong> at least 1% of body weight (Michigan State, Waite, 2015); an average 200-pound mini should receive at least 2 to 4 pounds of forage daily. The Horse (Sept 2026) cites 1.5% to 2.0% of body weight, about 3 pounds for a 200-pound mini, and says to weigh the hay.</li>
 <li>Choose fine, soft, leafy hay, and do not feed on the ground, because sand or dirt can cause colic.</li>
 <li>Use grain only if forage does not meet needs, weigh rather than scoop it, and split it into small feedings. A ration balancer adds nutrients with few calories.</li>
 <li>Overweight minis on pasture should wear a grazing muzzle, and access to early spring pasture should be limited to reduce laminitis risk.</li>
