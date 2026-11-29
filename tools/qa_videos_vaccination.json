@@ -1,7 +1,7 @@
 {
  "videos": [
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "owner_released",
    "clinical_reviewed_by": "",
    "clinical_reviewed_on": "",
    "commercial_note": "",
@@ -10,10 +10,12 @@
    "publisher": "UConn Extension",
    "status": "source_verified",
    "title": "Protecting Your Horses from EEE",
-   "youtube_id": "D4yBIlUkClA"
+   "youtube_id": "D4yBIlUkClA",
+   "released_by": "Rex Wager",
+   "released_on": "2026-11-29"
   },
   {
-   "clinical_review": "not_performed",
+   "clinical_review": "owner_released",
    "clinical_reviewed_by": "",
    "clinical_reviewed_on": "",
    "commercial_note": "",
@@ -22,7 +24,9 @@
    "publisher": "CSU College of Veterinary Medicine and Biomedical Sciences",
    "status": "source_verified",
    "title": "Clinical Tips in Equine Reproduction: Vaccination of pregnant mares to prevent EHV-1 abortion",
-   "youtube_id": "Sbw-ZWZPFbs"
+   "youtube_id": "Sbw-ZWZPFbs",
+   "released_by": "Rex Wager",
+   "released_on": "2026-11-29"
   }
  ],
  "pages": {
