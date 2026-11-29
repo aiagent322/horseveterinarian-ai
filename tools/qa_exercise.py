@@ -78,7 +78,7 @@ PAGES = [
   q='What are common signs of dehydration in horses?',
   title='Signs of Dehydration in Horses',
   meta='Check gum moisture, capillary refill and the skin pinch test. Dry or tacky gums, slow refill or skin that stays tented mean you should call your vet.',
-  short='Healthy gums are moist, smooth and pink, capillary refill takes about 1 to 2 seconds, and skin on the neck or shoulder returns flat within about 1 to 3 seconds. Slow skin return, dry or tacky gums or slow capillary refill point to dehydration or poor circulation, so call your veterinarian.',
+  short='Healthy gums are moist, smooth and pink, capillary refill takes about 1 to 2 seconds, and skin on the neck or shoulder returns flat within about 1 to 3 seconds. Slow skin return, dry or tacky gums or slow capillary refill are reasons to call your veterinarian.',
   body='''<h2>Checks (Penn State Extension)</h2>
 <ul>
 <li><strong>Gums:</strong> moist, smooth and pink; pale or dark red gums are abnormal and a veterinarian should be contacted.</li>
