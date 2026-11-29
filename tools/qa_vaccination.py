@@ -213,3 +213,87 @@ PAGES.extend([
 <p>The page shows no publication date and does not say how risk-based exposure should change the schedule. Ask your veterinarian. See <a href="/qa/vaccination/how-often-do-horses-need-vaccines/">how often horses need vaccines</a> and <a href="/qa/parasites/fecal-egg-counts-and-signs-of-worms/">fecal egg counts</a>.</p>''',
   src=['tuftswell'], rel=['how-often-do-horses-need-vaccines','which-vaccines-do-horses-need']),
 ])
+
+# Batch 1 (AAEP 2026 chart): sources and pages added 2026-11-29
+S.update({
+ 'aaepadult2026': ('AAEP — Vaccinations for Adult Horses chart (2026 revision)', 'https://aaep.org/wp-content/uploads/2020/05/Revised-Adult-Horse-Vaccine-Chart-FINAL-2026.pdf'),
+ 'aaepguide': ('AAEP — Vaccination Guidelines (core and risk-based vaccines)', 'https://aaep.org/guidelines-resources/vaccination-guidelines/'),
+ 'aaeppassive': ('AAEP — Vaccination and Passive Transfer (reviewed by AAEP Infectious Disease Committee, 2021)', 'https://aaep.org/guidelines-resources/vaccination-guidelines/vaccination-and-passive-transfer/'),
+ 'merckbreed': ('Merck Veterinary Manual — Vaccination in Breeding Horses (P. L. Sertich; full review Feb 2021)', 'https://www.merckvetmanual.com/veterinary/management-and-nutrition/management-of-reproduction-horses/vaccination-in-breeding-horses'),
+})
+PAGES.extend([
+ dict(slug='tetanus-booster-after-horse-wound-or-surgery', ids=[], urgent=False,
+  q='Does my horse need a tetanus booster after a wound or before surgery?',
+  title='Horse Tetanus Booster After a Wound',
+  meta='The AAEP says a horse needs a tetanus booster at a penetrating injury or before surgery if its last dose was over 6 months ago. Ask your vet.',
+  short="The AAEP adult vaccine chart says to give a tetanus booster at the time of a penetrating injury, or before surgery, if the horse's last tetanus dose was given more than 6 months earlier. Tell your veterinarian the date of the last dose.",
+  body='''<h2>What the AAEP chart says (2026)</h2>
+<ul>
+<li>Tetanus is one of the four AAEP core vaccines, along with EEE/WEE, West Nile virus and rabies.</li>
+<li>Previously vaccinated adult horses are revaccinated every year.</li>
+<li>Adults that are unvaccinated or have no vaccination history get a 2-dose series, with the second dose 4 to 6 weeks after the first, then yearly revaccination.</li>
+<li>A booster is given at the time of a penetrating injury, or before surgery, if the last dose was given more than 6 months earlier.</li>
+</ul>
+<h2>What to do</h2>
+<ul>
+<li>Call your veterinarian about the wound itself. A vaccine schedule does not replace an exam. See <a href="/emergency/wound-care/">wound care and first aid</a>.</li>
+<li>Find the date of your horse's last tetanus vaccine in your records and tell your veterinarian, because the 6-month point decides whether a booster is listed.</li>
+<li>If you have no records, tell your veterinarian the history is unknown. See <a href="/qa/vaccination/vaccinating-a-horse-with-no-vaccination-records/">vaccinating a horse with no records</a>.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>The chart entry is a vaccination schedule. It does not describe wound care or other treatment, and it does not define which injuries count as penetrating. Your veterinarian decides what your horse needs.</p>''',
+  src=['aaepadult2026', 'aaepguide'], rel=['which-vaccines-do-horses-need', 'aaep-core-vaccine-boosters-for-adult-horses', 'vaccinating-a-horse-with-no-vaccination-records']),
+ dict(slug='aaep-core-vaccine-boosters-for-adult-horses', ids=[], urgent=False,
+  q='How often do adult horses need core vaccine boosters, and when is every 6 months considered?',
+  title='AAEP Core Vaccine Boosters for Adults',
+  meta='AAEP chart: adult horses get yearly core boosters, EEE/WEE and West Nile before mosquito season. A 6-month interval may apply. Ask your vet.',
+  short='For previously vaccinated adults, the AAEP chart lists yearly boosters for tetanus and rabies, and yearly boosters before vector (mosquito) season for EEE/WEE and West Nile virus. It says to consider a 6-month interval for EEE/WEE in horses under 5 and in endemic regions with long vector seasons, and for West Nile virus in endemic regions with long vector seasons.',
+  body='''<h2>Previously vaccinated adults (AAEP 2026)</h2>
+<ul>
+<li>EEE/WEE: yearly revaccination, before the start of vector season.</li>
+<li>West Nile virus: yearly revaccination, before the start of vector season.</li>
+<li>Tetanus: yearly revaccination.</li>
+<li>Rabies: yearly revaccination.</li>
+</ul>
+<h2>Unvaccinated adults or unknown history</h2>
+<ul>
+<li>EEE/WEE, tetanus and West Nile virus: a 2-dose series, with the second dose 4 to 6 weeks after the first, then yearly revaccination. For EEE/WEE and West Nile, the yearly booster goes in before vector season.</li>
+<li>Rabies: a single dose, then yearly revaccination.</li>
+</ul>
+<h2>When a 6-month interval is considered</h2>
+<ul>
+<li>EEE/WEE: horses under 5 years old, and horses living in endemic regions with extended vector seasons.</li>
+<li>West Nile virus: endemic regions with extended vector seasons.</li>
+</ul>
+<h2>What to do</h2>
+<ul>
+<li>Ask your veterinarian when vector season starts where your horse lives and whether your area counts as an extended season.</li>
+<li>Keep dated vaccine records so the next due date is clear.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>The chart does not say which regions count as endemic or when mosquito season starts in a given place. Risk-based vaccines such as influenza, EHV and strangles have their own schedules. The AAEP says vaccination programs should be developed with a licensed veterinarian. See <a href="/qa/vaccination/how-often-do-horses-need-vaccines/">how often horses need vaccines</a>.</p>''',
+  src=['aaepadult2026', 'aaepguide'], rel=['how-often-do-horses-need-vaccines', 'which-vaccines-do-horses-need', 'tetanus-booster-after-horse-wound-or-surgery']),
+ dict(slug='pregnant-mare-vaccine-timing-aaep', ids=[], urgent=False,
+  q='When should a pregnant mare be vaccinated, and which vaccines are avoided during pregnancy?',
+  title='Pregnant Mare Vaccine Timing (AAEP)',
+  meta='The AAEP says vaccinate broodmares 4 to 6 weeks before foaling. Anthrax is not advised in pregnancy; EVA only if high risk. Ask your vet.',
+  short='The AAEP recommends vaccinating broodmares 4 to 6 weeks before foaling, both to protect the mare and to raise antibody levels in her colostrum. It notes that most vaccines used in late gestation do not carry a safe-for-pregnant-mares claim, so your veterinarian chooses the products. The AAEP chart does not recommend anthrax vaccine during gestation, or EVA vaccine unless the risk is high.',
+  body='''<h2>Why the 4 to 6 week window</h2>
+<p>The AAEP says broodmare vaccination 4 to 6 weeks before foaling protects the mare and increases the antibodies passed to the foal in colostrum. It also notes that most vaccines used in late gestation are not labeled as safe for use in pregnant mares, so product choice belongs with your veterinarian.</p>
+<h2>Core vaccines for broodmares (AAEP 2026)</h2>
+<ul>
+<li>EEE/WEE, tetanus and West Nile virus, previously vaccinated mares: yearly, 4 to 6 weeks before foaling.</li>
+<li>EEE/WEE and tetanus, unvaccinated mares or unknown history: a 2-dose series, then revaccination 4 to 6 weeks before foaling. Your veterinarian sets the spacing.</li>
+<li>West Nile virus, unvaccinated mares: the chart prefers vaccinating when the mare is open (not pregnant). In high-risk areas the primary series used for unvaccinated adults is started.</li>
+<li>Rabies: yearly, 4 to 6 weeks before foaling, or before breeding. Because immunity lasts a long time, it can be given after foaling but before breeding, which reduces the number of vaccines given before foaling.</li>
+</ul>
+<h2>Risk-based vaccines in pregnancy</h2>
+<ul>
+<li>EHV (rhinopneumonitis): the AAEP chart lists a 3-dose series at 5, 7 and 9 months of gestation, using a product labeled to prevent EHV abortion. The Merck Veterinary Manual also gives 5, 7 and 9 months.</li>
+<li>Anthrax: not recommended during gestation.</li>
+<li>Equine viral arteritis (EVA): not recommended unless the mare is high risk. A mare in foal should be vaccinated only after foaling and at least 3 weeks before breeding. The manufacturer does not recommend use in pregnant mares, especially in the last 2 months of pregnancy.</li>
+</ul>
+<h2>What the sources do not cover</h2>
+<p>Other risk-based vaccines, such as influenza, strangles, Potomac horse fever, botulism and rotavirus, have their own timing for mares. Ask your veterinarian or check the AAEP chart. This page does not cover foal vaccines. See <a href="/qa/vaccination/vaccinating-foals-and-broodmares/">vaccinating foals and broodmares</a> and <a href="/qa/mare-foaling/">mare and foaling questions</a>.</p>''',
+  src=['aaepadult2026', 'aaeppassive', 'merckbreed'], rel=['vaccinating-foals-and-broodmares', 'which-vaccines-do-horses-need', 'aaep-core-vaccine-boosters-for-adult-horses']),
+])

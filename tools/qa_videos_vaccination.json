@@ -1,0 +1,40 @@
+{
+ "videos": [
+  {
+   "clinical_review": "owner_released",
+   "clinical_reviewed_by": "",
+   "clinical_reviewed_on": "",
+   "commercial_note": "",
+   "metadata_checked_on": "2026-11-29",
+   "metadata_source": "youtube_oembed",
+   "publisher": "UConn Extension",
+   "status": "source_verified",
+   "title": "Protecting Your Horses from EEE",
+   "youtube_id": "D4yBIlUkClA",
+   "released_by": "Rex Wager",
+   "released_on": "2026-11-29"
+  },
+  {
+   "clinical_review": "owner_released",
+   "clinical_reviewed_by": "",
+   "clinical_reviewed_on": "",
+   "commercial_note": "",
+   "metadata_checked_on": "2026-11-29",
+   "metadata_source": "youtube_oembed",
+   "publisher": "CSU College of Veterinary Medicine and Biomedical Sciences",
+   "status": "source_verified",
+   "title": "Clinical Tips in Equine Reproduction: Vaccination of pregnant mares to prevent EHV-1 abortion",
+   "youtube_id": "Sbw-ZWZPFbs",
+   "released_by": "Rex Wager",
+   "released_on": "2026-11-29"
+  }
+ ],
+ "pages": {
+  "aaep-core-vaccine-boosters-for-adult-horses": [
+   "D4yBIlUkClA"
+  ],
+  "pregnant-mare-vaccine-timing-aaep": [
+   "Sbw-ZWZPFbs"
+  ]
+ }
+}
