@@ -281,6 +281,6 @@ PAGES.extend([
 <h2>How a vet investigates</h2>
 <p>Endoscopy of the nasal passage, skull X-rays and CT, and sampling sinus fluid in a sedated standing horse for culture. Treatment of secondary sinusitis involves removing the affected cheek teeth or cysts.</p>
 <h2>What to do</h2>
-<p>The manual gives no specific timing, but one-sided discharge, facial swelling, tearing from one eye and noisy breathing are signs of sinus disorders, so arrange a veterinary evaluation and report the side, smell and any facial swelling. See <a href="/qa/respiratory/causes-of-nasal-discharge-in-horses/">causes of nasal discharge</a> and <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a>.</p>''',
+<p>The manual gives no specific timing, but one-sided discharge, facial swelling, tearing from one eye and noisy breathing are reasons to arrange a veterinary evaluation and report the side, smell and any facial swelling. See <a href="/qa/respiratory/causes-of-nasal-discharge-in-horses/">causes of nasal discharge</a> and <a href="/qa/dental/signs-of-dental-problems-in-horses/">signs of dental problems</a>.</p>''',
   src=['msdsinus'], rel=['signs-of-dental-problems-in-horses','common-dental-problems-and-treatment','when-to-call-the-vet-for-eating-problems']),
 ])
