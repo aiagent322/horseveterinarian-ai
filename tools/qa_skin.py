@@ -46,7 +46,7 @@ PAGES = [
   body='''<h2>Treatment steps (Penn State Extension)</h2>
 <ul>
 <li>Minor cases: bathe with an antimicrobial soap, then curry and brush to support healing.</li>
-<li>Soften scabs before removing them, since the skin underneath is tender; do not pull them off dry.</li>
+<li>Soften scabs before removing them: the area may be tender, and softening makes removal easier and more comfortable for the horse.</li>
 <li>Keep the horse dry and reduce exposure to wet conditions and caked mud.</li>
 <li>A topical antimicrobial product may be added if needed.</li>
 <li>Severe cases: a veterinarian may give antibiotic injections and may take a skin biopsy to confirm the diagnosis.</li>
@@ -175,7 +175,7 @@ PAGES = [
 <li>Hives can come back as medication wears off (MSD).</li>
 </ul>
 <h2>Monitoring and when to call</h2>
-<p>The sources reviewed give no set monitoring period, so call your veterinarian when you first see hives. <strong>Treat it as an emergency</strong> if swelling spreads to the face or airways, breathing becomes difficult, gums turn very pale, or the horse collapses: severe cases can progress to anaphylaxis (MSD). See <a href="/qa/skin/signs-of-anaphylaxis-and-severe-allergic-reactions/">anaphylaxis signs</a>.</p>
+<p>The sources reviewed give no set monitoring period, so call your veterinarian when you first see hives. <strong>Treat it as an emergency</strong> if swelling extends to the airways, breathing becomes difficult, gums turn very pale or the horse goes into shock: hives can precede anaphylaxis (Merck, MSD). See <a href="/qa/skin/signs-of-anaphylaxis-and-severe-allergic-reactions/">anaphylaxis signs</a>.</p>
 <h2>Long-term effects</h2>
 <p>MSD describes chronic cases as rare and gives no recurrence figures for horses. UC Davis describes a case that relapsed a few weeks after treatment and responded to a second course.</p>''',
   src=['merckana','msdurt','ucdskin'], rel=['hives-treatment-and-care','common-causes-of-hives-in-horses','signs-of-anaphylaxis-and-severe-allergic-reactions']),
@@ -367,7 +367,7 @@ PAGES = [
 <li>Following veterinary and product instructions improves results; early treatment limits discomfort and spread.</li>
 <li>With topical treatment, hair usually regrows within one to four weeks; untreated, the infection can clear on its own but may take a month or more.</li>
 </ul>
-<p>Isolate affected horses, give each horse its own tack and disinfect tack, blankets and grooming tools. The sources reviewed give no doses, and they do not cover other types of fungal skin infection in detail. See <a href="/qa/skin/preventing-ringworm-and-fungal-infections/">prevention</a>.</p>''',
+<p>Give each horse its own tack and disinfect tack, blankets and grooming tools. The sources reviewed do not say whether an affected horse should be kept apart, so ask your veterinarian. They give no doses and do not cover other types of fungal skin infection in detail. See <a href="/qa/skin/preventing-ringworm-and-fungal-infections/">prevention</a>.</p>''',
   src=['ucdring','ucdskin'], rel=['signs-of-ringworm-and-fungal-skin-infections','preventing-ringworm-and-fungal-infections','when-to-call-the-vet-for-skin-problems']),
 
  dict(slug='preventing-ringworm-and-fungal-infections', ids=['VET-QA-0454', 'VET-QA-0595'], urgent=False,
@@ -433,7 +433,7 @@ PAGES = [
 <li>Pastern dermatitis keeps returning; early diagnosis helps prevent severe chronic changes.</li>
 </ul>
 <h2>Emergency</h2>
-<p><strong>Call immediately</strong> for swelling that spreads to the face or airways, trouble breathing, very pale gums, collapse or a sudden widespread reaction (Merck). See <a href="/qa/skin/signs-of-anaphylaxis-and-severe-allergic-reactions/">anaphylaxis signs</a> and <a href="/emergency/wound-care/">wound care</a>.</p>''',
+<p><strong>Call immediately</strong> for swelling that extends to the airways, severe trouble breathing, very pale gums or shock (Merck). See <a href="/qa/skin/signs-of-anaphylaxis-and-severe-allergic-reactions/">anaphylaxis signs</a> and <a href="/emergency/wound-care/">wound care</a>.</p>''',
   src=['ucdskin','umnscr','psurain','ucdring','merckana'], rel=['common-causes-of-skin-conditions-in-horses','signs-of-anaphylaxis-and-severe-allergic-reactions','preventing-skin-problems-in-horses']),
 ]
 
