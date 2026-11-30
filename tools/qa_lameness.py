@@ -322,7 +322,7 @@ PAGES = [
 <li>A black spot in normally pale horn when the sole is pared, and black pus. Drainage may appear at the coronary band ("gravel").</li>
 </ul>
 <h2>Diagnosis and treatment</h2>
-<p>Hoof testers usually cause marked pain, though the whole foot is often sensitive. The goal of treatment is drainage. A vet or farrier opens the abscess just enough to drain it. The Horse says the horse should be more comfortable within about 24 hours of drainage, and that opening at the coronary band can leave a crack that takes months to grow out. Afterward the foot is soaked, poulticed or bandaged and tetanus prophylaxis is given; antibiotics are usually not needed (Minnesota).</p>
+<p>Hoof testers usually cause marked pain, though the whole foot is often sensitive. The goal of treatment is drainage. A vet or farrier opens the abscess just enough to drain it. Afterward the foot is soaked, poulticed or bandaged and tetanus prophylaxis is given; antibiotics are usually not needed (Minnesota).</p>
 <h2>Outlook</h2>
 <p>Excellent for uncomplicated solar abscesses; guarded to poor if joint structures or the pedal bone are involved, which is uncommon (Minnesota). Call your vet or farrier right away if you suspect an abscess (The Horse). See <a href="/qa/lameness/when-to-call-the-vet-for-hoof-problems/">when to call the vet</a>.</p>''',
   src=['umnabs','horsehoof'], rel=['when-to-call-the-vet-for-hoof-problems','bruised-sole-causes-and-treatment','hot-hooves-causes']),
@@ -387,7 +387,7 @@ PAGES = [
 <ul>
 <li><strong>Suspected laminitis.</strong> UC Davis says to call a veterinarian immediately; the AAEP calls it an emergency, though not a "5-minute" one. See <a href="/qa/lameness/signs-of-laminitis-and-founder/">signs of laminitis</a>.</li>
 <li><strong>Suspected hoof abscess.</strong> The Horse says to call your vet or farrier right away. Sudden severe lameness may be mistaken for a fracture (University of Minnesota textbook).</li>
-<li><strong>A penetrating injury</strong> to the hoof should be seen by a vet immediately (BHS).</li>
+<li><strong>A penetrating injury</strong> to the hoof should be seen by a vet immediately.</li>
 <li><strong>A bruised sole</strong> when the horse is lame, the bruise is very large, there is no improvement, or symptoms continue or worsen; X-rays may be needed to rule out a pedal bone fracture in severe cases (BHS).</li>
 </ul>
 <p>Do not wait for a hot, sore foot to settle. See <a href="/qa/lameness/hot-hooves-causes/">causes of hot hooves</a> and our <a href="/emergency/lameness/">lameness emergency guide</a>.</p>''',
@@ -476,7 +476,7 @@ PAGES = [
 <h2>Treatment and management</h2>
 <ul>
 <li>Texas A&amp;M describes a multifaceted approach: adjusting activity, managing body weight and condition, appropriate hoof care, and medical and surgical therapy. It advises working with your veterinarian on an individualized plan.</li>
-<li>AAEP (an article reviewed in 2016) lists categories of joint treatment: joint-injected lubricants, injectable cartilage products, corticosteroids, oral supplements and anti-inflammatory drugs. It says owners should rely on their veterinarian to decide when joint injections are appropriate, and that X-ray changes often mean damage is already irreversible.</li>
+<li>AAEP (an article reviewed in 2016) lists categories of joint treatment: joint-injected lubricants, injectable cartilage products, corticosteroids, oral supplements and anti-inflammatory drugs. It says owners should rely on their veterinarian to decide when joint injections are appropriate.</li>
 <li>AAEP notes anti-inflammatory drugs can cause stomach ulcers and reduced kidney blood flow. Do not give pain medication without veterinary direction.</li>
 <li>The article's evidence claims for supplements are mixed and some trials were industry-funded; see <a href="/qa/lameness/joint-supplements-for-arthritis/">joint supplements</a>.</li>
 </ul>
@@ -525,7 +525,7 @@ PAGES = [
 <li>Bone cysts, most common in young Thoroughbreds aged 1 to 2 years, can first show as lameness when training starts; swelling is common but some horses are severely lame with none.</li>
 </ul>
 <h2>Locked stifle</h2>
-<p>The patellar ligament can catch and lock the leg in extension, then release with a sudden jerk. Milder cases show delayed release when the horse starts to move or slows down, and repeated episodes can cause low-grade lameness and reluctance on deep footing or hills (Merck Veterinary Manual). Owners often mistake a true lock for a broken leg; call your veterinarian rather than guessing.</p>
+<p>The patellar ligament can catch and lock the leg in extension, then release with a sudden jerk. Milder cases show delayed release when the horse starts to move or slows down, and repeated episodes can cause low-grade lameness and reluctance on deep footing or hills (Merck Veterinary Manual). Call your veterinarian rather than guessing.</p>
 <h2>How it is diagnosed</h2>
 <ul>
 <li>The type of lameness and any audible grating guide the assessment (Merck).</li>
