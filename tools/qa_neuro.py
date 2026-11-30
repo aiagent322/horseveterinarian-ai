@@ -26,7 +26,7 @@ PAGES = [
 <li>Behavior changes, head tilt, or drooping eyes, ears or lips (The Horse). Horse Illustrated adds trouble chewing, swallowing or seeing, and unusual posture of the head, neck or tail.</li>
 </ul>
 <h2>Why horses stumble</h2>
-<p>Stumbling and toe dragging occur with both lameness and neurologic disease, so they do not by themselves identify the cause; spontaneous stumbling, tripping and falling point to more severe neurologic deficits (The Horse). Some lameness looks neurologic and some neurologic problems look like lameness, so a veterinarian has to determine the cause (Horse Illustrated). A horse can have both. The sources reviewed give no stumbling prevention steps beyond finding the cause with your vet.</p>
+<p>Stumbling and toe dragging occur with both lameness and neurologic disease, so they do not by themselves identify the cause; spontaneous stumbling, tripping and falling point to more severe neurologic deficits (The Horse). Some lameness looks neurologic and some neurologic problems look like lameness, so a veterinarian has to determine the cause (Horse Illustrated). The sources reviewed give no stumbling prevention steps beyond finding the cause with your vet.</p>
 <h2>Call your veterinarian</h2>
 <ul>
 <li>Call for an unsteady walk or frequent stumbling, seizures, collapse, or a horse that cannot get up or cannot move (University of Florida).</li>
@@ -51,7 +51,7 @@ PAGES = [
 <li>Basic physiotherapy: wither and tail pulls, lifting the limbs, core work and weight shifting.</li>
 <li>Balance pads, added cautiously once the horse is steady on flat ground and able to lift all four feet; begin under only the front or hind feet before moving to softer pads or all four.</li>
 <li>Serpentines across different surfaces, once the horse walks a straight line steadily.</li>
-<li>Elastic therapeutic taping over the hindquarters and low-level electrical muscle stimulation, used by professionals.</li>
+<li>Elastic therapeutic taping, often over the hindquarters, and low-level electrical muscle stimulation, used in small increments because muscles fatigue quickly.</li>
 </ul>
 <h2>Cautions and outlook</h2>
 <p>Horses can tire quickly during balance work; difficulty should increase slowly based on the individual horse and your vet's recommendations. Recovery is often slow; many horses become sound enough to be at pasture and some can be ridden again in some capacity (The Horse). The source gives no schedules, repetitions or durations, and none are listed here.</p>''',
@@ -65,7 +65,7 @@ PAGES = [
   body='''<h2>Signs</h2>
 <ul>
 <li>Spooking and spinning, refusing to stand for the farrier, pulling back at cross ties, and bracing or sitting back (EQUUS).</li>
-<li>The Horse describes balking and bolting with vision loss, nervousness or reluctance with chronic pain, and worry or unsafe behavior when separated from herd mates.</li>
+<li>The Horse describes spooking, bolting or refusing jumps with vision loss, performance anxiety with chronic pain, and anxiety when separated from companions.</li>
 <li>Some behavior that looks like anxiety is an expression of a horse's instinct for self-preservation (EQUUS).</li>
 </ul>
 <h2>How it is worked out</h2>
@@ -86,7 +86,7 @@ PAGES = [
 <li>Schedule stressful events such as vet visits for quiet times at the barn, choose familiar safe locations, and avoid sudden changes like a blanket draped on a fence (EQUUS).</li>
 <li>Regular turnout helps hotter horses burn off energy, and a loose-rein walk at the start of a ride helps them settle (EQUUS).</li>
 <li>For horses insecure when separated, use gradual exposure, a consistent routine, and separate stabling for bonded horses at shows (The Horse).</li>
-<li>High-starch, high-sugar diets with little exercise may contribute to restlessness; a nutritionist may suggest changes, though diet alone may not fix the behavior (The Horse).</li>
+<li>High-starch, high-sugar diets with little exercise may contribute to restlessness; a low-sugar, higher-fat diet planned with a veterinarian or nutritionist may help (The Horse).</li>
 </ul>
 <h2>Natural remedies and supplements</h2>
 <p>Evidence for calming supplements is limited, and many purported calming ingredients appear on competition banned-substance lists; pheromone products have shown some positive research results (The Horse). The sources give no recommended products or doses, and none are listed here. Ask your veterinarian before giving any supplement. See <a href="/qa/neurologic/behavior-techniques-and-common-behavior-issues/">behavior techniques</a>.</p>''',
@@ -107,20 +107,20 @@ PAGES = [
 <li>Watch for early signs of tension and intervene before a blowup.</li>
 </ul>
 <h2>Common issues named in the sources</h2>
-<p>Spooking and spinning, refusing to stand for the farrier, pulling back at cross ties, and bracing or sitting back (EQUUS); balking, bolting, and unsafe behavior when separated from companions (The Horse). The Horse notes that insufficient training can leave a horse unsettled and that a professional trainer can help establish consistent aids and routine. The sources reviewed give no complete list of behavior problems. Rule out pain first; see <a href="/qa/neurologic/anxiety-signs-and-diagnosis/">signs and veterinary check</a>.</p>''',
+<p>Spooking and spinning, refusing to stand for the farrier, pulling back at cross ties, and bracing or sitting back (EQUUS); spooking, bolting or refusing jumps with vision loss, and anxiety when separated from companions (The Horse). The Horse notes that insufficient training can leave a horse unsettled and that a professional trainer and a consistent ground-handling routine can build confidence. The sources reviewed give no complete list of behavior problems. Rule out pain first; see <a href="/qa/neurologic/anxiety-signs-and-diagnosis/">signs and veterinary check</a>.</p>''',
   src=['equusnervous','horseanxious'], rel=['anxiety-signs-and-diagnosis','anxiety-causes-and-management','travel-comfort-and-stress-reduction']),
 
  dict(slug='travel-comfort-and-stress-reduction', ids=['VET-QA-0238'], urgent=False,
   q='How can I help my horse feel more comfortable during travel?',
   title='Reducing Horse Travel Stress',
   meta='Train for calm loading, use a safe ventilated trailer, offer water and dust-free hay, allow head movement and watch for illness after arrival.',
-  short='Train the horse to load and haul calmly, use a safe, well-ventilated trailer with non-slip footing and room to lower the head, offer water and dust-free hay, make regular stops, and watch for illness afterward. Contact your veterinarian for fever, nasal discharge, colic, diarrhea or refusal to eat.',
+  short='Train the horse to load and haul calmly, use a safe, well-ventilated trailer with non-slip footing and room to lower the head, offer water regularly and dust-free hay, and watch for illness afterward. Contact your veterinarian for fever, nasal discharge, colic, diarrhea or refusal to eat.',
   body='''<p>These points come from UC Davis Center for Equine Health guidance reprinted in The Horse.</p>
 <h2>Before travel</h2>
 <ul>
 <li>Train the horse to load, unload and ride calmly; loading is one of the most stressful parts of a trip.</li>
-<li>Choose a vehicle that fits the horse's size and temperament, ideally with room to lower its head, and check it for safety and cleanliness.</li>
-<li>Use a non-slip floor with absorbent bedding, good ventilation, a well-fitting leather halter, and feed and water brought from home.</li>
+<li>Choose a vehicle that fits the horse, ideally with room to lower its head.</li>
+<li>Use a non-slip floor with absorbent bedding, good ventilation, a well-fitting leather halter, and water brought from home if possible.</li>
 <li>Do not ship sick horses or those exposed to contagious respiratory disease. Use sedatives only under veterinary direction because they can affect temperature regulation.</li>
 </ul>
 <h2>During travel</h2>
@@ -128,7 +128,6 @@ PAGES = [
 <li>Offer water regularly (every three to six hours, more often in heat), and use dust-free hay, low-hung.</li>
 <li>Allow as much head movement as is safe; many horses travel better facing backward, though individual preference varies.</li>
 <li>Keep exhaust away from vents, avoid long stops in traffic, and remove soiled bedding during stops on long trips.</li>
-<li>Watch for injury, depression or severe agitation, and get help if a horse becomes very agitated.</li>
 </ul>
 <h2>After arrival</h2>
 <p>Unload promptly and let the horse walk or graze; a healthy horse should be alert, drinking and eating within one to two hours. <strong>Contact your veterinarian</strong> for nasal discharge, refusal to eat, fever, reduced manure, colic or diarrhea, since some illnesses appear two to three days after transport. See <a href="/qa/respiratory/">respiratory questions</a>.</p>''',
@@ -160,7 +159,7 @@ PAGES.extend([
 <li>Positive serum antibody titers show exposure, not active disease, so blood serology alone can give false positives.</li>
 </ul>
 <h2>How a vet investigates</h2>
-<p>A complete neurologic exam, with other causes excluded using spinal fluid analysis, imaging and other testing, plus paired serum and spinal fluid antibody tests. Treatment uses FDA-approved antiprotozoal drugs, typically for 28 days. About 60% of horses improve, fewer than 25% recover completely, and relapses can occur. No proven preventive or vaccine is available.</p>
+<p>A complete neurologic exam, with other causes excluded using spinal fluid analysis, imaging and other testing, plus paired serum and spinal fluid antibody tests. Treatment uses FDA-approved antiprotozoal drugs, for 28 days with two of the three approved products and at least 90 days with the third (sulfadiazine plus pyrimethamine). About 60% of horses improve, fewer than 25% recover completely, and relapses can occur. No proven preventive or vaccine is available.</p>
 <h2>What to do</h2>
 <p>Call your veterinarian for new stumbling, weakness or incoordination, and see <a href="/qa/neurologic/neurologic-signs-stumbling-and-worsening/">neurologic signs and when they worsen</a>.</p>''',
   src=['msdepm'], rel=['neurologic-signs-stumbling-and-worsening','rehabilitation-exercises-for-neurologic-horses']),
@@ -177,7 +176,7 @@ PAGES.extend([
 <li>Severe cases can cause self-inflicted trauma, interfere with eating, and become dangerous to horses and riders or handlers.</li>
 </ul>
 <h2>Why investigate</h2>
-<p>There is no single test. Diagnosis relies on clinical signs, a physical exam and history, after ruling out other causes including tooth abscess or dental disease, eye masses, ear infections or mites, neck pain, sinusitis, guttural pouch disorders, tumors and ill-fitting tack. Imaging and nerve blocks may be used.</p>
+<p>There is no single test. Diagnosis relies on clinical signs, a physical exam and history, after ruling out other causes including tooth abscess or dental disease, eye masses, ear infections, neck pain, sinusitis, guttural pouch disorders, tumors and ill-fitting tack. Imaging and nerve blocks may be used.</p>
 <h2>What to record</h2>
 <ul>
 <li>When it started and its relation to weather such as wind, sun and season.</li>
@@ -185,6 +184,6 @@ PAGES.extend([
 <li>Diet, tack fit, fly mask or nose net use, and any medications.</li>
 </ul>
 <h2>Management and outlook</h2>
-<p>There is no specific or curative treatment. Avoiding triggers can help, and nose nets and UV-protective fly masks may help, though full resolution is rare. Medications have variable results. Do not ride a horse whose headshaking is unsafe. See <a href="/qa/dental/head-tossing-and-bit-comfort-with-dental-problems/">head tossing and dental problems</a>.</p>''',
+<p>There is no specific or curative treatment. Avoiding triggers can help, and nose nets and UV-protective fly masks may help, though full resolution is rare. Medications have variable results. Severe cases can be dangerous, so ask your veterinarian about riding or handling a horse whose headshaking is unsafe. See <a href="/qa/dental/head-tossing-and-bit-comfort-with-dental-problems/">head tossing and dental problems</a>.</p>''',
   src=['cehheadshake'], rel=['neurologic-signs-stumbling-and-worsening','anxiety-signs-and-diagnosis']),
 ])
