@@ -104,7 +104,7 @@ PAGES = [
 <ul>
 <li><strong>Feed enough:</strong> horses are more likely to eat weeds when forage is scarce (University of Florida IFAS). UConn suggests free-choice hay or slow feeders for easy keepers.</li>
 <li><strong>Inspect regularly:</strong> check pastures and fence lines, since wind, birds and wildlife spread seeds (University of Florida IFAS).</li>
-<li><strong>Remove toxic plants:</strong> by herbicide, pulling or digging them out, or fencing the area off. Mowing alone rarely removes weeds permanently (University of Florida IFAS).</li>
+<li><strong>Remove toxic plants:</strong> by herbicide or physical removal, or by fencing the area off. Mowing may be ineffective for removing weeds permanently (University of Florida IFAS).</li>
 <li><strong>Follow herbicide labels:</strong> waiting periods before grazing are on the label, and herbicides can make toxic plants more appealing, so keeping horses off until plants have fully dried may be safest (University of Florida IFAS).</li>
 <li><strong>Control what comes in:</strong> buy hay from a reputable farmer, ask neighbors not to feed clippings, know your bedding source and avoid black walnut shavings (UConn Extension).</li>
 <li><strong>Plant carefully:</strong> research new plantings and avoid toxic ornamentals, especially along pasture borders (UConn Extension; University of Florida IFAS).</li>
@@ -137,7 +137,7 @@ PAGES.extend([
 <h2>If your horse is exposed</h2>
 <p>Remove the horse from the contaminated bedding right away and call your veterinarian. The University of Minnesota says signs often ease within hours of removal, and that veterinary treatment may include a mild sedative, mineral oil and anti-inflammatory drugs. Do not give any of these yourself.</p>
 <h2>Prevention</h2>
-<p>Do not use black walnut shavings for bedding. The source says they are dark brown to nearly black, unlike lighter pine shavings, and are commonly supplied by furniture manufacturers, so ask bulk suppliers what is in the shavings.</p>
+<p>Do not use black walnut shavings for bedding. The source says they are dark, unlike lighter pine shavings, and are commonly supplied by furniture manufacturers, so ask bulk suppliers what is in the shavings.</p>
 <h2>What the source does not cover</h2>
 <p>The page does not explain why the wood causes laminitis. See <a href="/qa/toxic-plants/what-to-do-if-a-horse-eats-a-poisonous-plant/">what to do if a horse eats a poisonous plant</a> and <a href="/qa/toxic-plants/preventing-plant-poisoning-in-horses/">prevention</a>.</p>''',
   src=['umnwalnut'], rel=['what-to-do-if-a-horse-eats-a-poisonous-plant','preventing-plant-poisoning-in-horses']),
@@ -155,7 +155,7 @@ PAGES.extend([
   meta='UConn Extension: botulism in horses can follow feed or hay holding toxin, such as a dead animal in a bale. Signs include weakness and tremors. Call your vet.',
   short='UConn Extension says botulism toxin blocks muscle contraction, including the diaphragm. Signs include tremors, weakness, drooling, trouble swallowing and inability to stand, and death can occur in one to two days. Inspect hay for dead animals, control rodents, and avoid wet or poor-quality round bales.',
   body='''<h2>What it is</h2>
-<p>UConn Extension says botulism toxins from <em>Clostridium botulinum</em> block acetylcholine, so muscles cannot contract, including the diaphragm. Type B is the most common type in horses, and type C is linked to feed containing decomposed carcasses or animal bones. Horses can take in the bacteria from soil, which is most common in foals, or eat feed that already contains toxin, which is rare.</p>
+<p>UConn Extension says botulism toxins from <em>Clostridium botulinum</em> block acetylcholine, so muscles cannot contract, including the diaphragm. Type B is the most common type in horses, and type C is linked to feed containing decomposed carcasses or animal bones. Horses can take in the bacteria from soil, which is most common in foals, or eat feed that already contains toxin. Puncture wounds that close over are a rare route.</p>
 <h2>Signs and timing</h2>
 <ul>
 <li>Tremors, weakness, inability to stand and a stiff gait.</li>
@@ -163,7 +163,7 @@ PAGES.extend([
 <li>Loss of tail tone, dilated pupils, drooping eyelids and green or milky nasal discharge.</li>
 <li>Respiratory failure. Signs can appear within hours or up to 7 to 10 days after eating contaminated feed, and some horses are found dead.</li>
 </ul>
-<p>Call your veterinarian right away if you see these signs. UConn says antitoxin is the main treatment and works best at the first sign of illness; large toxin exposure often leads to death despite treatment.</p>
+<p>Call your veterinarian right away if you see these signs. UConn says antitoxin is the main treatment and works best at the first sign of illness; horses exposed to a large amount of toxin will most likely die despite treatment.</p>
 <h2>Feed handling that lowers risk (UConn)</h2>
 <ul>
 <li>Inspect hay and feed for small dead animals, control rodents, and remove and bury dead animals promptly.</li>
