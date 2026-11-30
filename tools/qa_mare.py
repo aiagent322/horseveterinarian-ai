@@ -7,6 +7,9 @@ S.update({
  'okfoal': ('Oklahoma State University Extension — Foaling Management and Care of the Nursing Foal (Fact Sheet ANSI-3985)', 'https://extension.okstate.edu/fact-sheets/foaling-management-and-care-of-the-nursing-foal'),
  'okbrood': ('Oklahoma State University Extension — Nutritional Considerations for Broodmares (D. Freeman, Fact Sheet ANSI-3975)', 'https://extension.okstate.edu/fact-sheets/nutritional-considerations-for-broodmares'),
  'okwean': ('Oklahoma State University Extension — Weaning and Management of Weanling Horses (D. Freeman, Fact Sheet ANSI-3978)', 'https://extension.okstate.edu/fact-sheets/weaning-and-management-of-weanling-horses'),
+ 'tamufoal': ('Texas A&M Veterinary Medicine — What To Expect When Your Horse Is Expecting', 'https://vetmed.tamu.edu/news/pet-talk/horse-foaling-2'),
+ 'ncstatelabor': ('NC State Extension — Signs and Stages of Labor in the Mare', 'https://sampson.ces.ncsu.edu/2021/02/signs-and-stages-of-labor-in-the-mare'),
+ 'msdretained': ('Merck Veterinary Manual (Owner Version) — Retained Placenta in Horses (R. Gilbert; modified Sept 2024)', 'https://www.msdvetmanual.com/horse-owners/reproductive-disorders-of-horses/retained-placenta-in-horses'),
  'ugagest': ('University of Georgia Extension — Understanding Gestation in the Mare and the Potential for Problems (Bulletin 1461)', 'https://fieldreport.caes.uga.edu/publications/B1461/understanding-gestation-in-the-mare-and-the-potential-for-problems/'),
 })
 HELD = {}
@@ -50,12 +53,12 @@ PAGES = [
 <li>Oklahoma State says milk calcium rises shortly before foaling, and Minnesota says calcium testing of milk and foaling monitors can help estimate timing but neither is foolproof.</li>
 </ul>
 <h2>Variation</h2>
-<p>Oklahoma State says not all signs appear in every mare and they change with later pregnancies. Maiden mares may show udder development inconsistently. Gestation length alone does not show readiness for birth; Oklahoma State notes gestations of 365 days are not entirely uncommon but a longer gestation may be a sign of foaling problems.</p>
+<p>Oklahoma State says not all signs appear in every mare and they change with later pregnancies. Maiden mares may show udder development inconsistently. Gestation length alone does not show readiness for birth; the University of Georgia says gestation in the mare ranges from about 320 to 370 days and averages about 338, and varies with breed, season, the foal's sex and the mare's body condition.</p>
 <h2>Call your veterinarian</h2>
 <p>Oklahoma State lists excessive milk leaking before birth as a reason to call, because it can signal a possible abortion. Also call for early labor behavior that makes no progress. See <a href="/qa/mare-foaling/when-foaling-goes-wrong-red-bag-and-slow-labor/">when foaling goes wrong</a>.</p>
 <h2>What the sources do not cover</h2>
 <p>They do not say how to confirm a due date for an individual mare. Ask your veterinarian about your mare.</p>''',
-  src=['umnmare','okfoal'], rel=['how-to-prepare-for-your-mare-to-foal','when-foaling-goes-wrong-red-bag-and-slow-labor']),
+  src=['umnmare','okfoal','ugagest'], rel=['how-to-prepare-for-your-mare-to-foal','when-foaling-goes-wrong-red-bag-and-slow-labor']),
 
  dict(slug='when-foaling-goes-wrong-red-bag-and-slow-labor', ids=['VET-QA-0563'], urgent=True,
   q='What should I do if foaling stops progressing or a red bag appears?',
@@ -65,14 +68,14 @@ PAGES = [
   body='''<h2>Normal timing, per extension sources</h2>
 <ul>
 <li>Stage one: restlessness, sweating and colic-like behavior, ending when the water breaks. Oklahoma State says this usually lasts about 1 to 2 hours; Minnesota gives 1 to 6 hours and says it can go unnoticed.</li>
-<li>Stage two: delivery. Oklahoma State says it usually takes 15 to 20 minutes after the water breaks, and Minnesota says the water bag should appear within about 10 minutes of the water breaking.</li>
+<li>Stage two: delivery. Texas A&M says stage two should be very quick, about 15 to 20 minutes after the water breaks (NC State Extension gives the same), and Minnesota says the water bag should appear within about 10 minutes of the water breaking.</li>
 <li>Stage three: the placenta. See <a href="/qa/mare-foaling/retained-placenta-in-mares/">retained placenta</a>.</li>
 </ul>
 <h2>Call your veterinarian immediately if</h2>
 <ul>
 <li>A thick red membrane appears instead of the white one (a red bag). Minnesota advises calling right away.</li>
 <li>No amnion or foot appears within about 10 minutes of the water breaking, or progress stops for more than 10 minutes (Minnesota).</li>
-<li>Delivery runs past 30 minutes (Oklahoma State).</li>
+<li>Delivery runs past 30 minutes (NC State Extension).</li>
 <li>Only one foot appears, the feet are upside down, the nose appears first or a foot is over the head (Minnesota); or the soles appear first, suggesting a backward or upside-down presentation (Oklahoma State).</li>
 <li>Stage one lasts more than an hour or two without progress, or colic signs appear (Oklahoma State).</li>
 <li>The mare colics after delivery (Minnesota).</li>
@@ -80,26 +83,26 @@ PAGES = [
 <p>Minnesota says calling early is recommended. While you wait, if it is safe, wrap the tail, clean the vulva, and open the membranes if the foal is visible or a thick red sac is present. Follow your veterinarian instructions.</p>
 <h2>What the sources do not cover</h2>
 <p>They do not give hands-on steps for correcting a foal position. Leave that to your veterinarian. Do not pull early; Minnesota says early pulling can injure the birth canal. Foal care afterward is on <a href="/qa/foal-care/signs-of-a-sick-foal/">signs of a sick foal</a>.</p>''',
-  src=['umnmare','okfoal'], rel=['how-to-prepare-for-your-mare-to-foal','retained-placenta-in-mares','signs-a-mare-is-about-to-foal']),
+  src=['umnmare','okfoal','tamufoal','ncstatelabor'], rel=['how-to-prepare-for-your-mare-to-foal','retained-placenta-in-mares','signs-a-mare-is-about-to-foal']),
 
  dict(slug='retained-placenta-in-mares', ids=['VET-QA-0564'], urgent=True,
   q='What should I do if the mare has not passed her placenta after foaling?',
   title='Retained Placenta in Mares',
   meta='A placenta not passed within about 3 hours of foaling can lead to infection and laminitis. Save it for inspection and call your veterinarian.',
-  short='Extension sources say a placenta not passed within about 3 hours of foaling is a concern because it can lead to serious infection and laminitis. Call your veterinarian, and keep the placenta once it passes so it can be checked for completeness.',
+  short='Minnesota Extension and the Merck Veterinary Manual say a placenta not passed within about 3 hours of foaling is a concern because it can lead to serious complications including infection and laminitis. Call your veterinarian, and keep the placenta once it passes so it can be checked for completeness.',
   body='''<h2>Timing</h2>
-<p>Minnesota says the placenta should pass within about an hour after birth and advises calling the veterinarian if it has not passed within 3 hours. Oklahoma State says it is usually passed 1 to 3 hours after the foal is born and that a placenta still in place at 3 hours is a concern, since retention can lead to serious infection and laminitis.</p>
+<p>Minnesota says the placenta should pass within about an hour after birth and advises calling the veterinarian if it has not passed within 3 hours. The Merck Veterinary Manual says the placenta is normally expelled within 3 hours after birth, and that retained membranes can lead to serious, potentially life-threatening complications including infection and laminitis.</p>
 <h2>What to do</h2>
 <ul>
-<li>Call your veterinarian if the placenta has not passed by about 3 hours, or if the mare colics after foaling (Minnesota; Oklahoma State).</li>
-<li>Save the placenta for inspection. Oklahoma State says a knowledgeable person should check that it is complete.</li>
+<li>Call your veterinarian if the placenta has not passed by about 3 hours, or if the mare colics after foaling (Minnesota; Merck).</li>
+<li>Save the placenta for inspection. Merck says the expelled membranes should always be carefully examined to be sure they were completely passed.</li>
 <li>Leave any treatment to your veterinarian.</li>
 </ul>
 <h2>Why completeness matters</h2>
-<p>Oklahoma State advises confirming the placenta was fully expelled. A piece left behind can go unnoticed, so ask your veterinarian to look at it even if the mare seems well.</p>
+<p>Merck advises confirming the placenta was fully expelled. A piece left behind can go unnoticed, so ask your veterinarian to look at it even if the mare seems well.</p>
 <h2>What the sources do not cover</h2>
 <p>They do not describe veterinary treatment, and this page gives none. Laminitis can follow; see <a href="/conditions/laminitis/">laminitis</a>.</p>''',
-  src=['umnmare','okfoal'], rel=['when-foaling-goes-wrong-red-bag-and-slow-labor','how-to-prepare-for-your-mare-to-foal']),
+  src=['umnmare','okfoal','msdretained'], rel=['when-foaling-goes-wrong-red-bag-and-slow-labor','how-to-prepare-for-your-mare-to-foal']),
 
  dict(slug='pregnancy-checks-after-breeding-a-mare', ids=['VET-QA-0565'], urgent=False,
   q='What pregnancy checks should I discuss with my vet after breeding a mare?',
@@ -147,10 +150,10 @@ PAGES = [
  dict(slug='weaning-a-foal', ids=['VET-QA-0568'], urgent=False,
   q='How can I plan weaning around a foal health and feeding needs?',
   title='Weaning a Foal: Timing, Methods and Care',
-  meta='Most farms wean foals at 4 to 6 months. Foals eating grain well cope better, and gradual separation is less stressful than abrupt weaning.',
-  short='Oklahoma State Extension says most farms wean foals between 4 and 6 months of age, earlier weaning raises stress, and a foal is ready when it eats grain well and relies less on its mare. Abrupt separation is the most stressful method. Plan vaccines and deworming with your veterinarian.',
+  meta='Most farms wean foals at 4 to 6 months. Foals already eating grain are likely to cope better, and gradual separation is less stressful than abrupt weaning.',
+  short='Oklahoma State Extension says most farms wean foals between 4 and 6 months of age, and foals already eating grain are likely to be less stressed by weaning. Abrupt separation is the most stressful method. Plan vaccines and deworming with your veterinarian.',
   body='''<h2>Timing and readiness</h2>
-<p>Oklahoma State says most farms wean between 4 and 6 months, weaning earlier raises stress especially if the foal is not eating grain, and waiting until about 6 months often produces a sturdier foal. Timing also depends on the mare health and temperament and the foal maturity.</p>
+<p>Oklahoma State says most farms wean between 4 and 6 months, and foals accustomed to eating grain will likely continue to eat through weaning and be less stressed. Timing also depends on the mare health and temperament and the foal maturity.</p>
 <h2>Before weaning</h2>
 <ul>
 <li>Offer grain early and use a creep feeder that admits only foals; check the feed daily and remove wet or moldy feed.</li>
@@ -164,7 +167,6 @@ PAGES = [
 </ul>
 <h2>After weaning</h2>
 <ul>
-<li>Watch foals closely for the first 12 to 24 hours and check that facilities have nothing that could trap a leg.</li>
 <li>Stress can lead to cribbing and stomach problems; provide forage at all times and split grain into several smaller meals.</li>
 <li>Monitor for excessive vocalizing, restlessness or loss of appetite, since stress can weaken immunity.</li>
 <li>For the mare, reduce grain and increase exercise. If her udder stays tight for four days, or she runs a fever, have a veterinarian check for mastitis.</li>
