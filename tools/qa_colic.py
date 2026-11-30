@@ -43,10 +43,10 @@ PAGES = [
  dict(slug='causes-of-colic', ids=['VET-QA-0014'], urgent=False,
   q='What causes colic in horses?',
   title='What Causes Colic in Horses?',
-  meta='Colic has many possible causes, from feed and water problems to sand, parasites and twisted gut. See known risk factors and why some causes stay unknown.',
-  short='Colic has many possible causes, and sometimes the cause is never found. Management factors — feed, water, exercise, stress, parasites and teeth — are linked to risk, but a veterinarian has to examine the horse to say what is behind a particular episode.',
+  meta='Colic has many possible causes, from feed and water problems to sand, parasites and twisted gut. See known risk factors and the unexplained causes Merck lists.',
+  short='Colic has many possible causes, and Merck lists unexplained or unknown causes among them. Management factors — feed, water, exercise, stress, parasites and teeth — are linked to risk, but a veterinarian has to examine the horse to say what is behind a particular episode.',
   body='''<h2>Conditions that cause colic</h2>
-<p>Merck Veterinary Manual lists gas or fluid distention, impaction, spasm, displacement and twisting, reduced blood supply to the intestine, sand accumulation, inflammation (enteritis), adhesions, hernias, enteroliths, lipomas and parasites. It also notes that some causes are never identified.</p>
+<p>Merck Veterinary Manual lists gas or fluid distention, impaction, spasm, displacement and twisting, reduced blood supply to the intestine, sand accumulation, inflammation (enteritis), adhesions, hernias, enteroliths, lipomas and parasites. It also lists unexplained or unknown causes.</p>
 <h2>Risk factors in the research</h2>
 <ul>
 <li><strong>Recent stall confinement</strong> — associated with impaction colic.</li>
