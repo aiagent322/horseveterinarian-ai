@@ -5,6 +5,7 @@ import qa_colic as C
 S = dict(C.S)
 S.update({
  'eceim': ('ECEIM Consensus Statement — Equine Gastric Ulcer Syndrome in Adult Horses (J Vet Intern Med, 2015)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4858038'),
+ 'jvimomep': ('Clark et al., J Vet Intern Med 2023 — Effects of 57-day omeprazole administration and discontinuation on serum gastrin and chromogranin A in the horse', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10365038'),
  'sykes': ('The Horse — How to Prevent Gastric Ulcers in Horses (Dr. Ben Sykes, NAEP 2024)', 'https://thehorse.com/1132826/how-to-prevent-gastric-ulcers-in-horses/'),
  'merckgi': ('Merck Veterinary Manual (Owner Version) — Intestinal Disorders Other than Colic in Horses', 'https://www.merckvetmanual.com/veterinary/horse-owners/digestive-disorders-of-horses/intestinal-disorders-other-than-colic-in-horses'),
  'hc': ('Horse Canada — Equine Diarrhea (Dr. Ashley Whitehead, University of Calgary)', 'https://horse-canada.com/magazine/health/equine-diarrhea/'),
@@ -66,7 +67,6 @@ PAGES = [
 </ul>
 <h2>Management steps</h2>
 <ul>
-<li><strong>Exercise duration:</strong> Sykes suggests averaging under 30 to 40 minutes a day at the trot or faster.</li>
 <li><strong>Stress (glandular ulcers):</strong> he recommends two to three rest days a week, a regular routine, fewer handlers, and treating pain sources such as lameness or poor saddle fit.</li>
 </ul>
 <p>These are one expert's recommendations plus consensus points; ask your veterinarian to tailor them to your horse. Diet alone does not replace diagnosis — see <a href="/qa/gi/signs-of-gastric-ulcers/">signs of gastric ulcers</a>.</p>''',
@@ -97,7 +97,7 @@ PAGES = [
   short='In the consensus statement, squamous ulcers typically heal within about 21 to 28 days of treatment, while glandular ulcers heal more slowly and may need 8 weeks or more. Signs are unreliable, so your veterinarian confirms healing with a repeat scope.',
   body='''<h2>What studies report</h2>
 <ul>
-<li><strong>Squamous ulcers:</strong> the ECEIM consensus says healing that occurs typically does so by about 21 days, but only about 70 to 80% of lesions heal within 28 days.</li>
+<li><strong>Squamous ulcers:</strong> the ECEIM consensus says healing that occurs typically does so by about 21 days, but healing rates of about 70 to 77% have been reported at the standard 28-day course.</li>
 <li><strong>Glandular ulcers:</strong> response is poorer; the authors advise a control gastroscopy at about 4 weeks and at least 8 weeks of combination therapy before other treatments are considered.</li>
 </ul>
 <h2>How do you know it is working?</h2>
@@ -167,7 +167,7 @@ PAGES = [
   body='''<h2>Feeding</h2>
 <ul>
 <li>Introduce new hay and feed changes gradually (AAEP; Penn Vet).</li>
-<li>Avoid moldy or poor hay, and limit grain-based feed to no more than half the diet, split into smaller meals (AAEP).</li>
+<li>Avoid moldy or poor hay, and limit grain-based feed and split it into smaller meals (AAEP).</li>
 <li>Merck lists lush pasture, alfalfa hay and grain overload among triggers of soft manure.</li>
 </ul>
 <h2>Biosecurity and stress</h2>
@@ -232,18 +232,18 @@ PAGES = [
   q='What are the side effects and cautions of ulcer treatment with omeprazole, including long-term use and combining it with other medications?',
   title='Omeprazole for Horse Ulcers: Rebound and Cautions',
   meta='Omeprazole lowers stomach acid. Some horses relapse after stopping, and NSAIDs promote ulcers. Sources do not cover long-term safety or interactions.',
-  short='Omeprazole lowers stomach acid to treat ulcers. A reviewed study found some horses relapse quickly after stopping because of rebound acid, and tapering did not help for courses of eight weeks or less. Vets advise limiting anti-inflammatory painkillers, which promote ulcers. The sources do not cover long-term safety or most drug combinations.',
+  short='Omeprazole lowers stomach acid to treat ulcers. A reviewed study found some horses relapse quickly after stopping because of rebound acid, and tapering did not help in the study. Vets advise limiting anti-inflammatory painkillers, which promote ulcers. The sources do not cover long-term safety or most drug combinations.',
   body='''<h2>What the sources say</h2>
 <ul>
 <li>Omeprazole is a proton-pump inhibitor that lowers stomach acid and helps treat both squamous and glandular ulcers (The Horse).</li>
-<li><strong>Rebound acid:</strong> some horses relapse quickly after stopping, attributed to "rebound gastric hyperacidity" in which gastrin levels spike and stimulate excess acid. In the study, gastrin returned to normal within two days of stopping (The Horse).</li>
-<li><strong>Tapering:</strong> the researchers found tapering did not reduce rebound acidity, and concluded it is not justified for courses of eight weeks or less. Owners should focus on management in the 48 hours after the last dose.</li>
+<li><strong>Rebound acid:</strong> some horses relapse quickly after stopping, attributed to "rebound gastric hyperacidity" in which gastrin levels spike and stimulate excess acid. In the published study, gastrin returned to baseline within 2 to 4 days after the last dose (Journal of Veterinary Internal Medicine, 2023).</li>
+<li><strong>Tapering:</strong> the researchers found tapering did not reduce rebound acidity and concluded their results do not support tapering protocols (The Horse; study abstract). Management in the first days after stopping matters.</li>
 <li><strong>After treatment:</strong> plenty of roughage, reduced exercise, turnout and avoiding prolonged fasting are recommended (The Horse).</li>
 <li><strong>Combining with other medications:</strong> the one caution given is that veterinarians advise limiting anti-inflammatory painkillers, using them only when necessary, because they are known to promote ulcers; this matters most if the horse is also fasting (The Horse).</li>
 </ul>
 <h2>What the sources do not cover</h2>
 <p>The study involved 14 retired Thoroughbred racehorses over 57 days, so it may not apply to all horses or longer courses (The Horse). The article does not address long-term safety beyond eight weeks, calcium or other nutrient absorption, drug interactions beyond NSAIDs, or doses. The British Horse Society ulcer page gives no medication side effects either. Do not start, stop or combine medications without your veterinarian. Call your veterinarian for colic signs, weight loss or a horse that stops eating. See <a href="/qa/gi/gastric-ulcer-treatment-options/">ulcer treatment options</a> and <a href="/qa/gi/how-to-prevent-gastric-ulcers/">preventing ulcers</a>.</p>''',
-  src=['horseomep'], rel=['gastric-ulcer-treatment-options','gastric-ulcer-treatment-time-and-recovery','how-to-prevent-gastric-ulcers']),
+  src=['horseomep','jvimomep'], rel=['gastric-ulcer-treatment-options','gastric-ulcer-treatment-time-and-recovery','how-to-prevent-gastric-ulcers']),
 
  dict(slug='long-term-effects-of-untreated-gastric-ulcers', ids=['VET-QA-0091','VET-QA-0121','VET-QA-0122'], urgent=False,
   q='What are the long-term effects of gastric ulcers or "acid reflux" if left untreated in horses?',
