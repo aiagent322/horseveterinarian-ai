@@ -11,7 +11,7 @@ S.update({
  'umnems': ('University of Minnesota Equine Center — Equine Metabolic Syndrome: Management', 'https://vetmed.umn.edu/equine/research/equine-genetics-and-genomics-laboratory/projects/equine-metabolic-syndrome/management'),
  'usu': ('Utah State University Extension — Managing Equine Metabolic Syndrome', 'https://extension.usu.edu/equine/research/managing-equine-metabolic-syndrome.php'),
  'uconn': ('UConn Extension — Insulin Resistance in Horses: Does It Matter?', 'https://extension.uconn.edu/?p=16735'),
- 'vetire': ('Veterinary Ireland Journal — Pituitary Pars Intermedia Dysfunction: Old Disease, New Tests', 'https://veterinaryirelandjournal.com/focus/273-pituitary-pars-intermedia-dysfunction-old-disease-new-tests'),
+ 'vetire': ('Veterinary Ireland Journal — Pituitary Pars Intermedia Dysfunction: Old Disease, New Tests (S. McAuliffe; Focus, Nov 2021; PDF)', 'https://www.veterinaryirelandjournal.com/images/2021/november2021/pdf/focus1_nov_2021.pdf'),
  'merckppid': ('Merck Veterinary Manual (Professional) — Hypertrichosis Associated With Adenomas of the Pars Intermedia in Horses', 'https://www.merckvetmanual.com/veterinary/endocrine-system/the-pituitary-gland/hypertrichosis-associated-with-adenomas-of-the-pars-intermedia'),
  'aaepeeg': ('AAEP / Equine Veterinary Education — New PPID Diagnostic Recommendations from the Equine Endocrinology Group', 'https://pubs.aaep.org/0A4370h/EVEMay2018/html/31.html'),
  'hcppid': ('Horse Canada — Pituitary Pars Intermedia Dysfunction', 'https://horse-canada.com/magazine/health/pituitary-pars-intermedia-dysfunction/'),

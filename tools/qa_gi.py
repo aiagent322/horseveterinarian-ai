@@ -13,7 +13,7 @@ S.update({
  'hbhr': ('Horse &amp; Rider — Hay Belly', 'https://horseandrider.com/horse-life/hay-belly/'),
  'hbmb': ('Mad Barn — Hay Belly in Horses', 'https://madbarn.com/hay-belly-in-horses/'),
  'hipar': ('Horse Illustrated — Equine University: Parasite Infestation', 'https://www.horseillustrated.com/equine-university-horse-college-horse-health-college-session-200-parasite-infestation-article/amp'),
- 'avma': ('AVMA — Internal Parasites of the Horse', 'https://ebusiness.avma.org/files/productdownloads/InternalParasiteHorse_En.pdf'),
+ 'avma': ('AVMA — Internal Parasites of the Horse (brochure; revised 9/10)', 'https://ebusiness.avma.org/files/productdownloads/InternalParasiteHorse_En.pdf'),
  'usuegus': ('Utah State University Extension — Preventing and Managing Equine Gastric Ulcer Syndrome (K. Bell, K. Hoopes DVM; Aug 2024)', 'https://extension.usu.edu/equine/research/preventing-and-managing-equine-gastric-ulcer-syndrome'),
  'sykesvt': ('Vet Times — Equine gastric ulcer syndrome (Ben Sykes; 24 Sept 2021)', 'https://www.vettimes.com/clinical/equine/equine-gastric-ulcer-syndrome-cpdequinegi'),
  'osurefeed': ('Oklahoma State University Extension — Refeeding the Poorly Conditioned Horse (K. Hiney; L. Gilliam, DVM, DACVIM; no date shown)', 'https://extension.okstate.edu/fact-sheets/refeeding-the-poorly-conditioned-horse.html'),
