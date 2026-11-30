@@ -44,7 +44,7 @@ PAGES = [
 <h2>Booster frequency by vaccine (Merck Veterinary Manual)</h2>
 <ul>
 <li>Tetanus and rabies: annually.</li>
-<li>Influenza: every 6 months for young performance horses and horses exposed at equine events.</li>
+<li>Influenza: every 6 months for horses exposed to other horses at equine events; the intranasal vaccine can be given every 6 months to young, susceptible performance horses 2 to 4 years old.</li>
 <li>Equine herpesvirus (EHV-1/4): every 3 to 6 months for pleasure and performance horses, depending on exposure risk.</li>
 <li>Potomac horse fever: annual spring boosters in endemic areas.</li>
 <li>Strangles: annually for horses in potential disease situations.</li>
@@ -101,7 +101,7 @@ PAGES = [
  dict(slug='vaccine-reactions-in-horses', ids=['VET-QA-0600'], urgent=True,
   q='What reactions can horses have to vaccines, and when should I call the vet?',
   title='Horse Vaccine Reactions: What to Watch For',
-  meta='Mild swelling, soreness, fever or dullness can follow a vaccine. Hives, colic, bleeding under the skin or collapse need a vet. Keep lot numbers.',
+  meta='Mild swelling, soreness, fever or dullness can follow a vaccine. Hives, colic, bleeding under the skin or anaphylaxis need a vet. Keep lot numbers.',
   short='The AAEP says some horses have temporary muscle swelling, soreness, fever, reduced appetite or lethargy after a vaccine, usually a normal immune response. Hives, bleeding under the skin, colic or anaphylaxis need veterinary care. Record the vaccine lot number and report reactions to the manufacturer.',
   body='''<h2>Expected vs serious (AAEP)</h2>
 <ul>
@@ -114,7 +114,7 @@ PAGES = [
 <p>Horse-Side Vet Guide (Dr. Doug Thal) says injection-site swelling and pain most commonly follow a vaccine reaction or improper injection technique. Tell your veterinarian, who will record the reaction and discuss alternatives.</p>
 <h2>What to do</h2>
 <ul>
-<li>Call your veterinarian right away for hives, trouble breathing, colic, collapse, or a large, hot swelling that grows quickly.</li>
+<li>Call your veterinarian right away for hives, colic, signs of anaphylaxis, or a large, painful swelling that grows quickly.</li>
 <li>Note the vaccine lot and serial numbers in your horse's records; the AAEP says they help if a reaction is investigated.</li>
 <li>Report reactions to the manufacturer. They can also go to the USDA Center for Veterinary Biologics.</li>
 </ul>
