@@ -297,10 +297,10 @@ PAGES = [
   q='How is fever treated, when should I call the vet, and what are the complications?',
   title='Horse Fever: Treatment, Complications and When to Call',
   meta='Call your vet for a high fever, one that lasts several days or comes with other illness signs. Never give medication beyond what your vet prescribes.',
-  short='EQUUS says to call your veterinarian for a high fever, a fever that does not respond to cold hosing, or one that lasts several days or comes with other signs of illness. Fans and cold hosing can help cool the horse. Never exceed prescribed medication doses.',
+  short='EQUUS says to call your veterinarian for a high fever (3 or more degrees above normal), or a fever that lasts several days or comes with other signs of illness. Fans and cold hosing can help cool the horse. Never exceed prescribed medication doses.',
   body='''<h2>When to call the vet (EQUUS; Kentucky)</h2>
 <ul>
-<li>A high fever, defined by EQUUS as 3 or more degrees above normal, or one that does not respond to cold hosing.</li>
+<li>A high fever, defined by EQUUS as 3 or more degrees above normal.</li>
 <li>A fever that persists several days or comes with other signs of illness.</li>
 <li>An elevated or unusually low temperature with other signs of illness (Kentucky).</li>
 <li>A fever of 105°F or higher prompts consideration of serious causes such as strangles, anaplasmosis, Potomac horse fever and some viruses (EQUUS).</li>
