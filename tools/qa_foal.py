@@ -22,7 +22,7 @@ PAGES = [
 <li><strong>2 hours:</strong> the foal is nursing.</li>
 <li><strong>3 hours:</strong> the mare has passed the placenta.</li>
 </ul>
-<p>The AAEP (D. Zimmel, DVM) says to call the veterinarian if a foal misses these milestones, because foals that do not stand and nurse promptly can become hypoglycemic and are at risk of sepsis. Extension Horses gives similar but slightly different timings: standing within about an hour, a first nursing within about an hour, and first steps and a first nap within the first two hours. Treat all of these as approximate and call early.</p>
+<p>The AAEP (D. Zimmel, DVM) says to call the veterinarian if a foal misses these milestones, because foals that do not stand and nurse promptly can become hypoglycemic and are at risk of sepsis. Extension Horses gives similar but slightly different timings: standing within about an hour, a first nursing within about an hour, first walking within 90 minutes and a first nap within two hours. Treat all of these as approximate and call early.</p>
 <h2>What to leave alone</h2>
 <ul>
 <li>Let the foal stand on its own. Extension Horses says lifting it too early can strain tendons and ligaments and interfere with bonding.</li>
@@ -45,7 +45,7 @@ PAGES = [
   body='''<h2>Why it matters</h2>
 <p>The AAEP says foals receive no antibodies across the placenta, so their protection comes from colostrum. The foal absorbs antibodies for a limited time. Extension Horses says that window shrinks sharply after about 12 hours, and the AAEP foal diarrhea article says absorption is best in the first 18 hours.</p>
 <h2>Checking that it worked</h2>
-<p>A veterinarian can measure the foal IgG level with a blood test. The sources give different timing: 8 to 24 hours (AAEP neonatal care), 12 to 18 hours (AAEP foal diarrhea) and around 6 hours (Extension Horses). Ask your veterinarian when to test. The sources reviewed do not give a cutoff value, so this page does not either.</p>
+<p>A veterinarian can test how much antibody the foal absorbed. The sources give different timing: an IgG blood test at 8 to 24 hours (AAEP neonatal care), a blood test at 12 to 18 hours (AAEP foal diarrhea) and around 6 hours (Extension Horses). Ask your veterinarian when to test. The sources reviewed do not give a cutoff value, so this page does not either.</p>
 <h2>Blood-group mismatch (neonatal isoerythrolysis)</h2>
 <p>The AAEP says antibodies in the mare colostrum can attack the foal red blood cells, causing hemolytic anemia. Signs include yellow mucous membranes, anemia, exercise intolerance and orange or red urine. The AAEP says the mare can be screened about two weeks before foaling, and if she is positive the foal must not get her colostrum or nurse from her for the first 24 hours; it needs antibody-free colostrum from another source. Extension Horses says to prevent colostrum intake if this is suspected until a veterinarian can test. Call your veterinarian immediately.</p>
 <h2>What the sources do not cover</h2>
@@ -61,7 +61,7 @@ PAGES = [
 <p>Penn State Extension (L. Kenny with C. Meuse, VMD) says foals have immature immune systems and cannot fight infection as well as adults, so any change in a young foal warrants a call. It lists subtle shifts in nursing or activity, coughing, diarrhea, lameness, lethargy, pale, red or yellow gums or eyes, and swollen or sore joints or navel.</p>
 <p>The AAEP neonatal care article adds:</p>
 <ul>
-<li>milk from the nose or on the face, or orange fluid from the nose</li>
+<li>milk from the nose, or orange fluid from the nose or on the hair</li>
 <li>wandering or lack of bonding with the mare</li>
 <li>sunken eyes or tearing</li>
 <li>weak pasterns, or joint or tendon problems</li>
@@ -87,7 +87,7 @@ PAGES = [
 <h2>What not to do</h2>
 <p>The AAEP says to leave treatment decisions to your veterinarian rather than starting antibiotics yourself, since they can disrupt the foal beneficial gut bacteria. Foals with infectious diarrhea should be kept away from other foals.</p>
 <h2>Prevention listed by the AAEP</h2>
-<p>Keep the foaling area clean and draft-free, remove manure promptly, do not spread manure on pastures, isolate new horses for at least two weeks, and move pregnant mares four to six weeks before foaling so they build local antibodies. Ask your veterinarian about mare vaccination where rotavirus is a concern.</p>
+<p>Keep the foaling area clean and draft-free, remove manure promptly, do not spread manure on pastures, isolate new mares and foals for at least two weeks, and if a pregnant mare must be moved, move her four to six weeks before she foals. Ask your veterinarian about mare vaccination where rotavirus is a concern.</p>
 <h2>What the sources do not cover</h2>
 <p>Treatments, fluids and tests are not covered here. See <a href="/qa/foal-care/signs-of-a-sick-foal/">signs of a sick foal</a>.</p>''',
   src=['merckfoalheat','aaepscour','extfoal'], rel=['signs-of-a-sick-foal','why-colostrum-matters-for-newborn-foals']),
