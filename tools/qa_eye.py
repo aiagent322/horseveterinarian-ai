@@ -4,6 +4,7 @@ import qa_colic as C
 S = dict(C.S)
 S.update({
  'aaeperu': ('AAEP / Iowa State — Equine recurrent uveitis: a review of clinical assessment and management (Allbaugh)', 'https://aaep.org/wp-content/uploads/2024/08/Equine-recurrent-uveitis-Allbaugh.pdf'),
+ 'gerding': ('Gerding & Gilger — Prognosis and impact of equine recurrent uveitis (Equine Vet J, 2016)', 'https://doi.org/10.1111/evj.12451'),
  'liveye': ('University of Liverpool Leahurst Equine Practice — Common diseases of the eye', 'https://www.liverpool.ac.uk/media/livacuk/equine/services/pdf/Eyes.pdf'),
  'acvseye': ('American College of Veterinary Surgeons — Ophthalmology Surgical Emergencies in Horses', 'https://www.acvs.org/large-animal/eye-trauma/'),
  'equuseye': ('EQUUS — What\'s Wrong With My Horse\'s Eye?', 'https://mynewhorse.equusmagazine.com/2023/09/12/whats-wrong-with-my-horses-eye/'),
@@ -53,7 +54,7 @@ PAGES = [
 </ul>
 <h2>Monitoring (AAEP review)</h2>
 <ul>
-<li>Therapy is tapered and stopped 2 to 4 weeks after signs resolve, confirmed by an eye recheck.</li>
+<li>Therapy is tapered and stopped under veterinary direction, with eye rechecks. The sources reviewed give no set number of weeks.</li>
 <li>Watch for general illness during treatment, especially colic or gastrointestinal problems.</li>
 <li>Seek veterinary evaluation for any recurrence and avoid self-treating with steroids, since corneal ulcers can look similar; steroid drops can make an ulcer worse (Liverpool Leahurst).</li>
 </ul>
@@ -69,7 +70,7 @@ PAGES = [
 <ul>
 <li>Recurrent uveitis is the leading cause of blindness in horses and a common cause of chronic eye pain; each new episode can cause more damage, including iris damage, cataracts, glaucoma and retinal detachment (Liverpool Leahurst).</li>
 <li>ERU has a poor long-term prognosis, but prompt diagnosis and treatment can help preserve vision (AAEP review).</li>
-<li>In one study of 224 horses (338 eyes), 46.9% of eyes lost vision and 12.1% lost the eye; 60.8% of horses had decreased performance (AAEP review).</li>
+<li>In one study of 224 horses (338 eyes) at a university hospital (Gerding and Gilger, Equine Veterinary Journal), 12.1% of eyes were lost. Of 194 horses with owner questionnaires, 46.9% were reported blind in the affected eye(s), 29.4% did not return to their previous role and 31.4% performed at a reduced level.</li>
 <li>End-stage eyes are irreversibly blind (AAEP review).</li>
 </ul>
 <h2>Preventing future episodes</h2>
@@ -80,7 +81,7 @@ PAGES = [
 <li>Breeding horses with ERU is not recommended (AAEP review).</li>
 </ul>
 <p>See <a href="/qa/eye/uveitis-treatment-and-monitoring/">treatment and monitoring</a>.</p>''',
-  src=['liveye','aaeperu'], rel=['uveitis-symptoms-and-causes','uveitis-treatment-and-monitoring','cloudy-eye-causes-and-vision']),
+  src=['liveye','aaeperu','gerding'], rel=['uveitis-symptoms-and-causes','uveitis-treatment-and-monitoring','cloudy-eye-causes-and-vision']),
 
  dict(slug='cloudy-eye-causes-and-vision', ids=['VET-QA-0076','VET-QA-0082','VET-QA-0067','VET-QA-0068'], urgent=True,
   q='What causes a cloudy eye in horses, what should I monitor and can it affect vision?',
@@ -214,7 +215,7 @@ PAGES = [
 <ul>
 <li>Superficial ulcers affecting only the outer layer usually heal quickly; deeper ulcers reaching the stroma heal slowly and in complicated ways (The Horse).</li>
 <li>One clinic describes a typical ulcer course as a 5 to 7 day course of antibiotic eye drops plus oral anti-inflammatories (Liverpool Leahurst).</li>
-<li>For uveitis, therapy is tapered and stopped 2 to 4 weeks after signs resolve, confirmed by a recheck (AAEP review).</li>
+<li>For uveitis, your veterinarian tapers and stops therapy and rechecks the eye; no specific number of weeks is given here.</li>
 <li>Corneal lacerations present for more than two weeks have a poorer prognosis (ACVS).</li>
 </ul>
 <p>The Horse gives no healing timeframes, and the sources reviewed give no timeline for most eye problems.</p>
