@@ -88,17 +88,17 @@ PAGES = [
 <li>Avoid overcrowding and overgrazing; rotational grazing spreads out manure and reduces overgrazing.</li>
 <li>Feed from raised feeders or hay racks rather than the ground, and clean buckets and troughs regularly.</li>
 <li>Isolate and treat new horses before they join the herd; keep young horses away from adults and heavily contaminated ground.</li>
-<li>Grazing cattle or sheep with horses helps because most horse parasites do not infect those species (eXtension).</li>
+<li>Grazing cattle or sheep in rotation with horses helps because most internal parasites are host specific (eXtension).</li>
 </ul>
 <h2>Targeted testing</h2>
-<p>AAEP recommends fecal egg counts once or twice a year to identify high shedders so treatment can be targeted. Management and deworming work together; neither replaces the other (UMN). The sources give no stocking rate for your land, so none is listed. See <a href="/qa/parasites/fecal-egg-counts-and-signs-of-worms/">fecal egg counts</a>.</p>''',
+<p>AAEP recommends fecal egg counts once or twice a year to identify high shedders so treatment can be targeted. Management and deworming work together; neither replaces the other (UMN). UMN gives a rule of thumb of two acres of pasture per 1,000-pound horse when grazing is the main forage; ask your veterinarian or local extension office what suits your land. See <a href="/qa/parasites/fecal-egg-counts-and-signs-of-worms/">fecal egg counts</a>.</p>''',
   src=['umnpar','extpar','aaeppar'], rel=['fecal-egg-counts-and-signs-of-worms','deworming-frequency-and-schedule','over-deworming-and-resistance']),
 ]
 
 
 S.update({
  'usufec': ('Utah State University Extension — Fecal Egg Count Tests Improve Deworming Programs (P. Evans, K. Rood; April 2009)', 'https://extension.usu.edu/equine/research/fecal-egg-count-tests-improve-deworming-programs'),
- 'ufdeworm': ('University of Florida IFAS Extension — Developing a Deworming Program for Florida Horses, VM251 (Bearden, Justesen, DeNotta; year not shown)', 'https://ask.ifas.ufl.edu/publication/VM251'),
+ 'ufdeworm': ('University of Florida IFAS Extension — Developing a Deworming Program for Florida Horses, VM251 (Bearden, Justesen, DeNotta; Feb 15, 2023)', 'https://ask.ifas.ufl.edu/publication/VM251'),
 })
 
 PAGES.extend([
@@ -134,7 +134,7 @@ PAGES.extend([
 <ul>
 <li>Ascarids are the most important parasite of foals in the first year, and heavy burdens can be fatal if untreated.</li>
 <li>Adults can be dewormed based on fecal egg count results, but foals and horses under 12 months should not. Adults over 3 years need routine treatment only at fecal counts of 200 to 500 eggs per gram or higher, plus at least one annual treatment for tapeworms and large strongyles.</li>
-<li>Foals and adults cannot be dewormed with the same products, because their resistance patterns differ.</li>
+<li>Foals and adults cannot be effectively dewormed with the same products.</li>
 </ul>
 <h2>Timing and drug classes</h2>
 <ul>
@@ -149,6 +149,6 @@ PAGES.extend([
 <li>Remove manure from pasture at least twice a week, do not spread fresh manure on pastures, and rotate pastures with other livestock.</li>
 </ul>
 <h2>What the source does not cover</h2>
-<p>The page gives no doses and shows no publication year; it points to the AAEP internal parasite guidelines for current recommendations. See <a href="/qa/parasites/dewormer-types-and-choosing-one/">dewormer types</a> and <a href="/qa/parasites/over-deworming-and-resistance/">over-deworming and resistance</a>.</p>''',
+<p>The page gives no doses; it points to the AAEP internal parasite guidelines for current recommendations. See <a href="/qa/parasites/dewormer-types-and-choosing-one/">dewormer types</a> and <a href="/qa/parasites/over-deworming-and-resistance/">over-deworming and resistance</a>.</p>''',
   src=['ufdeworm'], rel=['dewormer-types-and-choosing-one','over-deworming-and-resistance']),
 ])
