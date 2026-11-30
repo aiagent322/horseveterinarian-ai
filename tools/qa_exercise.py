@@ -15,8 +15,8 @@ PAGES = [
  dict(slug='tying-up-immediate-steps-and-recovery', ids=['VET-QA-0152','VET-QA-0151'], urgent=True,
   q='What should I do if my horse is tying up, and what are signs of recovery?',
   title='Tying-Up in Horses: Immediate Steps and Recovery',
-  meta='Stop work at once and call your vet; a stiff, painful hindquarter, heavy sweating or dark urine is an emergency. Return to work follows your vet\'s plan.',
-  short='Stop the activity immediately and call your veterinarian. Rutgers treats tying-up as an emergency, especially with heavy sweating, reluctance to move or dark urine. Dry the horse, blanket if the weather calls for it, and let your vet direct treatment and any return to work.',
+  meta='Stop work at once and call your vet; a stiff, painful hindquarter, heavy sweating or dark urine is an emergency. Increase exercise slowly afterward.',
+  short='Stop the activity immediately and call your veterinarian. Rutgers treats tying-up as an emergency, especially with heavy sweating, reluctance to move or dark urine. Dry the horse, blanket if the weather calls for it, and let your vet direct treatment. Rutgers says to increase exercise demands slowly.',
   body='''<h2>Signs</h2>
 <ul>
 <li>Onset often during or shortly after exercise; hindquarters become firm and painful and the gait short and stiff (Rutgers).</li>
@@ -30,7 +30,7 @@ PAGES = [
 <li>Encourage gentle movement and circulation without causing further damage; dry the horse off and blanket it if the weather calls for it (Rutgers).</li>
 </ul>
 <h2>Treatment and recovery</h2>
-<p>Treatment generally focuses on hydration, electrolyte replacement, pain control and muscle relaxation, and vets typically recheck blood and urine markers of muscle damage over time (Rutgers). The fact sheet gives no return-to-work timeline or criteria; it says training should resume under veterinary guidance with exercise intensity and duration increased slowly. The sources reviewed give no list of recovery signs, so none are stated here. Ask your vet what to monitor. See <a href="/qa/exercise/preventing-tying-up-exercise-and-diet/">preventing tying-up</a> and the <a href="/emergency/colic-emergency/">colic emergency guide</a>.</p>''',
+<p>Treatment generally focuses on hydration, electrolyte replacement, pain control and muscle relaxation, and vets typically recheck blood and urine markers of muscle damage over time (Rutgers). The fact sheet gives no return-to-work timeline or criteria; it says training programs should be designed with care, with intensity and duration increased slowly. The sources reviewed give no list of recovery signs, so none are stated here. Ask your vet what to monitor. See <a href="/qa/exercise/preventing-tying-up-exercise-and-diet/">preventing tying-up</a> and the <a href="/emergency/colic-emergency/">colic emergency guide</a>.</p>''',
   src=['rutgerstie','umnfirstaid'], rel=['preventing-tying-up-exercise-and-diet','signs-a-horse-needs-urgent-veterinary-care','signs-of-dehydration-in-horses']),
 
  dict(slug='preventing-tying-up-exercise-and-diet', ids=['VET-QA-0147','VET-QA-0146','VET-QA-0148','VET-QA-0150'], urgent=False,
@@ -63,8 +63,8 @@ PAGES = [
   body='''<h2>Call right away (University of Minnesota Extension)</h2>
 <ul>
 <li><strong>Colic:</strong> signs lasting more than 15 to 30 minutes, severe signs, or signs that do not ease with walking.</li>
-<li><strong>Wounds:</strong> deep, heavily bleeding, leaking clear sticky fluid, or over a joint; puncture wounds are always urgent.</li>
-<li><strong>Lameness:</strong> not using a limb at all, toe dragging, near-falls or abnormal limb movement.</li>
+<li><strong>Wounds:</strong> deep, heavily bleeding, leaking clear sticky fluid, or over a joint; puncture wounds can be the most dangerous, whatever their size.</li>
+<li><strong>Lameness:</strong> not using a limb at all, only the toe touching the ground, lameness at a walk, near-falls or abnormal limb movement.</li>
 <li><strong>Nervous system:</strong> unusual behavior, lasting muscle twitching, trouble walking, head tilt or seizures.</li>
 <li><strong>Urinary:</strong> straining to urinate, trouble moving the hindquarters or brown urine.</li>
 <li><strong>Breathing:</strong> noisy breathing or flared nostrils at rest, rapid breathing after injury or illness, bloody nasal discharge.</li>
@@ -102,7 +102,7 @@ PAGES = [
 <li>Balance mineral intake from all feed and water sources.</li>
 <li>Restrict high-calcium feeds such as alfalfa and other legumes.</li>
 <li>Acidifying urine is hard in hay-fed horses, and long-term acidifying salts carry risks in athletic horses; this is a veterinary decision.</li>
-<li>Long-term NSAID use may predispose horses to kidney stones (MSD); ask your vet about any long-term pain medication.</li>
+<li>Kidney damage linked to NSAID use (renal papillary necrosis) may predispose horses to kidney and ureter stones (MSD); ask your vet about any long-term pain medication.</li>
 </ul>
 <p>The manual reviewed gives no water intake or water quality recommendations, so none are listed. See <a href="/qa/exercise/signs-a-horse-needs-urgent-veterinary-care/">urgent signs</a>.</p>''',
   src=['msdurolith','umnfirstaid'], rel=['signs-a-horse-needs-urgent-veterinary-care','signs-of-dehydration-in-horses']),
@@ -133,8 +133,8 @@ PAGES.extend([
  dict(slug='monitoring-a-horses-recovery-after-exercise', ids=['VET-QA-0542'], urgent=False,
   q='How can I monitor recovery after exercise?',
   title='Monitoring a Horse\'s Recovery After Exercise',
-  meta='Rutgers: normal temperature is 99-101°F, heart rate 28-48 and resting breathing 8-14 per minute. All should settle quickly after work; call your vet if not.',
-  short='Rutgers Equine Science Center says normal rectal temperature is 99 to 101°F, resting heart rate 28 to 48 beats per minute and resting respiration about 8 to 14 breaths per minute. These rise during exercise and should drop back toward normal fairly quickly afterward. Know your horse\'s resting numbers and call your veterinarian if recovery is slow.',
+  meta='Rutgers: normal temperature is 99-101°F, heart rate 28-48 and resting breathing 8-14 per minute. Temperature should return to normal fairly quickly after work.',
+  short='Rutgers Equine Science Center says normal rectal temperature is 99 to 101°F, resting heart rate 28 to 48 beats per minute and resting respiration about 8 to 14 breaths per minute. These rise during exercise and should drop back toward normal fairly quickly afterward. Know your horse\'s resting numbers and ask your veterinarian what recovery to expect.',
   body='''<h2>Normal values (Rutgers fact sheet FS1262, 2016)</h2>
 <ul>
 <li><strong>Temperature:</strong> 99 to 101°F, taken rectally. It rises during and just after exercise and should come back down fairly quickly.</li>
@@ -144,7 +144,7 @@ PAGES.extend([
 <h2>What to track</h2>
 <p>Record your horse's resting numbers when he is calm, then compare after work. About four heartbeats per breath is normal, and a changed or reversed ratio may need veterinary attention. A change in these values can signal infection, pain or distress.</p>
 <h2>Call your veterinarian</h2>
-<p>if temperature is abnormal in a resting horse, or if heart rate or breathing stays high long after work. Signs of heat stress, dehydration, colic or tying-up need prompt care. See <a href="/qa/exercise/signs-of-dehydration-in-horses/">signs of dehydration</a> and <a href="/qa/exercise/signs-a-horse-needs-urgent-veterinary-care/">signs of urgent need</a>.</p>
+<p>immediately if a resting horse\'s temperature is above or below 99 to 101°F (Rutgers). Rutgers also says that if the heartbeat-to-breath ratio becomes altered or reversed, veterinary attention is sometimes needed. The fact sheet gives no heart rate recovery time or call threshold for slow recovery, so ask your veterinarian. See <a href="/qa/exercise/signs-of-dehydration-in-horses/">signs of dehydration</a> and <a href="/qa/exercise/signs-a-horse-needs-urgent-veterinary-care/">signs of urgent need</a>.</p>
 <h2>What the source does not cover</h2>
 <p>It does not give a specific recovery time after exercise, so ask your veterinarian what to expect for your horse's fitness and workload.</p>''',
   src=['rutgersvitals'], rel=['signs-of-dehydration-in-horses','signs-a-horse-needs-urgent-veterinary-care','tying-up-immediate-steps-and-recovery']),
