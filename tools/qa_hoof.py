@@ -11,6 +11,8 @@ S.update({
  'hhbalance': ('Horse & Hound — Understanding hoof balance', 'https://www.horseandhound.co.uk/horse-care/horse-care-tips/understanding-hoof-balance-47715'),
  'acvslam': ('American College of Veterinary Surgeons — Laminitis in Horses', 'https://acvs.org/?p=6108'),
  'equuslife': ('EQUUS — Life after Equine Laminitis', 'https://equusmagazine.com/horse-care/life-after-equine-laminitis-8484'),
+ 'usuhoof': ('Utah State University Extension — Proper Basic Hoof Care', 'https://extension.usu.edu/equine/research/proper-basic-hoof-care.php'),
+ 'usufoal': ('Utah State University Extension — Foal Hoof Care: When and How Often to Trim?', 'https://extension.usu.edu/equine/research/foal-hoof-care.php'),
 })
 HELD = {
  'VET-QA-0159':'"specific hoof care products" question; no source reviewed recommends products',
@@ -23,19 +25,19 @@ PAGES = [
  dict(slug='how-often-to-trim-or-shoe-a-horse', ids=['VET-QA-0167','VET-QA-0168','VET-QA-0169','VET-QA-0170','VET-QA-0171'], urgent=False,
   q='How often should a horse\'s hooves be trimmed, shod or checked by a farrier?',
   title='How Often Should Hooves Be Trimmed or Shod?',
-  meta='Farrier visits typically run every 5 to 8 weeks. Light-work horses may go 10 to 12, performance horses 5 to 7. Growth, footing and workload shift it.',
-  short='EquiMed says farriers typically visit every 5 to 8 weeks, and shoes may be reset every 4 to 14 weeks, averaging 6 to 10. The Horse gives 10 to 12 weeks for horses in light work and 5 to 7 for performance horses. Your farrier sets the schedule for your horse.',
+  meta='Farrier visits typically run every 5 to 8 weeks. Utah State says unshod light-use horses may go 10 to 12. Growth, footing and workload shift it.',
+  short='EquiMed says farriers typically visit every 5 to 8 weeks, and shoes may be reset every 4 to 14 weeks, averaging 6 to 10. Utah State University Extension gives 10 to 12 weeks for unshod horses in light or no use, and says unshod horses worked with trimming only are often ready again at 5 to 7 weeks. Your farrier sets the schedule for your horse.',
   body='''<h2>Typical intervals</h2>
 <ul>
 <li>Farrier visits are typically every 5 to 8 weeks, depending on the horse's needs, growth rate and whether it is shod or just trimmed (EquiMed).</li>
 <li>Shoes may be reset or replaced every 4 to 14 weeks, with 6 to 10 weeks as the average (EquiMed).</li>
-<li>Horses not ridden or in light work: every 10 to 12 weeks; performance horses: every 5 to 7 weeks (The Horse).</li>
+<li>Unshod horses in non-use or light use: a general guideline is every 10 to 12 weeks; unshod horses adapted to work with trimming only are often ready again at 5 to 7 weeks (Utah State University Extension).</li>
 <li>Fast-growing, unbalanced feet can develop overly long toes within 3 to 4 weeks, while balanced feet with good conformation may go two months or longer (EquiMed).</li>
 </ul>
 <h2>What changes the interval</h2>
 <p>Hoof growth rate (about ¼ to ⅜ inch a month, varying by horse), balance, workload, footing (soft or wet ground wears little; gravel wears more), hoof toughness, season and shoe wear (EquiMed). Young horses grow faster, and hooves grow slower in cold months (The Horse).</p>
 <p>Check and clean the feet between visits. The sources reviewed do not cover thin-walled hooves specifically; ask your farrier how often your horse needs a visit. See <a href="/qa/hoof/signs-of-hoof-problems-and-when-to-call/">signs to call the farrier sooner</a>.</p>''',
-  src=['equimedint','horsebal'], rel=['signs-of-hoof-problems-and-when-to-call','improving-hoof-health-and-strength','hoof-imbalance-signs-and-effects']),
+  src=['equimedint','horsebal','usuhoof'], rel=['signs-of-hoof-problems-and-when-to-call','improving-hoof-health-and-strength','hoof-imbalance-signs-and-effects']),
 
  dict(slug='signs-of-hoof-problems-and-when-to-call', ids=['VET-QA-0177','VET-QA-0178'], urgent=True,
   q='What are common signs of hoof problems in horses?',
@@ -130,7 +132,7 @@ PAGES = [
   body='''<h2>What the sources say (Kentucky Equine Research)</h2>
 <ul>
 <li>Biotin is the most studied hoof nutrient. Supplemental biotin helped some horses but not all; a failure in one horse does not predict failure in another.</li>
-<li>Biotin only affects new horn, so changes near the coronary band can take several weeks to appear, and a German study saw improvement after eight to 15 months.</li>
+<li>Biotin only affects new horn, so improvement takes months. KER says building strong hooves takes at least six to twelve months, and a German study saw improvement after eight to 15 months.</li>
 <li>In that study, hoof condition worsened in seven of 10 horses when supplementation was reduced or stopped, and horn growth rate was the same in treated and control horses.</li>
 <li>Most commercial hoof supplements contain methionine; zinc, calcium and vitamin A are also named.</li>
 <li>If hooves remain poor despite good feed and farrier care, the page suggests trying biotin, methionine and zinc.</li>
@@ -177,7 +179,6 @@ PAGES = [
 <ul>
 <li>Long toe, low heel shifts weight onto the heel, raising the risk of heel bruising, navicular problems and deep digital tendonitis (The Horse).</li>
 <li>Imbalances can cause hoof cracks (The Horse).</li>
-<li>"All hoof and leg deviations from the ideal get worse with neglect" (The Horse).</li>
 <li>Horse &amp; Hound calls imbalance one of the most common problems associated with lameness in the foot.</li>
 </ul>
 <p>The Horse gives no formal list of signs. Ask your farrier to assess balance. See <a href="/qa/hoof/hoof-imbalance-correction-and-prevention/">correction and prevention</a>.</p>''',
@@ -192,7 +193,8 @@ PAGES = [
 <ul>
 <li>Correction generally requires differential trimming of the hoof walls, with or without adjusting the thickness of the branch of the shoe.</li>
 <li>It commonly takes three to five shoeing sessions, though a horse with poor conformation may never be fully corrected (Horse &amp; Hound).</li>
-<li>Careful trimming can improve high-heel, dished-toe feet but may not fully fix them; in young horses, conformation-related imbalances may be improved within the first year of life, and from about 1 to 3 years managing the defect causes less damage than trying to "fix" it (The Horse).</li>
+<li>Careful trimming can improve high-heel, dished-toe feet but may not fully fix them (The Horse).</li>
+<li>In young horses, Utah State University Extension says corrective trimming within the first year of life can help correct or minimize leg and hoof deviations, and that corrective trimming after a horse is one year old usually causes more damage and leg stress than it corrects because the growth plates are closing.</li>
 </ul>
 <h2>Prevention and monitoring</h2>
 <ul>
@@ -201,7 +203,7 @@ PAGES = [
 <li>Check that toes are not growing long, walls are not growing around the shoe and the horse stays sound (EquiMed).</li>
 </ul>
 <p>The sources reviewed give no exercises or therapies for chronic imbalance and no expected duration or improvement checklist beyond the above. A farrier and vet should plan it together. See <a href="/qa/hoof/hoof-imbalance-signs-and-effects/">signs and effects</a>.</p>''',
-  src=['hhbalance','horsebal','equimedint'], rel=['hoof-imbalance-signs-and-effects','how-often-to-trim-or-shoe-a-horse','rotated-coffin-bone-treatment-and-outlook']),
+  src=['hhbalance','horsebal','equimedint','usufoal'], rel=['hoof-imbalance-signs-and-effects','how-often-to-trim-or-shoe-a-horse','rotated-coffin-bone-treatment-and-outlook']),
 ]
 
 
