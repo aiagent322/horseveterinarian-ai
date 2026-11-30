@@ -9,6 +9,7 @@ S.update({
  'equusnasal': ('EQUUS — Runny nose: When is it serious?', 'https://equusmagazine.com/horse-care/runny-nose-when-is-it-serious'),
  'equuscough': ('EQUUS — When to worry about coughing in horses', 'https://equusmagazine.com/horse-care/worry-coughs'),
  'ufasra': ('UF/IFAS Extension — Understanding Equine Asthma and Recurrent Airway Obstruction (RAO) in the Horse, VM142', 'https://journals.flvc.org/edis/article/download/118499/141796/265158'),
+ 'ukyheaves': ('University of Kentucky Extension — Asthma (Heaves) in Horses', 'https://afs.o2.boa.ca.uky.edu/content/asthma-heaves-horses'),
  'extresp': ('eXtension Horses — Taking a horse\'s respiration', 'https://horses.extension.org/?p=718'),
  'horseresp': ('The Horse — Diagnosing Breathing Problems', 'https://thehorse.com/130679/diagnosing-breathing-problems/'),
  'equimedpulse': ('EquiMed (Equine Guelph) — Take Your Horse\'s Digital Pulse', 'https://equimed.com/news/health/take-your-horse-s-digital-pulse'),
@@ -53,7 +54,7 @@ PAGES = [
   q='What is the treatment plan for pneumonia, and how long does recovery take?',
   title='Pneumonia Treatment and Recovery Time in Horses',
   meta='Mild to moderate pneumonia often responds to antibiotics and supportive care. Treatment may last 7 days to 4 weeks, or months for pleuropneumonia.',
-  short='Mild to moderate cases often respond to antibiotics, anti-inflammatory drugs and supportive care. PetPlace says treatment may range from 7 days to 4 weeks or longer, and EquiMed says pleuropneumonia can need months of antimicrobials. Your vet sets the plan.',
+  short='Mild to moderate cases often respond to antibiotics, anti-inflammatory drugs and supportive care. PetPlace says treatment may range from 7 days to 4 weeks or longer, and the Merck Veterinary Manual says some horses with pleuropneumonia do not clear the infection even after weeks to months of antibiotics and drainage. Your vet sets the plan.',
   body='''<h2>Treatment (University of Minnesota Extension)</h2>
 <ul>
 <li>Mild to moderate cases often respond well to antibiotics, anti-inflammatory drugs and supportive care.</li>
@@ -64,10 +65,10 @@ PAGES = [
 <ul>
 <li>Minnesota gives no timeframe.</li>
 <li>PetPlace says treatment length varies with severity and may range from 7 days to 4 weeks or longer.</li>
-<li>EquiMed says as pleuropneumonia resolves, horses may move from injectable to oral antimicrobials, and long-term treatment at home may be needed for multiple months.</li>
+<li>EquiMed describes pleuropneumonia as the most severe form of pneumonia, one that often requires long-term hospitalization and intensive care to resolve. The Merck Veterinary Manual says some horses do not clear the pleural infection even after weeks to months of antibiotics and drainage.</li>
 </ul>
 <p>The sources give no doses; your veterinarian decides drugs and recheck timing. See <a href="/qa/respiratory/monitoring-pneumonia-recovery-at-home/">monitoring at home</a>.</p>''',
-  src=['umnpneu','petplace','equimedpp'], rel=['how-pneumonia-is-diagnosed','monitoring-pneumonia-recovery-at-home','pneumonia-complications-and-prevention']),
+  src=['umnpneu','petplace','equimedpp','msdshipping'], rel=['how-pneumonia-is-diagnosed','monitoring-pneumonia-recovery-at-home','pneumonia-complications-and-prevention']),
 
  dict(slug='monitoring-pneumonia-recovery-at-home', ids=['VET-QA-0406','VET-QA-0422'], urgent=True,
   q='How can I monitor a horse with pneumonia at home, and what shows improvement or worsening?',
@@ -195,7 +196,7 @@ PAGES = [
 <li>Keep vaccinations current and reduce travel and mixing stress (University of Minnesota Extension).</li>
 <li>Isolate a horse suspected of infection, and wash up or change clothes before handling others (EQUUS). See <a href="/qa/infectious/ehv-1-prevention-and-isolation/">biosecurity</a>.</li>
 </ul>''',
-  src=['equuscough','ufasra','umnpneu'], rel=['causes-of-cough-in-horses','respiratory-treatment-options','pneumonia-complications-and-prevention']),
+  src=['equuscough','ufasra','umnpneu','ukyheaves'], rel=['causes-of-cough-in-horses','respiratory-treatment-options','pneumonia-complications-and-prevention']),
 
  dict(slug='common-respiratory-conditions-in-horses', ids=['VET-QA-0417','VET-QA-0418', 'VET-QA-0530'], urgent=False,
   q='What are common respiratory conditions and issues in horses?',
@@ -223,7 +224,7 @@ PAGES = [
 <ul>
 <li>Adult horses at rest: 8 to 12 breaths per minute (eXtension) or about 8 to 16 (The Horse). The sources differ, so learn your own horse's baseline.</li>
 <li>Newborn foals 60 to 80; older foals at rest 20 to 40 (eXtension).</li>
-<li>Excitement, hot weather and humidity can raise the rate temporarily; after exercise it can be very high and decline over about 30 minutes (The Horse).</li>
+<li>Excitement, hot weather and humidity can raise the rate temporarily; after exercise it can be very high, and how fast it settles depends on fitness, workload and heat.</li>
 </ul>
 <h2>How to check</h2>
 <p>Count one inhale and exhale as one breath by watching the chest or flank, or feel air from the nostrils; a stethoscope can pick up airflow over the windpipe. Note whether breaths are shallow or deep and any squeaks or crackles (eXtension). Check at rest, when the horse is calm.</p>
