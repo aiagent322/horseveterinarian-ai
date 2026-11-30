@@ -248,7 +248,7 @@ PAGES = [
 </ul>
 <h2>Why horses with PPID or EMS are at risk</h2>
 <p>WCVM says horses with PPID have a higher risk of laminitis, and UC Davis says affected EMS horses are at high risk, especially with pasture access or high-carbohydrate feed. Laminitis is painful, and the hoof separates from the underlying bone.</p>
-<p>Do not exercise a horse that is sore from laminitis unless your vet says so (UC Davis; Minnesota). See our <a href="/conditions/laminitis/">laminitis overview</a> and <a href="/emergency/lameness/">lameness emergency guide</a>.</p>''',
+<p>Ask your veterinarian before exercising a horse that is sore from laminitis. See our <a href="/conditions/laminitis/">laminitis overview</a> and <a href="/emergency/lameness/">lameness emergency guide</a>.</p>''',
   src=['wcvm','ucdems','umnems'], rel=['signs-of-ems-and-insulin-resistance','signs-of-ppid-cushings','long-term-effects-of-untreated-endocrine-disease']),
 
  dict(slug='supplements-for-cushings-and-insulin-resistance', ids=['VET-QA-0246'], urgent=False,
@@ -337,24 +337,24 @@ PAGES = [
  dict(slug='monitoring-insulin-in-horses-with-ems', ids=['VET-QA-0262','VET-QA-0260'], urgent=False,
   q='How often should a horse with a metabolic condition be monitored for insulin?',
   title='Monitoring Insulin in Horses With EMS',
-  meta='No source gives a fixed retest interval for insulin. A veterinarian chooses the test and schedule: resting sample, oral sugar test or a post-meal blood draw.',
-  short='The source read gives no fixed schedule for rechecking insulin. It says to monitor regularly with your veterinarian, who can choose a resting blood sample, a dynamic test such as an oral sugar test, or a sample 60 to 90 minutes after a meal. Ask your veterinarian how often your horse should be tested.',
+  meta='No source gives a fixed retest interval for insulin. A veterinarian chooses the test and schedule: resting sample or oral sugar test.',
+  short='The source read gives no fixed schedule for rechecking insulin. It says to monitor regularly with your veterinarian, who can choose a resting blood sample, a dynamic test such as an oral sugar test, with blood drawn 60 and 90 minutes after the syrup. Ask your veterinarian how often your horse should be tested.',
   body='''<h2>How often</h2>
 <p>Dr. Shannon Pratt-Phillips of North Carolina State University, writing in The Horse (April 2026), gives no specific recheck schedule. She says to monitor regularly and to work with your veterinarian. Neither this source nor the other sources reviewed for this site give an interval, so none is stated here.</p>
 <h2>What is measured and how (The Horse)</h2>
 <ul>
 <li>Insulin concentration, because hyperinsulinemia-associated laminitis accounts for up to 90 percent of laminitis cases according to the article.</li>
 <li>A resting (basal) blood sample, ideally after the horse has had only hay for the previous six hours, is a common screening tool.</li>
-<li>A dynamic test such as an oral sugar test shows how high insulin rises after a sugar challenge; your veterinarian may suggest it.</li>
-<li>Blood drawn about 60 to 90 minutes after a regular meal, or in the late afternoon for pasture-grazing horses, measures post-meal insulin; the article says this best reflects real-world laminitis risk.</li>
+<li>A dynamic test such as an oral sugar test shows how high insulin rises after a sugar challenge; your veterinarian may suggest it. Michigan State's diagnostic laboratory lists blood samples 60 and 90 minutes after the syrup.</li>
 </ul>
 <h2>What to do</h2>
 <p>Ask your veterinarian which test fits your horse and when to repeat it, and call if laminitis signs appear. Horses can have EMS at a healthy body condition, so a normal weight does not remove the need to monitor. See <a href="/qa/metabolic/long-term-management-of-ems/">long-term EMS management</a> and <a href="/qa/metabolic/is-endocrine-treatment-working-or-worsening/">is treatment working</a>.</p>''',
-  src=['horseems'], rel=['long-term-management-of-ems','how-ems-is-diagnosed','is-endocrine-treatment-working-or-worsening']),
+  src=['horseems','msuvdlins'], rel=['long-term-management-of-ems','how-ems-is-diagnosed','is-endocrine-treatment-working-or-worsening']),
 ]
 
 
 S.update({
+ 'msuvdlins': ('Michigan State University Veterinary Diagnostic Laboratory — Equine endocrine testing: Insulin Dysregulation', 'https://cvm.msu.edu/vdl/laboratory-sections/endocrinology/equine-endocrine-testing-1'),
  'umngraze': ('University of Minnesota Extension — Grazing horses prone to laminitis (K. Martinson; reviewed 2023)', 'https://extension.umn.edu/horse-nutrition/grazing-horses-prone-laminitis'),
  'msulam': ('Michigan State University Veterinary Medical Center — Laminitis: Symptoms and Prevention', 'https://cvm.msu.edu/hospital/services/equine-services/for-owners/general-conditions-and-seeing-your-vet/laminitis/symptoms-and-prevention'),
  'umnemscush': ('University of Minnesota Equine Genetics and Genomics Laboratory — EMS vs. PPID (Cushing\'s)', 'https://vetmed.umn.edu/equine/research/equine-genetics-and-genomics-laboratory/projects/equine-metabolic-syndrome/ems-vs-cushings'),
@@ -427,7 +427,7 @@ PAGES.extend([
 <ul>
 <li>Limit high-potassium feeds such as alfalfa, molasses and soybean products, and feed timothy or Bermuda hay, grains or beet pulp instead.</li>
 <li>Feed several smaller meals on a consistent schedule, with regular exercise and access to a large paddock or pasture.</li>
-<li>The page suggests 0.6% to 1.5% total dietary potassium if problems continue. Ask your veterinarian before changing the diet.</li>
+<li>The page suggests a diet with controlled potassium if problems continue. Ask your veterinarian before changing the diet.</li>
 <li>Medications such as acetazolamide or hydrochlorothiazide may help, but some breed registries restrict their use. Tell your veterinarian before anesthesia, and water horses frequently while hauling.</li>
 </ul>
 <h2>What the source does not cover</h2>
@@ -452,7 +452,7 @@ PAGES.extend([
 <li>Other tying-up causes such as malignant hyperthermia, glycogen branching enzyme deficiency and myosin heavy chain myopathy must be ruled out. Malignant hyperthermia may be associated with more severe PSSM1 signs, so results are interpreted together.</li>
 </ul>
 <h2>Management (UC Davis Center for Equine Health)</h2>
-<p>There is no cure. The page recommends keeping nonstructural carbohydrates below 12% of the diet, low-NSC grass hay and a ration balancer, and daily exercise. About 50% of PSSM1 horses improve with diet alone. Ask your veterinarian to build the plan.</p>
+<p>There is no cure. The page recommends keeping nonstructural carbohydrates low, low-NSC grass hay and a ration balancer, and daily exercise. Ask your veterinarian to build the plan.</p>
 <h2>What the sources do not cover</h2>
 <p>Neither page carries a date. See <a href="/qa/metabolic/diet-for-ems-and-insulin-resistance/">diet for insulin-resistant horses</a> and <a href="/qa/metabolic/exercise-for-insulin-resistant-horses/">exercise for metabolic horses</a>.</p>''',
   src=['vglpssm1','cehpssm'], rel=['diet-for-ems-and-insulin-resistance','exercise-for-insulin-resistant-horses']),
